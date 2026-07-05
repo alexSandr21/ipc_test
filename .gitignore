@@ -1,0 +1,52 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# Ninja
+.ninja_deps
+.ninja_log
+build.ninja
+
+# Visual Studio Code
+.vscode/
+
+# CLion
+.idea/
+
+# Object files
+*.o
+*.obj
+
+# Libraries
+*.a
+*.so
+*.so.*
+*.dll
+*.dylib
+*.lib
+
+# Executables
+*.exe
+*.out
+
+# Debug symbols
+*.dSYM/
+*.pdb
+
+# Logs
+*.log
+
+# Temporary files
+*~
+*.swp
+*.swo
