@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <memory>
 #include "service/service.hpp"
 
 
@@ -17,12 +18,12 @@ int main(int argc, char* argv[]){
             return 1;
         }
         size_t message_size = std::stoi(argv[2]);
-        auto producer = Producer(message_size);
-        producer.run();
+        std::unique_ptr<Producer> producer(new Producer(message_size));
+        producer->run();
     }
     else if (mode == "consumer") {
-        auto consumer = Consumer();
-        consumer.run();
+        std::unique_ptr<Consumer> consumer(new Consumer());
+        consumer->run();
     }
     else {
         std::cerr << "Unknown mode\n";
