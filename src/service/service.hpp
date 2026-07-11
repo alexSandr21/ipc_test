@@ -21,6 +21,8 @@ public:
     Consumer();
     void run();
 private:
+    void stat_worker();
+
     RingBuffer m_ring_buffer;
     std::atomic<uint64_t> m_bytes_read;
 };

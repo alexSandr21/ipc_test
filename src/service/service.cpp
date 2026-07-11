@@ -5,6 +5,8 @@
 #include "crc32/crc32.hpp"
 
 #include <iostream>
+#include <thread>
+#include <chrono>
 
 
 Producer::Producer(size_t message_size)
@@ -24,7 +26,7 @@ void Producer::run() {
         header->length = m_message_size;
 
         m_ring_buffer.done_write(sizeof(Header));
-        std::cout << "___ write " << m_seq_num - 1 << std::endl;
+        // std::cout << "___ write " << m_seq_num - 1 << std::endl;
 
         buff = m_ring_buffer.get_write_buff(m_message_size + sizeof(uint32_t));
         
@@ -42,7 +44,18 @@ Consumer::Consumer()
       m_bytes_read(0)
 {}
 
+void Consumer::stat_worker() {
+    auto prev_read_bytes = m_bytes_read.load();
+    while(true) {
+        std::this_thread::sleep_for(std::chrono::seconds(1));
+        auto cur_read_bytes = m_bytes_read.load();
+        std::cout << ".." << (cur_read_bytes - prev_read_bytes) * 8 / 1'000'000 << " mbps.." << std::endl;
+        prev_read_bytes = cur_read_bytes;
+    }
+}
+
 void Consumer::run() {
+    std::thread stat_thread = std::thread(&Consumer::stat_worker, this);
     while (true) {
         auto buff = m_ring_buffer.get_read_buff(sizeof(Header));
 
@@ -50,7 +63,7 @@ void Consumer::run() {
 
         m_ring_buffer.done_read(sizeof(Header));
 
-        std::cout << "___ read " << header.seq_num << std::endl;
+        // std::cout << "___ read " << header.seq_num << std::endl;
 
         auto data_buff = m_ring_buffer.get_read_buff(header.length + sizeof(uint32_t));
     
@@ -62,6 +75,9 @@ void Consumer::run() {
         }
 
         m_ring_buffer.done_read(header.length + sizeof(uint32_t));
+        m_bytes_read.store(m_bytes_read.load() + sizeof(Header) + header.length + sizeof(uint32_t));
     }
-    
+    if (stat_thread.joinable()) {
+        stat_thread.join();
+    }
 }

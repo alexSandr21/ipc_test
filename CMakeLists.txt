@@ -16,6 +16,10 @@ target_compile_options(IPCTest PRIVATE
     $<$<CONFIG:Debug>:-g3 -O0>
 )
 
+target_compile_options(IPCTest PRIVATE
+    $<$<CONFIG:Release>:-O3>
+)
+
 target_include_directories(IPCTest PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/src
 )

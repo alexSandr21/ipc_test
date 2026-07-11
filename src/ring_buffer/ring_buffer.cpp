@@ -40,8 +40,8 @@ RingBuffer::RingBuffer(const char* buffer_name, size_t buffer_size, bool create)
 
 uint8_t* RingBuffer::get_write_buff(size_t size) {
     if (m_buffer_header->head + size > m_buffer_size) {
-        m_buffer_header->head.store(0);
-        m_buffer_header->write_page.store(!m_buffer_header->write_page.load());
+        m_buffer_header->head.store(0, std::memory_order_release);
+        m_buffer_header->write_page.store(!m_buffer_header->write_page.load(), std::memory_order_release);
     }
     auto head = m_buffer_header->head.load();
     while(m_buffer_header->write_page != m_buffer_header->read_page.load(std::memory_order_acquire)
@@ -59,8 +59,8 @@ void RingBuffer::done_write(size_t size) {
 
 uint8_t* RingBuffer::get_read_buff(size_t size) {
     if (m_buffer_header->tail + size > m_buffer_size) {
-        m_buffer_header->tail.store(0);
-        m_buffer_header->read_page.store(!m_buffer_header->read_page.load());
+        m_buffer_header->tail.store(0, std::memory_order_release);
+        m_buffer_header->read_page.store(!m_buffer_header->read_page.load(), std::memory_order_release);
     }
     auto tail = m_buffer_header->tail.load();
     while(tail + size >= m_buffer_header->head.load(std::memory_order_acquire)
