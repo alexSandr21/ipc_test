@@ -9,6 +9,8 @@
 struct SharedBufferHeader {
     std::atomic<uint32_t> head;
     std::atomic<uint32_t> tail;
+    std::atomic<bool> read_page;
+    std::atomic<bool> write_page;
     sem_t full_sem;
     sem_t empty_sem;
 };

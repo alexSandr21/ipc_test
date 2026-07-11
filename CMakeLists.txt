@@ -12,6 +12,10 @@ file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS
 
 add_executable(IPCTest ${SOURCES})
 
+target_compile_options(IPCTest PRIVATE
+    $<$<CONFIG:Debug>:-g3 -O0>
+)
+
 target_include_directories(IPCTest PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/src
 )
