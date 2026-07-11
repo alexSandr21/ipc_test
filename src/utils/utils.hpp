@@ -4,6 +4,8 @@
 #include <unistd.h>
 #include <stdexcept>
 #include <sstream>
+#include <chrono>
+#include <cstdint>
 
 
 #define GUARD_COND_CALL_EX_EX(x, mess, exceptionType) \
@@ -31,6 +33,12 @@ public:
     FdGuard(int fd)
         : m_fd(fd)
     {}
+    void reset(int fd) {
+        if(m_fd != -1) {
+            close(m_fd);
+        }
+        m_fd = fd;
+    }
     ~FdGuard() {
         if(m_fd != -1) {
             close(m_fd);
@@ -40,5 +48,10 @@ public:
         return m_fd;
     }
 };
+
+inline uint64_t timestamp_ms() {
+    return std::chrono::duration_cast<std::chrono::milliseconds>(
+        std::chrono::system_clock::now().time_since_epoch()).count();
+}
 
 #endif // UTILS_HPP

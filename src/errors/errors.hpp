@@ -33,10 +33,10 @@ public:
     {}
 };
 
-class StopQueueError: public BaseError
+class StopRingBufferError: public BaseError
 {
 public:
-    StopQueueError(const std::string& message)
+    StopRingBufferError(const std::string& message)
         : BaseError(message)
     {}
 };

@@ -47,6 +47,9 @@ uint8_t* RingBuffer::get_write_buff(size_t size) {
     while(m_buffer_header->write_page != m_buffer_header->read_page.load(std::memory_order_acquire)
          && head + size >= m_buffer_header->tail.load(std::memory_order_acquire)) {
         sem_wait(&m_buffer_header->full_sem);
+        if(m_stop_flag.load(std::memory_order_acquire)) {
+            throw StopRingBufferError("Stop ring buffer");
+        }
     }
     return m_buffer + head;
 }
@@ -66,6 +69,9 @@ uint8_t* RingBuffer::get_read_buff(size_t size) {
     while(tail + size >= m_buffer_header->head.load(std::memory_order_acquire)
           && m_buffer_header->write_page.load(std::memory_order_acquire) == m_buffer_header->read_page) {
         sem_wait(&m_buffer_header->empty_sem);
+        if(m_stop_flag.load(std::memory_order_acquire)) {
+            throw StopRingBufferError("Stop ring buffer");
+        }
     }
     return m_buffer + m_buffer_header->tail;
 }
@@ -74,4 +80,10 @@ void RingBuffer::done_read(size_t size) {
     auto tail = m_buffer_header->tail.load();
     m_buffer_header->tail.store(tail + size, std::memory_order_release);
     sem_post(&m_buffer_header->full_sem);
+}
+
+void RingBuffer::stop() {
+    m_stop_flag.store(true, std::memory_order_release);
+    sem_post(&m_buffer_header->full_sem);
+    sem_post(&m_buffer_header->empty_sem);
 }

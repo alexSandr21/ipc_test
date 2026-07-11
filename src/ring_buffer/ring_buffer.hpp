@@ -25,10 +25,13 @@ public:
     uint8_t* get_read_buff(size_t size);
     void done_read(size_t size);
 
+    void stop();
+
 private:
     SharedBufferHeader *m_buffer_header;
     uint8_t *m_buffer;
     size_t m_buffer_size;
+    std::atomic<bool> m_stop_flag;
 };
 
 #endif // RING_BUFFER_HPP
