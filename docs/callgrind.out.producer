@@ -1,0 +1,16152 @@
+# callgrind format
+version: 1
+creator: callgrind-3.15.0
+pid: 5347
+cmd:  ./IPCTest producer 2048
+part: 1
+
+
+desc: I1 cache: 
+desc: D1 cache: 
+desc: LL cache: 
+
+desc: Timerange: Basic block 0 - 103611338
+desc: Trigger: Program termination
+
+positions: line
+events: Ir
+summary: 979291411
+
+
+ob=(4) /usr/lib/x86_64-linux-gnu/libm-2.31.so
+fl=(114) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/s_sinf.c
+fn=(326) sinf
+26 1
+fi=(241) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/ifunc-fma.h
++4 1
+-1 1
++1 2
+-1 3
+fe=(114)
+-3 1
+
+fl=(107) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/s_sincosf.c
+fn=(312) sincosf
+26 1
+fi=(241)
++4 1
+-1 1
++1 2
+-1 3
+fe=(107)
+-3 1
+
+fl=(106) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/e_logf.c
+fn=(310) logf@@GLIBC_2.27
+27 1
+fi=(241)
++3 1
+-1 1
++1 2
+-1 3
+fe=(106)
+-2 1
+
+fl=(105) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/s_sin.c
+fn=(334) sin
+27 1
+fi=(242) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/ifunc-avx-fma4.h
++6 5
+-1 2
+fe=(105)
+-5 1
+
+fn=(308) cos
+34 1
+fi=(242)
+-1 5
+-1 2
+fe=(105)
++2 1
+
+fl=(110) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/e_log2f.c
+fn=(318) log2f@@GLIBC_2.27
+27 1
+fi=(241)
++3 1
+-1 1
++1 2
+-1 3
+fe=(110)
+-2 1
+
+fl=(103) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/e_exp.c
+fn=(304) __exp_finite@GLIBC_2.15
+27 1
+fi=(242)
++6 5
+-1 2
+fe=(103)
+-5 1
+
+fl=(108) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/e_powf.c
+fn=(314) powf@@GLIBC_2.27
+30 2
+fi=(241)
+-1 1
++1 2
+-1 3
+fe=(108)
++1 1
+
+fl=(112) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/e_asin.c
+fn=(328) __asin_finite@GLIBC_2.15
+27 1
+fi=(113) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/ifunc-fma4.h
++5 5
+-1 2
+fe=(112)
+-4 1
+
+fn=(322) __acos_finite@GLIBC_2.15
+35 1
+fi=(113)
+-3 5
+-1 2
++4 1
+fe=(112)
+
+fl=(115) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/e_exp2f.c
+fn=(330) exp2f@@GLIBC_2.27
+27 1
+fi=(241)
++3 1
+-1 1
++1 2
+-1 3
+fe=(115)
+-2 1
+
+fl=(111) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/e_log.c
+fn=(320) __log_finite@GLIBC_2.15
+27 1
+fi=(242)
++6 5
+-1 2
+fe=(111)
+-5 1
+
+fl=(138) ???
+fn=(2748) 0x000000000000d3d0
+0 5
+
+fn=(2738) 0x000000000000d440
+0 9
+cob=(2) ???
+cfi=(18) ???
+cfn=(2744) 0x0000000004c741f0
+calls=1 0 
+0 152
+0 1
+cfn=(2748)
+calls=1 0 
+0 5
+0 3
+
+fn=(432) 0x000000000000d480
+0 12
+
+fl=(102) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/s_cosf.c
+fn=(302) cosf
+26 1
+fi=(241)
++4 1
+-1 1
++1 2
+-1 3
+fe=(102)
+-3 1
+
+fl=(109) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/e_pow.c
+fn=(316) __pow_finite@GLIBC_2.15
+27 1
+fi=(113)
++5 5
+-1 2
+fe=(109)
+-4 1
+
+fl=(116) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/e_atan2.c
+fn=(332) __atan2_finite@GLIBC_2.15
+26 1
+fi=(242)
++7 5
+-1 2
+fe=(116)
+-6 1
+
+fl=(104) /build/glibc-B3wQXB/glibc-2.31/math/../sysdeps/x86_64/fpu/multiarch/e_expf.c
+fn=(306) expf@@GLIBC_2.27
+27 1
+fi=(241)
++3 1
+-1 1
++1 2
+-1 3
+fe=(104)
+-2 1
+
+ob=(6) /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+fl=(139) ???
+fn=(1794) 0x00000000000109e0
+0 98
+cfn=(1800) 0x000000000000f810
+calls=2 0 
+0 7078
+0 14
+cob=(2)
+cfi=(18)
+cfn=(2086) 0x0000000004a5d4d0
+calls=2 0 
+0 788
+0 32
+cfn=(2100) 0x00000000000105a0
+calls=2 0 
+0 780
+0 14
+
+fn=(1934) 0x0000000000011b30
+0 98
+cob=(2)
+cfi=(18)
+cfn=(1936) 0x0000000004a5d3c0
+calls=14 0 
+0 1160
+0 500
+cfn=(1884) 0x00000000000119e0
+calls=8 0 
+0 240
+0 136
+
+fn=(2392) 0x000000000000ea80
+0 772
+
+fn=(2438) 0x0000000000010f50
+0 4
+
+fn=(2234) _Unwind_GetRegionStart
+0 18
+
+fn=(2340) 0x0000000000010b60
+0 46
+cfn=(1800)
+calls=4 0 
+0 6473
+0 8
+cfn=(1800)
+calls=2 0 
+0 2720
+0 18
+cob=(2)
+cfi=(18)
+cfn=(2334) 0x0000000004a5d410
+calls=6 0 
+0 30
+0 94
+cob=(7) /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.28
+cfi=(140) ???
+cfn=(2218) __gxx_personality_v0
+calls=4 0 
+0 3248
+0 32
+cfn=(2100)
+calls=4 0 
+0 1440
+0 98
+
+fn=(444) 0x0000000000003d10
+0 12
+
+fn=(2016) 0x000000000000ef70
+0 8426
+
+fn=(1884)
+0 1500
+
+fn=(2730) 0x0000000000003c60
+0 5
+
+fn=(1814) _Unwind_Find_FDE
+0 308
+cob=(2)
+cfi=(18)
+cfn=(1816) 0x0000000004a5d320
+calls=14 0 
+0 12545
+0 280
+
+fn=(2100)
+0 3660
+
+fn=(442) __cpu_indicator_init
+0 160
+
+fn=(2090) 0x000000000000ea00
+0 19
+
+fn=(2386) _Unwind_SetIP
+0 6
+
+fn=(1800)
+0 994
+cob=(2)
+cfi=(18)
+cfn=(1808) 0x0000000004a5d510
+calls=14 0 
+0 13969
+0 154
+cob=(2)
+cfi=(18)
+cfn=(1936)
+calls=14 0 
+0 308
+0 1034
+cfn=(2016)
+calls=14 0 
+0 2634
+0 490
+cfn=(2016)
+calls=14 0 
+0 5792
+0 600
+cfn=(2182) 0x000000000000ed90
+calls=8 0 
+0 400
+0 64
+cfn=(2182)
+calls=8 0 
+0 392
+0 24
+
+fn=(1822) 0x0000000000012600
+0 3464
+cfn=(1884)
+calls=14 0 
+0 420
+0 278
+cfn=(1884)
+calls=14 0 
+0 420
+0 1548
+cfn=(1934)
+calls=14 0 
+0 2134
+0 224
+cfn=(1884)
+calls=14 0 
+0 420
+0 406
+
+fn=(1792) _Unwind_RaiseException
+0 40
+cfn=(1794)
+calls=2 0 
+0 8804
+0 68
+cfn=(1800)
+calls=2 0 
+0 3916
+0 12
+cfn=(1800)
+calls=4 0 
+0 6668
+0 66
+cob=(7)
+cfi=(140)
+cfn=(2218)
+calls=4 0 
+0 5473
+0 24
+cfn=(2100)
+calls=4 0 
+0 1440
+0 78
+cob=(2)
+cfi=(18)
+cfn=(2334)
+calls=2 0 
+0 808
+0 76
+cfn=(2340)
+calls=2 0 
+0 14207
+0 10
+cfn=(2392)
+calls=2 0 
+0 772
+0 8
+cfn=(2438)
+calls=2 0 
+0 4
+0 26
+
+fn=(2182)
+0 792
+
+fn=(2720) 0x0000000000003cd0
+0 9
+cob=(2)
+cfi=(18)
+cfn=(2726) 0x0000000004a5d300
+calls=1 0 
+0 152
+0 1
+cfn=(2730)
+calls=1 0 
+0 5
+0 3
+
+fn=(2224) _Unwind_GetLanguageSpecificData
+0 18
+
+fn=(2254) _Unwind_GetIPInfo
+0 42
+
+fn=(2338) _Unwind_GetCFA
+0 24
+
+fn=(2380) _Unwind_SetGR
+0 68
+
+fn=(2460) _Unwind_DeleteException
+0 14
+cob=(7)
+cfi=(140)
+cfn=(2462) 0x00000000000aa5c0
+calls=2 0 
+0 1154
+
+ob=(9) /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_core-amd64-linux.so
+fl=(155) ???
+fn=(2630) 0x0000000000001070
+0 5
+
+fn=(2620) 0x00000000000010e0
+0 9
+cob=(2)
+cfi=(18)
+cfn=(2626) 0x0000000004831040
+calls=1 0 
+0 152
+0 1
+cfn=(2630)
+calls=1 0 
+0 5
+0 3
+
+fn=(702) 0x0000000000001120
+0 12
+
+ob=(2)
+fl=(18)
+fn=(742) 0x00000000049135e0
+0 44
+cob=(5) /usr/lib/x86_64-linux-gnu/libpthread-2.31.so
+cfi=(158) /build/glibc-B3wQXB/glibc-2.31/nptl/pthread_once.c
+cfn=(746) pthread_once
+calls=21 136 
+0 126
+cob=(1) /usr/lib/x86_64-linux-gnu/ld-2.31.so
+cfi=(121) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/x86_64/dl-trampoline.h
+cfn=(367) _dl_runtime_resolve_xsave'2
+calls=1 67 
+0 80041
+0 5
+
+fn=(743) 0x00000000049135e0'2
+0 28
+cob=(5)
+cfi=(158)
+cfn=(747) pthread_once'2
+calls=14 136 
+0 2359
+
+fn=(760) 0x00000000049130b0
+0 14
+cob=(7)
+cfi=(140)
+cfn=(764) std::locale::facet::_S_get_c_name()
+calls=6 0 
+0 18
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 936
+0 5
+
+fn=(772) 0x0000000004914f90
+0 28
+cob=(7)
+cfi=(140)
+cfn=(776) std::locale::facet::_S_get_c_locale()
+calls=13 0 
+0 247
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 3269
+0 5
+
+fn=(796) 0x0000000004913da0
+0 64
+cob=(7)
+cfi=(140)
+cfn=(800) std::locale::_Impl::_M_install_facet(std::locale::id const*, std::locale::facet const*)
+calls=31 0 
+0 12307
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 2384
+0 5
+
+fn=(814) 0x0000000004915270
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1682
+0 5
+
+fn=(906) 0x0000000004913260
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 963
+0 5
+
+fn=(942) 0x00000000049129b0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 938
+0 5
+
+fn=(1228) 0x0000000004914760
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1232) std::basic_ios<wchar_t, std::char_traits<wchar_t> >::init(std::basic_streambuf<wchar_t, std::char_traits<wchar_t> >*)
+calls=3 0 
+0 2652
+cob=(1)
+cfi=(121)
+cfn=(366) _dl_runtime_resolve_xsave
+calls=1 67 
+0 11007
+0 5
+
+fn=(1302) 0x00000000049139d0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 865
+0 5
+
+fn=(1328) 0x000000000010b720
+0 2
+cob=(3) /usr/lib/x86_64-linux-gnu/libc-2.31.so
+cfi=(180) /build/glibc-B3wQXB/glibc-2.31/misc/../sysdeps/unix/syscall-template.S
+cfn=(1330) epoll_create1
+calls=1 78 
+0 6
+
+fn=(1454) 0x000000000010b620
+0 4
+cob=(7)
+cfi=(140)
+cfn=(1456) std::thread::_M_start_thread(std::unique_ptr<std::thread::_State, std::default_delete<std::thread::_State> >, void (*)())
+calls=2 0 
+0 7849
+
+fn=(1490) 0x0000000004a97560
+0 4
+cob=(3)
+cfi=(201) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/memset-vec-unaligned-erms.S
+cfn=(1492) __memset_avx2_unaligned_erms
+calls=2 167 
+0 70
+
+fn=(1514) 0x000000000485b7d0
+0 4
+cob=(3)
+cfi=(173) /build/glibc-B3wQXB/glibc-2.31/setjmp/../sysdeps/x86_64/bsd-_setjmp.S
+cfn=(1282) _setjmp
+calls=1 28 
+0 34
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 837
+0 5
+
+fn=(1524) 0x000000000010b4e0
+0 28
+cob=(3)
+cfi=(205) /build/glibc-B3wQXB/glibc-2.31/posix/nanosleep.c
+cfn=(1526) nanosleep
+calls=14 26 
+0 1232
+
+fn=(1636) 0x000000000010b590
+0 28
+cob=(7)
+cfi=(140)
+cfn=(1638) std::ostream& std::ostream::_M_insert<unsigned long>(unsigned long)
+calls=14 0 
+0 9232
+
+fn=(1712) 0x000000000010b780
+0 2
+cob=(5)
+cfi=(223) /build/glibc-B3wQXB/glibc-2.31/nptl/../sysdeps/unix/sysv/linux/read.c
+cfn=(1714) read
+calls=1 25 
+0 48
+
+fn=(1808)
+0 28
+cob=(6)
+cfi=(139)
+cfn=(1814)
+calls=13 0 
+0 9423
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 4513
+0 5
+
+fn=(2522) 0x000000000485b7b0
+0 4
+cob=(3)
+cfi=(229) /build/glibc-B3wQXB/glibc-2.31/stdlib/cxa_thread_atexit_impl.c
+cfn=(2526) __call_tls_dtors
+calls=1 145 
+0 12
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 975
+0 5
+
+fn=(2618) 0x0000000000110b28
+0 4
+
+fn=(374) 0x000000000485b5d0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 920
+0 5
+
+fn=(412) 0x0000000004a975e0
+0 2
+cob=(3)
+cfi=(133) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strrchr-avx2.S
+cfn=(414) __strrchr_avx2
+calls=1 42 
+0 43
+
+fn=(450) 0x000000000490e000
+0 7
+
+fn=(472) 0x00000000049132d0
+0 16
+cob=(3)
+cfi=(141) /build/glibc-B3wQXB/glibc-2.31/stdlib/cxa_atexit.c
+cfn=(476) __cxa_atexit
+calls=7 69 
+0 504
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 1007
+0 5
+
+fn=(868) 0x0000000004913d10
+0 256
+cob=(3)
+cfi=(163) /build/glibc-B3wQXB/glibc-2.31/wcsmbs/wctob.c
+cfn=(872) wctob
+calls=127 31 
+0 2794
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 899
+0 5
+
+fn=(898) 0x0000000004a97460
+0 136
+cob=(3)
+cfi=(169) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strlen-avx2.S
+cfn=(900) __strlen_avx2
+calls=68 42 
+0 1164
+
+fn=(912) 0x0000000004912980
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1601
+0 5
+
+fn=(1068) 0x0000000004914e30
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1420
+0 5
+
+fn=(1100) 0x0000000004914860
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 860
+0 5
+
+fn=(1128) 0x00000000049124d0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 847
+0 5
+
+fn=(1150) 0x0000000004915300
+0 16
+cob=(7)
+cfi=(140)
+cfn=(1154) std::ios_base::_M_init()
+calls=7 0 
+0 658
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 2521
+0 5
+
+fn=(1292) 0x000000000010b510
+0 6
+cob=(3)
+cfi=(169)
+cfn=(900)
+calls=3 42 
+0 52
+
+fn=(1298) 0x000000000010b4c0
+0 2
+cob=(7)
+cfi=(140)
+cfn=(1300) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::compare(char const*) const
+calls=1 0 
+0 1781
+
+fn=(1310) 0x000000000010b480
+0 2
+cob=(5)
+cfi=(177) /build/glibc-B3wQXB/glibc-2.31/nptl/../csu/errno-loc.c
+cfn=(1312) __errno_location
+calls=1 25 
+0 4
+
+fn=(1364) 0x000000000485b640
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 819
+0 5
+
+fn=(1438) 0x000000000010b7a0
+0 6
+cob=(3)
+cfi=(194) /build/glibc-B3wQXB/glibc-2.31/signal/sigaddset.c
+cfn=(1440) sigaddset
+calls=3 26 
+0 42
+
+fn=(1596) 0x00000000049158d0
+0 84
+cob=(3)
+cfi=(215) /build/glibc-B3wQXB/glibc-2.31/libio/iofwrite.c
+cfn=(1600) fwrite
+calls=41 31 
+0 6804
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 2769
+0 5
+
+fn=(1816)
+0 28
+cob=(3)
+cfi=(226) /build/glibc-B3wQXB/glibc-2.31/elf/dl-iteratephdr.c
+cfn=(1820) dl_iterate_phdr
+calls=13 34 
+0 8851
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 3661
+0 5
+
+fn=(2472) 0x000000000010b870
+0 4
+cob=(7)
+cfi=(140)
+cfn=(2474) std::exception::~exception()
+calls=2 0 
+0 4
+
+fn=(2654) 0x0000000004850db8
+0 4
+
+fn=(2702) 0x0000000004913fe0
+0 4
+cob=(7)
+cfi=(140)
+cfn=(2706) std::error_category::~error_category()
+calls=1 0 
+0 2
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 860
+0 5
+
+fn=(2754) 0x0000000004d1afa8
+0 4
+
+fn=(494) 0x00000000049147e0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 808
+0 5
+
+fn=(500) 0x0000000004913010
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 789
+0 5
+
+fn=(688) 0x000000000484d000
+0 7
+
+fn=(838) 0x0000000004914a80
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1322
+0 5
+
+fn=(862) 0x0000000004914bb0
+0 4
+cob=(3)
+cfi=(162) /build/glibc-B3wQXB/glibc-2.31/locale/uselocale.c
+cfn=(866) uselocale
+calls=1 30 
+0 22
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 870
+0 5
+
+fn=(1144) 0x0000000004915250
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1148) std::basic_ios<char, std::char_traits<char> >::init(std::basic_streambuf<char, std::char_traits<char> >*)
+calls=3 0 
+0 2970
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 15062
+0 5
+
+fn=(1174) 0x0000000004915f10
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1178) bool std::has_facet<std::ctype<char> >(std::locale const&)
+calls=3 0 
+0 522
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 2748
+0 5
+
+fn=(1196) 0x00000000049123a0
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1200) std::ctype<char> const& std::use_facet<std::ctype<char> >(std::locale const&)
+calls=3 0 
+0 516
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1159
+0 5
+
+fn=(1246) 0x0000000004912320
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1250) std::ctype<wchar_t> const& std::use_facet<std::ctype<wchar_t> >(std::locale const&)
+calls=3 0 
+0 357
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1106
+0 5
+
+fn=(1306) 0x00000000049151b0
+0 4
+cob=(3)
+cfi=(170) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/memcmp-avx2-movbe.S
+cfn=(904) __memcmp_avx2_movbe
+calls=1 59 
+0 46
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 867
+0 5
+
+fn=(1410) 0x000000000010b820
+0 4
+cob=(5)
+cfi=(189) /build/glibc-B3wQXB/glibc-2.31/nptl/sem_init.c
+cfn=(1412) sem_init@@GLIBC_2.2.5
+calls=2 29 
+0 22
+
+fn=(1414) 0x000000000010b880
+0 8
+cob=(5)
+cfi=(190) /build/glibc-B3wQXB/glibc-2.31/nptl/../sysdeps/unix/sysv/linux/close.c
+cfn=(1416) close
+calls=4 26 
+0 141
+
+fn=(1444) 0x000000000010b680
+0 2
+cob=(5)
+cfi=(196) /build/glibc-B3wQXB/glibc-2.31/nptl/pthread_sigmask.c
+cfn=(1446) pthread_sigmask
+calls=1 27 
+0 27
+
+fn=(1718) 0x000000000010b600
+0 2
+cob=(3)
+cfi=(224) /build/glibc-B3wQXB/glibc-2.31/misc/../sysdeps/unix/sysv/linux/eventfd_write.c
+cfn=(1720) eventfd_write
+calls=1 25 
+0 60
+
+fn=(1732) 0x000000000010b860
+0 4
+cob=(7)
+cfi=(140)
+cfn=(1734) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_create(unsigned long&, unsigned long)
+calls=2 0 
+0 1206
+
+fn=(1764) 0x0000000004913e00
+0 12
+cob=(1)
+cfi=(225) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/x86_64/tls_get_addr.S
+cfn=(1768) __tls_get_addr
+calls=5 29 
+0 60
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 945
+0 5
+
+fn=(2382) 0x0000000004915ec0
+0 4
+cob=(6)
+cfi=(139)
+cfn=(2386)
+calls=1 0 
+0 3
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 810
+0 5
+
+fn=(2478) 0x0000000004912540
+0 4
+cob=(7)
+cfi=(140)
+cfn=(2482) __cxa_free_exception
+calls=1 0 
+0 96
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 898
+0 5
+
+fn=(2512) 0x000000000010b660
+0 12
+cob=(7)
+cfi=(140)
+cfn=(2514) operator delete(void*, unsigned long)
+calls=6 0 
+0 1216
+
+fn=(2626)
+0 2
+cob=(3)
+cfi=(238) /build/glibc-B3wQXB/glibc-2.31/stdlib/cxa_finalize.c
+cfn=(2604) __cxa_finalize
+calls=1 30 
+0 150
+
+fn=(2726)
+0 2
+cob=(3)
+cfi=(238)
+cfn=(2604)
+calls=1 30 
+0 150
+
+fn=(106) 0x00000000040010f0
+0 2
+cob=(1)
+cfi=(36) /build/glibc-B3wQXB/glibc-2.31/elf/dl-error-skeleton.c
+cfn=(108) _dl_catch_error
+calls=1 225 
+0 2853
+
+fn=(428) 0x0000000004c74000
+0 7
+
+fn=(438) 0x0000000004a5d000
+0 7
+
+fn=(488) 0x0000000004913220
+0 2
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 2572
+0 5
+
+fn=(754) 0x00000000049130e0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 78420
+0 5
+
+fn=(808) 0x00000000049136d0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 963
+0 5
+
+fn=(844) 0x00000000049123b0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 945
+0 5
+
+fn=(886) 0x0000000004913c00
+0 24
+cob=(7)
+cfi=(140)
+cfn=(890) std::ctype<wchar_t>::_M_convert_to_wmask(unsigned short) const
+calls=11 0 
+0 3600
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1965
+0 5
+
+fn=(892) 0x0000000004913240
+0 20
+cob=(3)
+cfi=(168) /build/glibc-B3wQXB/glibc-2.31/wctype/wctype_l.c
+cfn=(896) wctype_l
+calls=9 27 
+0 3445
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 981
+0 5
+
+fn=(972) 0x0000000004912760
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1371
+0 5
+
+fn=(1180) 0x0000000004914ec0
+0 96
+cob=(7)
+cfi=(140)
+cfn=(1184) __dynamic_cast
+calls=47 0 
+0 4554
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1735
+0 5
+
+fn=(1390) 0x000000000484d4e0
+0 4
+cob=(5)
+cfi=(185) /build/glibc-B3wQXB/glibc-2.31/nptl/pthread_setcancelstate.c
+cfn=(1394) pthread_setcancelstate
+calls=1 26 
+0 26
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 883
+0 5
+
+fn=(1472) 0x000000000485b690
+0 4
+cob=(3)
+cfi=(188) /build/glibc-B3wQXB/glibc-2.31/misc/../sysdeps/unix/sysv/linux/mmap64.c
+cfn=(1408) mmap
+calls=1 48 
+0 20
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 847
+0 5
+
+fn=(1502) 0x000000000485b5b0
+0 4
+cob=(3)
+cfi=(204) /build/glibc-B3wQXB/glibc-2.31/misc/../sysdeps/unix/sysv/linux/x86_64/clone.S
+cfn=(1506) clone
+calls=1 50 
+0 19
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 807
+0 5
+
+fn=(1588) 0x0000000004915ef0
+0 112
+cob=(7)
+cfi=(140)
+cfn=(1592) std::ostream::sentry::sentry(std::ostream&)
+calls=55 0 
+0 1155
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 831
+0 5
+
+fn=(1614) 0x0000000004a97310
+0 2
+cob=(3)
+cfi=(143) /build/glibc-B3wQXB/glibc-2.31/malloc/malloc.c
+cfn=(514) malloc
+calls=1 3023 
+0 1458
+
+fn=(1668) 0x000000000010b470
+0 28
+cob=(7)
+cfi=(140)
+cfn=(1670) std::ostream::put(char)
+calls=14 0 
+0 5512
+
+fn=(1674) 0x0000000004914770
+0 28
+cob=(3)
+cfi=(220) /build/glibc-B3wQXB/glibc-2.31/libio/putc.c
+cfn=(1678) putc
+calls=13 25 
+0 3367
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 1104
+0 5
+
+fn=(1758) 0x0000000004914a40
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1762) __cxa_get_globals
+calls=3 0 
+0 63
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 1745
+0 5
+
+fn=(2484) 0x000000000010b7f0
+0 4
+cob=(7)
+cfi=(140)
+cfn=(2486) std::thread::join()
+calls=2 0 
+0 1070
+
+fn=(2582) 0x0000000004914510
+0 6
+cob=(7)
+cfi=(140)
+cfn=(1692) std::ostream::flush()
+calls=2 0 
+0 190
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 867
+0 5
+
+fn=(2672) 0x000000000486b538
+0 4
+
+fn=(462) 0x0000000004913d90
+0 4
+cob=(7)
+cfi=(140)
+cfn=(468) std::error_category::error_category()
+calls=1 0 
+0 5
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 840
+0 5
+
+fn=(716) 0x000000000010b000
+0 7
+
+fn=(732) 0x00000000049135a0
+0 44
+cob=(7)
+cfi=(140)
+cfn=(736) std::locale::locale()
+calls=21 0 
+0 777
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 80846
+0 5
+
+fn=(820) 0x0000000004913b20
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1480
+0 5
+
+fn=(826) 0x00000000049150d0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1481
+0 5
+
+fn=(874) 0x0000000004915720
+0 512
+cob=(3)
+cfi=(164) /build/glibc-B3wQXB/glibc-2.31/wcsmbs/btowc.c
+cfn=(878) btowc
+calls=255 33 
+0 11365
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 842
+0 5
+
+fn=(950) 0x0000000004913400
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1571
+0 5
+
+fn=(986) 0x0000000004915bb0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1387
+0 5
+
+fn=(1054) 0x0000000004914390
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1399
+0 5
+
+fn=(1188) 0x0000000004914d00
+0 16
+cob=(3)
+cfi=(172) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strcmp-avx2.S
+cfn=(1194) __strcmp_avx2
+calls=7 79 
+0 147
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 865
+0 5
+
+fn=(1216) 0x00000000049122c0
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1220) bool std::has_facet<std::num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > > >(std::locale const&)
+calls=3 0 
+0 363
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1495
+0 5
+
+fn=(1276) 0x000000000010b610
+0 6
+cob=(3)
+cfi=(141)
+cfn=(476)
+calls=3 69 
+0 216
+
+fn=(1314) 0x000000000010b760
+0 2
+cob=(3)
+cfi=(178) /build/glibc-B3wQXB/glibc-2.31/stdlib/../stdlib/strtol.c
+cfn=(1316) strtol
+calls=1 105 
+0 163
+
+fn=(1320) 0x000000000010b650
+0 18
+cob=(7)
+cfi=(140)
+cfn=(1322) operator new(unsigned long)
+calls=9 0 
+0 1836
+
+fn=(1374) 0x000000000484d4f0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 824
+0 5
+
+fn=(1386) 0x000000000484d5c0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 952
+0 5
+
+fn=(1426) 0x000000000010b710
+0 2
+cob=(3)
+cfi=(192) /build/glibc-B3wQXB/glibc-2.31/termios/../sysdeps/unix/sysv/linux/tcsetattr.c
+cfn=(1428) tcsetattr
+calls=1 45 
+0 67
+
+fn=(1476) 0x000000000485b870
+0 4
+cob=(3)
+cfi=(180)
+cfn=(1480) mprotect
+calls=1 78 
+0 6
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 911
+0 5
+
+fn=(1666) 0x0000000004a975a0
+0 82
+cob=(3)
+cfi=(176) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S
+cfn=(1384) __mempcpy_avx_unaligned_erms
+calls=41 212 
+0 744
+
+fn=(1754) 0x000000000010b800
+0 4
+cob=(7)
+cfi=(140)
+cfn=(1756) __cxa_throw
+calls=2 0 
+0 47909
+
+fn=(1776) 0x0000000004915d10
+0 4
+cob=(7)
+cfi=(140)
+cfn=(1780) std::get_unexpected()
+calls=1 0 
+0 4
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 850
+0 5
+
+fn=(1782) 0x00000000049157b0
+0 4
+cob=(7)
+cfi=(140)
+cfn=(1786) std::get_terminate()
+calls=1 0 
+0 4
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 817
+0 5
+
+fn=(2450) 0x00000000049137c0
+0 4
+cob=(7)
+cfi=(140)
+cfn=(2454) __cxa_get_globals_fast
+calls=1 0 
+0 21
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 836
+0 5
+
+fn=(2488) 0x0000000004916100
+0 4
+cob=(5)
+cfi=(227) /build/glibc-B3wQXB/glibc-2.31/nptl/pthread_join.c
+cfn=(2492) pthread_join
+calls=1 23 
+0 134
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 901
+0 5
+
+fn=(2542) 0x0000000004a97330
+0 4
+cob=(3)
+cfi=(143)
+cfn=(1750) free
+calls=2 3087 
+0 20
+
+fn=(2586) 0x0000000004915530
+0 6
+cob=(7)
+cfi=(140)
+cfn=(2590) std::basic_ostream<wchar_t, std::char_traits<wchar_t> >::flush()
+calls=2 0 
+0 190
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 1160
+0 5
+
+fn=(2644) 0x000000000484d3a0
+0 2
+cob=(3)
+cfi=(238)
+cfn=(2604)
+calls=1 30 
+0 150
+
+fn=(2744)
+0 2
+cob=(3)
+cfi=(238)
+cfn=(2604)
+calls=1 30 
+0 150
+
+fn=(526) 0x0000000004a97510
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1082
+0 5
+
+fn=(538) 0x0000000004a97450
+0 24
+cob=(1)
+cfi=(8) /build/glibc-B3wQXB/glibc-2.31/elf/dl-tunables.c
+cfn=(26) __tunable_get_val
+calls=11 368 
+0 218
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 965
+0 5
+
+fn=(728) 0x000000000010b7b0
+0 6
+cob=(7)
+cfi=(140)
+cfn=(730) std::ios_base::Init::Init()
+calls=3 0 
+0 114657
+
+fn=(780) 0x00000000049131c0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 2204
+0 5
+
+fn=(802) 0x00000000049134d0
+0 248
+cob=(7)
+cfi=(140)
+cfn=(806) std::locale::id::_M_id() const
+calls=123 0 
+0 1161
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 841
+0 5
+
+fn=(918) 0x0000000004914950
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1493
+0 5
+
+fn=(1202) 0x0000000004914e80
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1206) bool std::has_facet<std::num_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > > >(std::locale const&)
+calls=3 0 
+0 363
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1495
+0 5
+
+fn=(1222) 0x00000000049136e0
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1226) std::num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > > const& std::use_facet<std::num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > > >(std::locale const&)
+calls=3 0 
+0 357
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1527
+0 5
+
+fn=(1234) 0x0000000004915de0
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1238) std::basic_ios<wchar_t, std::char_traits<wchar_t> >::_M_cache_locale(std::locale const&)
+calls=3 0 
+0 2289
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 9607
+0 5
+
+fn=(1332) 0x000000000010b6e0
+0 2
+cob=(3)
+cfi=(180)
+cfn=(1334) eventfd
+calls=1 78 
+0 6
+
+fn=(1344) 0x000000000010b4a0
+0 6
+cob=(7)
+cfi=(140)
+cfn=(1346) std::_Rb_tree_insert_and_rebalance(bool, std::_Rb_tree_node_base*, std::_Rb_tree_node_base*, std::_Rb_tree_node_base&)
+calls=3 0 
+0 64
+
+fn=(1350) 0x000000000010b830
+0 2
+cob=(8) /usr/lib/x86_64-linux-gnu/librt-2.31.so
+cfi=(181) /build/glibc-B3wQXB/glibc-2.31/rt/../sysdeps/posix/shm_open.c
+cfn=(1352) shm_open
+calls=1 35 
+0 6939
+
+fn=(1434) 0x000000000010b6f0
+0 2
+cob=(3)
+cfi=(193) /build/glibc-B3wQXB/glibc-2.31/signal/sigempty.c
+cfn=(1436) sigemptyset
+calls=1 25 
+0 29
+
+fn=(1448) 0x000000000010b560
+0 2
+cob=(3)
+cfi=(197) /build/glibc-B3wQXB/glibc-2.31/misc/../sysdeps/unix/sysv/linux/signalfd.c
+cfn=(1450) signalfd
+calls=1 26 
+0 8
+
+fn=(1458) 0x00000000049141b0
+0 4
+cob=(5)
+cfi=(198) /build/glibc-B3wQXB/glibc-2.31/nptl/pthread_create.c
+cfn=(1462) pthread_create@@GLIBC_2.2.5
+calls=1 625 
+0 879
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 6925
+0 5
+
+fn=(1510) 0x000000000485b950
+0 4
+cob=(3)
+cfi=(134) /build/glibc-B3wQXB/glibc-2.31/ctype/ctype-info.c
+cfn=(416) __ctype_init
+calls=1 29 
+0 17
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 906
+0 5
+
+fn=(1544) 0x000000000010b490
+0 78368
+cob=(7)
+cfi=(140)
+cfn=(1546) std::chrono::_V2::system_clock::now()
+calls=39184 0 
+0 1489993
+
+fn=(1648) 0x00000000049159d0
+0 28
+cob=(7)
+cfi=(140)
+cfn=(1652) std::ostreambuf_iterator<char, std::char_traits<char> > std::num_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >::_M_insert_int<unsigned long>(std::ostreambuf_iterator<char, std::char_traits<char> >, std::ios_base&, char, unsigned long) const
+calls=13 0 
+0 4111
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 1845
+0 5
+
+fn=(1696) 0x0000000004916040
+0 40
+cob=(3)
+cfi=(222) /build/glibc-B3wQXB/glibc-2.31/libio/iofflush.c
+cfn=(1700) fflush
+calls=19 32 
+0 1425
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 906
+0 5
+
+fn=(1736) 0x00000000049129d0
+0 4
+cob=(7)
+cfi=(140)
+cfn=(1322)
+calls=1 0 
+0 225
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 948
+0 5
+
+fn=(2086)
+0 4
+cob=(5)
+cfi=(158)
+cfn=(746)
+calls=1 136 
+0 6
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 773
+0 5
+
+fn=(2220) 0x00000000049137e0
+0 12
+cob=(6)
+cfi=(139)
+cfn=(2224)
+calls=5 0 
+0 15
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1003
+0 5
+
+fn=(2334)
+0 16
+cob=(6)
+cfi=(139)
+cfn=(2338)
+calls=7 0 
+0 21
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 796
+0 5
+
+fn=(2446) 0x000000000010b7e0
+0 4
+cob=(7)
+cfi=(140)
+cfn=(2448) __cxa_end_catch
+calls=2 0 
+0 3036
+
+fn=(2516) 0x0000000004913100
+0 12
+cob=(7)
+cfi=(140)
+cfn=(1744) operator delete(void*)
+calls=5 0 
+0 430
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 757
+0 5
+
+fn=(2528) 0x000000000485b840
+0 4
+cob=(3)
+cfi=(230) /build/glibc-B3wQXB/glibc-2.31/malloc/thread-freeres.c
+cfn=(2532) __libc_thread_freeres
+calls=1 31 
+0 748
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 1958
+0 5
+
+fn=(110) 0x0000000004001090
+0 36
+cob=(1)
+cfi=(36)
+cfn=(112) _dl_catch_exception
+calls=18 175 
+0 44329
+
+fn=(352) 0x000000000485b000
+0 3
+cob=(5)
+cfi=(118) /build/glibc-B3wQXB/glibc-2.31/nptl/nptl-init.c
+cfn=(354) __pthread_initialize_minimal
+calls=1 244 
+0 4623
+0 2
+
+fn=(360) 0x000000000485ba30
+0 2
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 1043
+0 5
+
+fn=(380) 0x000000000485b940
+0 2
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 1345
+0 5
+
+fn=(510) 0x0000000004912ef0
+0 28
+cob=(3)
+cfi=(143)
+cfn=(514)
+calls=13 3023 
+0 3790
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 76373
+0 5
+
+fn=(698) 0x0000000004831000
+0 7
+
+fn=(766) 0x00000000049124f0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 4200
+0 5
+
+fn=(786) 0x0000000004914140
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 985
+0 5
+
+fn=(832) 0x0000000004914620
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 2424
+0 5
+
+fn=(924) 0x0000000004912d30
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1468
+0 5
+
+fn=(1032) 0x0000000004913d70
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1508
+0 5
+
+fn=(1162) 0x0000000004914a60
+0 16
+cob=(7)
+cfi=(140)
+cfn=(1166) std::locale::~locale()
+calls=7 0 
+0 56
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 802
+0 5
+
+fn=(1252) 0x0000000004912c10
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1256) bool std::has_facet<std::num_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > > >(std::locale const&)
+calls=3 0 
+0 363
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1495
+0 5
+
+fn=(1338) 0x000000000010b740
+0 6
+cob=(3)
+cfi=(180)
+cfn=(1340) epoll_ctl
+calls=3 78 
+0 21
+
+fn=(1380) 0x000000000484d480
+0 2
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 888
+0 5
+
+fn=(1396) 0x000000000484d6b0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 687
+0 5
+
+fn=(1422) 0x000000000010b6a0
+0 2
+cob=(3)
+cfi=(191) /build/glibc-B3wQXB/glibc-2.31/termios/../sysdeps/unix/sysv/linux/tcgetattr.c
+cfn=(1424) tcgetattr
+calls=1 34 
+0 38
+
+fn=(1566) 0x000000000010b6b0
+0 154712
+cob=(5)
+cfi=(211) /build/glibc-B3wQXB/glibc-2.31/nptl/sem_wait.c
+cfn=(1568) sem_wait@@GLIBC_2.2.5
+calls=77356 25 
+0 1469989
+
+fn=(1746) 0x0000000004913960
+0 26
+cob=(3)
+cfi=(143)
+cfn=(1750)
+calls=12 3087 
+0 987
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 1009
+0 5
+
+fn=(1936)
+0 56
+cob=(3)
+cfi=(169)
+cfn=(900)
+calls=27 42 
+0 544
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 863
+0 5
+
+fn=(2376) 0x0000000004912690
+0 8
+cob=(6)
+cfi=(139)
+cfn=(2380)
+calls=3 0 
+0 51
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 824
+0 5
+
+fn=(2662) 0x000000000485b580
+0 2
+cob=(3)
+cfi=(238)
+cfn=(2604)
+calls=1 30 
+0 150
+
+fn=(2718) 0x00000000049fe334
+0 4
+
+fn=(44) 0x00000000040010a0
+0 100
+cob=(1)
+cfi=(19) /build/glibc-B3wQXB/glibc-2.31/elf/dl-minimal.c
+cfn=(46) malloc
+calls=50 49 
+0 1375
+
+fn=(92) 0x0000000004001080
+0 16
+cob=(1)
+cfi=(19)
+cfn=(94) free
+calls=8 109 
+0 40
+
+fn=(394) 0x000000000485ba10
+0 12
+cob=(1)
+cfi=(8)
+cfn=(26)
+calls=5 368 
+0 95
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 1007
+0 5
+
+fn=(936) 0x0000000004913fc0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1466
+0 5
+
+fn=(1138) 0x0000000004912fd0
+0 16
+cob=(7)
+cfi=(140)
+cfn=(1142) std::ios_base::ios_base()
+calls=7 0 
+0 686
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 870
+0 5
+
+fn=(1258) 0x0000000004914bd0
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1262) std::num_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > > const& std::use_facet<std::num_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > > >(std::locale const&)
+calls=3 0 
+0 357
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1543
+0 5
+
+fn=(1264) 0x0000000004914590
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1268) bool std::has_facet<std::num_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > > >(std::locale const&)
+calls=3 0 
+0 363
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1548
+0 5
+
+fn=(1354) 0x000000000484d6e0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 1716
+0 5
+
+fn=(1370) 0x000000000484d4b0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 819
+0 5
+
+fn=(1406) 0x000000000010b850
+0 2
+cob=(3)
+cfi=(188)
+cfn=(1408)
+calls=1 48 
+0 20
+
+fn=(1494) 0x000000000485b760
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 989
+0 5
+
+fn=(1556) 0x000000000010b5e0
+0 156738
+cob=(5)
+cfi=(210) /build/glibc-B3wQXB/glibc-2.31/nptl/sem_post.c
+cfn=(1558) sem_post@@GLIBC_2.2.5
+calls=78369 34 
+0 1474312
+
+fn=(1584) 0x000000000010b6c0
+0 56
+cob=(7)
+cfi=(140)
+cfn=(1586) std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long)
+calls=28 0 
+0 10640
+
+fn=(1640) 0x0000000004913cc0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 2056
+0 5
+
+fn=(1728) 0x000000000010b550
+0 4
+cob=(7)
+cfi=(140)
+cfn=(1730) __cxa_allocate_exception
+calls=2 0 
+0 1721
+
+fn=(1742) 0x000000000010b630
+0 10
+cob=(7)
+cfi=(140)
+cfn=(1744)
+calls=5 0 
+0 1362
+
+fn=(1770) 0x0000000004914ab0
+0 4
+cob=(7)
+cfi=(140)
+cfn=(1774) __cxa_init_primary_exception
+calls=1 0 
+0 29
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 2605
+0 5
+
+fn=(2230) 0x0000000004912550
+0 12
+cob=(6)
+cfi=(139)
+cfn=(2234)
+calls=5 0 
+0 15
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 949
+0 5
+
+fn=(2456) 0x0000000004913200
+0 4
+cob=(6)
+cfi=(139)
+cfn=(2460)
+calls=1 0 
+0 136
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 1985
+0 5
+
+fn=(2552) 0x000000000485b9c0
+0 4
+cob=(3)
+cfi=(180)
+cfn=(2556) madvise
+calls=1 78 
+0 6
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 884
+0 5
+
+fn=(2690) 0x0000000004912e30
+0 6
+cob=(7)
+cfi=(140)
+cfn=(2694) std::_V2::error_category::~error_category()
+calls=2 0 
+0 4
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 902
+0 5
+
+fn=(40) 0x00000000040010c0
+0 46
+cob=(3)
+cfi=(143)
+cfn=(1488) calloc
+calls=2 3366 
+0 526
+cob=(1)
+cfi=(19)
+cfn=(42) calloc
+calls=21 92 
+0 802
+
+fn=(850) 0x00000000049128a0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 27677
+0 5
+
+fn=(856) 0x00000000049137b0
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 26849
+0 5
+
+fn=(902) 0x0000000004a97590
+0 98
+cob=(3)
+cfi=(170)
+cfn=(904)
+calls=49 59 
+0 1107
+
+fn=(930) 0x0000000004914f80
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 2583
+0 5
+
+fn=(1018) 0x0000000004916080
+0 2
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 860
+0 5
+
+fn=(1156) 0x00000000049145e0
+0 16
+cob=(7)
+cfi=(140)
+cfn=(1160) std::locale::operator=(std::locale const&)
+calls=7 0 
+0 119
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 806
+0 5
+
+fn=(1168) 0x00000000049154c0
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1172) std::basic_ios<char, std::char_traits<char> >::_M_cache_locale(std::locale const&)
+calls=3 0 
+0 2607
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 11235
+0 5
+
+fn=(1210) 0x00000000049127e0
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1214) std::num_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > > const& std::use_facet<std::num_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > > >(std::locale const&)
+calls=3 0 
+0 357
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1520
+0 5
+
+fn=(1240) 0x0000000004913050
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1244) bool std::has_facet<std::ctype<wchar_t> >(std::locale const&)
+calls=3 0 
+0 363
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1088
+0 5
+
+fn=(1270) 0x00000000049158b0
+0 8
+cob=(7)
+cfi=(140)
+cfn=(1274) std::num_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > > const& std::use_facet<std::num_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > > >(std::locale const&)
+calls=3 0 
+0 357
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1544
+0 5
+
+fn=(1294) 0x000000000010b5f0
+0 10
+cob=(3)
+cfi=(176)
+cfn=(1296) __memcpy_avx_unaligned_erms
+calls=5 225 
+0 63
+
+fn=(1402) 0x000000000010b750
+0 2
+cob=(3)
+cfi=(187) /build/glibc-B3wQXB/glibc-2.31/misc/../sysdeps/unix/sysv/linux/ftruncate64.c
+cfn=(1404) ftruncate
+calls=1 29 
+0 6
+
+fn=(1466) 0x000000000485b8f0
+0 8
+cob=(3)
+cfi=(200) /build/glibc-B3wQXB/glibc-2.31/misc/../sysdeps/unix/sysv/linux/getpagesize.c
+cfn=(1470) getpagesize
+calls=3 27 
+0 18
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 848
+0 5
+
+fn=(1482) 0x000000000485b9f0
+0 4
+cob=(1)
+cfi=(34) /build/glibc-B3wQXB/glibc-2.31/elf/../elf/dl-tls.c
+cfn=(1486) _dl_allocate_tls
+calls=1 529 
+0 504
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 1464
+0 5
+
+fn=(1536) 0x000000000010b530
+0 4
+cob=(3)
+cfi=(208) /build/glibc-B3wQXB/glibc-2.31/misc/../sysdeps/unix/sysv/linux/epoll_wait.c
+cfn=(1538) epoll_wait
+calls=2 28 
+0 102
+
+fn=(1548) 0x0000000004912950
+0 78368
+cob=(3)
+cfi=(209) /build/glibc-B3wQXB/glibc-2.31/time/../sysdeps/unix/sysv/linux/clock_gettime.c
+cfn=(1552) clock_gettime@@GLIBC_2.17
+calls=39183 31 
+0 822843
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 1017
+0 5
+
+fn=(1690) 0x000000000010b5a0
+0 28
+cob=(7)
+cfi=(140)
+cfn=(1692)
+calls=14 0 
+0 2166
+
+fn=(1788) 0x0000000004913b90
+0 4
+cob=(6)
+cfi=(139)
+cfn=(1792)
+calls=1 0 
+0 15704
+cob=(1)
+cfi=(121)
+cfn=(366)
+calls=1 67 
+0 27742
+0 5
+
+fn=(2250) 0x0000000004914990
+0 12
+cob=(6)
+cfi=(139)
+cfn=(2254)
+calls=5 0 
+0 35
+cob=(1)
+cfi=(121)
+cfn=(367)
+calls=1 67 
+0 876
+0 5
+
+fn=(2442) 0x000000000010b500
+0 4
+cob=(7)
+cfi=(140)
+cfn=(2444) __cxa_begin_catch
+calls=2 0 
+0 102
+
+fn=(2508) 0x000000000010b520
+0 4
+cob=(7)
+cfi=(140)
+cfn=(2510) std::thread::_State::~_State()
+calls=2 0 
+0 4
+
+fn=(2602) 0x000000000010b460
+0 2
+cob=(3)
+cfi=(238)
+cfn=(2604)
+calls=1 30 
+0 150
+
+fn=(2636) 0x000000000483129c
+0 4
+
+fn=(2680) 0x0000000004912060
+0 2
+cob=(3)
+cfi=(238)
+cfn=(2604)
+calls=1 30 
+0 2181
+
+fn=(2736) 0x0000000004a6e058
+0 4
+
+ob=(10) /mnt/home/alex/repo/ipc_test/build-release/IPCTest
+fl=(156) ???
+fn=(714) __libc_csu_init
+0 15
+cob=(2)
+cfi=(18)
+cfn=(716)
+calls=1 0 
+0 7
+0 8
+cfn=(720) 0x00000000000050c0
+calls=1 0 
+0 12
+0 12
+cfn=(1280) _GLOBAL__sub_I_kBufferName
+calls=1 0 
+0 108
+cfn=(1278) _GLOBAL__sub_I__ZN10RingBufferC2EPKcmb
+calls=1 0 
+0 108
+cfn=(726) _GLOBAL__sub_I_main
+calls=1 0 
+0 114696
+0 20
+
+fn=(1290) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string<std::allocator<char> >(char const*, std::allocator<char> const&)
+0 51
+cob=(2)
+cfi=(18)
+cfn=(1292)
+calls=3 0 
+0 58
+0 59
+cob=(2)
+cfi=(18)
+cfn=(1732)
+calls=1 0 
+0 969
+0 8
+cob=(2)
+cfi=(18)
+cfn=(1294)
+calls=1 0 
+0 13
+0 8
+cob=(2)
+cfi=(18)
+cfn=(1294)
+calls=2 0 
+0 32
+0 9
+
+fn=(1418) XorShift32Generator::XorShift32Generator()
+0 3
+
+fn=(2496) StopEvent::in_action()
+0 11
+cob=(2)
+cfi=(18)
+cfn=(1728)
+calls=1 0 
+0 1479
+0 25
+cfn=(1740) BaseError::BaseError(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+calls=1 0 
+0 59
+0 9
+cob=(2)
+cfi=(18)
+cfn=(1754)
+calls=1 0 
+0 15780
+
+fn=(1280)
+0 4
+cob=(2)
+cfi=(18)
+cfn=(728)
+calls=1 0 
+0 25
+0 5
+cob=(2)
+cfi=(18)
+cfn=(1276)
+calls=1 0 
+0 74
+
+fn=(1520) std::thread::_State_impl<std::thread::_Invoker<std::tuple<void (BaseService::*)(), BaseService*> > >::_M_run()
+0 16
+cfn=(1532) BaseService::epoll_worker()
+calls=1 0 
+0 18060
+cfn=(1522) BaseService::stat_worker()
+calls=1 0 
+0 29640
+
+fn=(1532)
+0 4
+cfn=(1534) PollLoop::start()
+calls=1 0 
+0 18054
+0 2
+
+fn=(1722) Producer::_stop()
+0 3
+cfn=(1724) RingBuffer::stop()
+calls=1 0 
+0 46
+
+fn=(1740)
+0 75
+cob=(2)
+cfi=(18)
+cfn=(1732)
+calls=1 0 
+0 241
+0 7
+cob=(2)
+cfi=(18)
+cfn=(1294)
+calls=1 0 
+0 13
+0 3
+cob=(2)
+cfi=(18)
+cfn=(1294)
+calls=1 0 
+0 15
+0 6
+
+fn=(2440) Producer::_serve() [clone .cold]
+0 3
+cob=(2)
+cfi=(18)
+cfn=(2442)
+calls=1 0 
+0 53
+0 1
+cob=(2)
+cfi=(18)
+cfn=(2446)
+calls=1 0 
+0 2857
+0 8
+
+fn=(720)
+0 12
+
+fn=(1342) std::pair<std::_Rb_tree_iterator<std::pair<int const, std::unique_ptr<IPollable, std::default_delete<IPollable> > > >, bool> std::_Rb_tree<int, std::pair<int const, std::unique_ptr<IPollable, std::default_delete<IPollable> > >, std::_Select1st<std::pair<int const, std::unique_ptr<IPollable, std::default_delete<IPollable> > > >, std::less<int>, std::allocator<std::pair<int const, std::unique_ptr<IPollable, std::default_delete<IPollable> > > > >::_M_emplace_unique<std::pair<int, std::unique_ptr<IPollable, std::default_delete<IPollable> > > >(std::pair<int, std::unique_ptr<IPollable, std::default_delete<IPollable> > >&&)
+0 36
+cob=(2)
+cfi=(18)
+cfn=(1320)
+calls=3 0 
+0 612
+0 69
+cob=(2)
+cfi=(18)
+cfn=(1344)
+calls=3 0 
+0 70
+0 48
+
+fn=(1420) BaseService::run()
+0 15
+cob=(2)
+cfi=(18)
+cfn=(1320)
+calls=1 0 
+0 204
+0 8
+cob=(2)
+cfi=(18)
+cfn=(1422)
+calls=1 0 
+0 40
+0 15
+cob=(2)
+cfi=(18)
+cfn=(1426)
+calls=1 0 
+0 69
+0 5
+cfn=(1336) PollLoop::register_obj(std::unique_ptr<IPollable, std::default_delete<IPollable> >)
+calls=1 0 
+0 372
+0 5
+cob=(2)
+cfi=(18)
+cfn=(1320)
+calls=1 0 
+0 204
+0 4
+cfn=(1432) SignalHandler::SignalHandler(BaseService*)
+calls=1 0 
+0 175
+0 4
+cfn=(1336)
+calls=1 0 
+0 370
+0 8
+cob=(2)
+cfi=(18)
+cfn=(1320)
+calls=1 0 
+0 204
+0 11
+cob=(2)
+cfi=(18)
+cfn=(1454)
+calls=1 0 
+0 6952
+0 6
+cob=(2)
+cfi=(18)
+cfn=(1320)
+calls=1 0 
+0 227
+0 11
+cob=(2)
+cfi=(18)
+cfn=(1454)
+calls=1 0 
+0 901
+0 235112
+cfn=(1540) Producer::_serve()
+calls=39184 0 
+0 975955348
+0 313487
+cob=(2)
+cfi=(18)
+cfn=(2484)
+calls=1 0 
+0 923
+0 4
+cob=(2)
+cfi=(18)
+cfn=(2484)
+calls=1 0 
+0 151
+0 4
+
+fn=(1452) SignalHandler::get_fd()
+0 9
+
+fn=(1534)
+0 3
+cob=(2)
+cfi=(18)
+cfn=(2442)
+calls=1 0 
+0 53
+0 1
+cob=(2)
+cfi=(18)
+cfn=(2446)
+calls=1 0 
+0 183
+0 35
+cob=(2)
+cfi=(18)
+cfn=(1536)
+calls=1 0 
+0 53
+0 7
+cob=(2)
+cfi=(18)
+cfn=(1536)
+calls=1 0 
+0 53
+0 71
+cfn=(2496)
+calls=1 0 
+0 17363
+cfn=(1710) InputReader::in_action()
+calls=1 0 
+0 227
+0 5
+
+fn=(1726) RingBuffer::get_write_buff(unsigned long) [clone .cold]
+0 3
+cob=(2)
+cfi=(18)
+cfn=(1728)
+calls=1 0 
+0 246
+0 5
+cfn=(1290)
+calls=1 0 
+0 1051
+0 3
+cfn=(1740)
+calls=1 0 
+0 301
+0 7
+cob=(2)
+cfi=(18)
+cfn=(1742)
+calls=1 0 
+0 1020
+0 4
+cob=(2)
+cfi=(18)
+cfn=(1754)
+calls=1 0 
+0 32133
+
+fn=(2572) StopEvent::~StopEvent()
+0 9
+cob=(2)
+cfi=(18)
+cfn=(1414)
+calls=1 0 
+0 46
+0 4
+cob=(2)
+cfi=(18)
+cfn=(2512)
+calls=1 0 
+0 92
+
+fn=(2574) InputReader::~InputReader()
+0 3
+cob=(2)
+cfi=(18)
+cfn=(2512)
+calls=1 0 
+0 92
+
+fn=(1326) PollLoop::PollLoop()
+0 14
+cob=(2)
+cfi=(18)
+cfn=(1328)
+calls=1 0 
+0 8
+0 4
+cob=(2)
+cfi=(18)
+cfn=(1332)
+calls=1 0 
+0 8
+0 13
+cob=(2)
+cfi=(18)
+cfn=(1320)
+calls=1 0 
+0 204
+0 9
+cfn=(1336)
+calls=1 0 
+0 334
+0 14
+
+fn=(1564) crc32(unsigned char const*, unsigned long)
+0 642326919
+
+fn=(1710)
+0 18
+cob=(2)
+cfi=(18)
+cfn=(1712)
+calls=1 0 
+0 50
+0 17
+cfn=(1716) PollLoop::stop()
+calls=1 0 
+0 89
+0 3
+cfn=(1722)
+calls=1 0 
+0 49
+0 1
+
+fn=(1324) Producer::Producer(unsigned long)
+0 13
+cfn=(1326)
+calls=1 0 
+0 608
+0 7
+cfn=(1348) RingBuffer::RingBuffer(char const*, unsigned long, bool)
+calls=1 0 
+0 7078
+0 4
+cfn=(1418)
+calls=1 0 
+0 3
+0 6
+
+fn=(1348)
+0 20
+cob=(2)
+cfi=(18)
+cfn=(1350)
+calls=1 0 
+0 6941
+0 6
+cob=(2)
+cfi=(18)
+cfn=(1402)
+calls=1 0 
+0 8
+0 9
+cob=(2)
+cfi=(18)
+cfn=(1406)
+calls=1 0 
+0 22
+0 13
+cob=(2)
+cfi=(18)
+cfn=(1410)
+calls=1 0 
+0 13
+0 4
+cob=(2)
+cfi=(18)
+cfn=(1410)
+calls=1 0 
+0 13
+0 7
+cob=(2)
+cfi=(18)
+cfn=(1414)
+calls=1 0 
+0 11
+0 11
+
+fn=(1432)
+0 20
+cob=(2)
+cfi=(18)
+cfn=(1434)
+calls=1 0 
+0 31
+0 3
+cob=(2)
+cfi=(18)
+cfn=(1438)
+calls=1 0 
+0 16
+0 3
+cob=(2)
+cfi=(18)
+cfn=(1438)
+calls=1 0 
+0 16
+0 3
+cob=(2)
+cfi=(18)
+cfn=(1438)
+calls=1 0 
+0 16
+0 4
+cob=(2)
+cfi=(18)
+cfn=(1444)
+calls=1 0 
+0 29
+0 6
+cob=(2)
+cfi=(18)
+cfn=(1448)
+calls=1 0 
+0 10
+0 18
+
+fn=(1522)
+0 105
+cob=(2)
+cfi=(18)
+cfn=(1524)
+calls=14 0 
+0 1260
+0 126
+cob=(2)
+cfi=(18)
+cfn=(1584)
+calls=14 0 
+0 6902
+0 126
+cob=(2)
+cfi=(18)
+cfn=(1636)
+calls=14 0 
+0 9260
+0 56
+cob=(2)
+cfi=(18)
+cfn=(1584)
+calls=14 0 
+0 3794
+0 182
+cob=(2)
+cfi=(18)
+cfn=(1668)
+calls=14 0 
+0 5540
+0 28
+cob=(2)
+cfi=(18)
+cfn=(1690)
+calls=14 0 
+0 2194
+0 67
+
+fn=(1540)
+0 431024
+cfn=(1542) RingBuffer::get_write_buff(unsigned long)
+calls=39184 0 
+0 1489632
+0 78368
+cob=(2)
+cfi=(18)
+cfn=(1544)
+calls=39184 0 
+0 1568361
+0 626944
+cfn=(1554) RingBuffer::done_write(unsigned long)
+calls=39184 0 
+0 1207264
+0 156736
+cfn=(1542)
+calls=39184 0 
+0 4697127
+0 195915
+cfn=(1562) XorShift32Generator::generate(unsigned char*, unsigned long)
+calls=39183 0 
+0 321300600
+0 156732
+cfn=(1564)
+calls=39183 0 
+0 642326919
+0 195915
+cfn=(1554)
+calls=39183 0 
+0 1207421
+0 313468
+cfn=(2440)
+calls=1 0 
+0 2922
+
+fn=(2470) StopRingBufferError::~StopRingBufferError()
+0 10
+cob=(2)
+cfi=(18)
+cfn=(1742)
+calls=1 0 
+0 88
+0 3
+cob=(2)
+cfi=(18)
+cfn=(2472)
+calls=1 0 
+0 4
+
+fn=(2564) std::default_delete<Producer>::operator()(Producer*) const [clone .isra.0]
+0 6
+cfn=(2566) PollLoop::~PollLoop()
+calls=1 0 
+0 789
+0 4
+cob=(2)
+cfi=(18)
+cfn=(2512)
+calls=1 0 
+0 92
+
+fn=(2596) 0x0000000000005080
+0 9
+cob=(2)
+cfi=(18)
+cfn=(2602)
+calls=1 0 
+0 152
+0 1
+cfn=(2612) 0x0000000000005010
+calls=1 0 
+0 5
+0 3
+
+fn=(1716)
+0 14
+cob=(2)
+cfi=(18)
+cfn=(1718)
+calls=1 0 
+0 62
+0 13
+
+fn=(2506) std::thread::_State_impl<std::thread::_Invoker<std::tuple<void (BaseService::*)(), BaseService*> > >::~_State_impl()
+0 12
+cob=(2)
+cfi=(18)
+cfn=(2508)
+calls=2 0 
+0 8
+0 8
+cob=(2)
+cfi=(18)
+cfn=(2512)
+calls=2 0 
+0 860
+
+fn=(2566)
+0 14
+cfn=(2568) std::_Rb_tree<int, std::pair<int const, std::unique_ptr<IPollable, std::default_delete<IPollable> > >, std::_Select1st<std::pair<int const, std::unique_ptr<IPollable, std::default_delete<IPollable> > > >, std::less<int>, std::allocator<std::pair<int const, std::unique_ptr<IPollable, std::default_delete<IPollable> > > > >::_M_erase(std::_Rb_tree_node<std::pair<int const, std::unique_ptr<IPollable, std::default_delete<IPollable> > > >*)
+calls=1 0 
+0 268
+0 3
+cfn=(2568)
+calls=1 0 
+0 4
+0 12
+cfn=(2574)
+calls=1 0 
+0 95
+cfn=(2572)
+calls=1 0 
+0 151
+0 4
+cob=(2)
+cfi=(18)
+cfn=(1742)
+calls=2 0 
+0 176
+0 10
+cob=(2)
+cfi=(18)
+cfn=(1414)
+calls=1 0 
+0 46
+0 6
+
+fn=(2570) SignalHandler::~SignalHandler()
+0 9
+cob=(2)
+cfi=(18)
+cfn=(1414)
+calls=1 0 
+0 46
+0 4
+cob=(2)
+cfi=(18)
+cfn=(2512)
+calls=1 0 
+0 92
+
+fn=(2612)
+0 5
+
+fn=(1278)
+0 4
+cob=(2)
+cfi=(18)
+cfn=(728)
+calls=1 0 
+0 25
+0 5
+cob=(2)
+cfi=(18)
+cfn=(1276)
+calls=1 0 
+0 74
+
+fn=(1336)
+0 84
+cob=(2)
+cfi=(18)
+cfn=(1338)
+calls=1 0 
+0 9
+0 8
+cob=(2)
+cfi=(18)
+cfn=(1338)
+calls=2 0 
+0 18
+0 28
+cfn=(1342)
+calls=1 0 
+0 265
+0 12
+cfn=(1342)
+calls=2 0 
+0 570
+0 44
+cfn=(1452)
+calls=1 0 
+0 3
+cfn=(1430) InputReader::get_fd()
+calls=1 0 
+0 3
+0 6
+cfn=(1452)
+calls=1 0 
+0 3
+cfn=(1430)
+calls=1 0 
+0 3
+0 10
+cfn=(1452)
+calls=1 0 
+0 3
+cfn=(1430)
+calls=1 0 
+0 3
+0 4
+
+fn=(1430)
+0 9
+
+fn=(1554)
+0 783670
+cob=(2)
+cfi=(18)
+cfn=(1556)
+calls=78367 0 
+0 1631015
+
+fn=(1724)
+0 7
+cob=(2)
+cfi=(18)
+cfn=(1556)
+calls=1 0 
+0 21
+0 4
+cob=(2)
+cfi=(18)
+cfn=(1556)
+calls=1 0 
+0 14
+
+fn=(1562)
+0 321300600
+
+fn=(2502) StopPollError::~StopPollError()
+0 12
+cob=(2)
+cfi=(18)
+cfn=(2472)
+calls=1 0 
+0 4
+
+fn=(2568)
+0 14
+cfn=(2569) std::_Rb_tree<int, std::pair<int const, std::unique_ptr<IPollable, std::default_delete<IPollable> > >, std::_Select1st<std::pair<int const, std::unique_ptr<IPollable, std::default_delete<IPollable> > > >, std::less<int>, std::allocator<std::pair<int const, std::unique_ptr<IPollable, std::default_delete<IPollable> > > > >::_M_erase(std::_Rb_tree_node<std::pair<int const, std::unique_ptr<IPollable, std::default_delete<IPollable> > > >*)'2
+calls=1 0 
+0 4
+0 6
+cfn=(2570)
+calls=1 0 
+0 151
+0 2
+cob=(2)
+cfi=(18)
+cfn=(1742)
+calls=1 0 
+0 88
+0 7
+
+fn=(2569)
+0 4
+
+fn=(710) _start
+0 12
+cob=(3)
+cfi=(157) /build/glibc-B3wQXB/glibc-2.31/csu/../csu/libc-start.c
+cfn=(712) (below main)
+calls=1 137 
+0 976649737
+
+fn=(726)
+0 4
+cob=(2)
+cfi=(18)
+cfn=(728)
+calls=1 0 
+0 114613
+0 5
+cob=(2)
+cfi=(18)
+cfn=(1276)
+calls=1 0 
+0 74
+
+fn=(1288) main
+0 20
+cfn=(1290)
+calls=1 0 
+0 77
+0 3
+cob=(2)
+cfi=(18)
+cfn=(1298)
+calls=1 0 
+0 1783
+0 8
+cfn=(1290)
+calls=1 0 
+0 79
+0 1
+cob=(2)
+cfi=(18)
+cfn=(1310)
+calls=1 0 
+0 6
+0 8
+cob=(2)
+cfi=(18)
+cfn=(1314)
+calls=1 0 
+0 165
+0 19
+cob=(2)
+cfi=(18)
+cfn=(1320)
+calls=1 0 
+0 199
+0 4
+cfn=(1324)
+calls=1 0 
+0 7719
+0 2
+cfn=(1420)
+calls=1 0 
+0 976514839
+0 2
+cfn=(2564)
+calls=1 0 
+0 891
+0 17
+
+fn=(1542)
+0 1953700
+cob=(2)
+cfi=(18)
+cfn=(1566)
+calls=77356 0 
+0 1624701
+0 2573585
+cfn=(1726)
+calls=1 0 
+0 34773
+
+ob=(5)
+fl=(149) /build/glibc-B3wQXB/glibc-2.31/nptl/pthread_mutex_unlock.c
+fn=(534) pthread_mutex_unlock
+356 16
+41 48
++1 48
++5 32
++8 16
++3 16
+-6 16
++6 64
++2 16
+358 32
+64 32
++6 64
++4 48
++3 48
+
+fl=(214) /build/glibc-B3wQXB/glibc-2.31/nptl/../sysdeps/unix/sysv/linux/x86_64/cancellation.S
+fn=(1578) __pthread_enable_asynccancel
+47 7
++1 7
++1 7
++1 7
++1 7
++1 7
++2 7
++2 7
++2 7
++1 7
++1 7
++2 7
+
+fn=(1706) __pthread_disable_asynccancel
+76 7
++1 7
++1 7
++2 7
++1 7
++1 7
++1 7
++2 7
++2 7
++1 7
++1 7
++1 7
++1 7
+
+fl=(223)
+fn=(1714)
+25 1
++1 3
+-1 4
++1 1
+cfi=(214)
+cfn=(1578)
+calls=1 +21 
+* 12
+* 11
+cfi=(214)
+cfn=(1706)
+calls=1 +50 
+* 13
+* 1
++1 2
+
+fl=(128) /build/glibc-B3wQXB/glibc-2.31/nptl/pthread_mutex_conf.c
+fn=(392) __pthread_tunables_init
+42 2
++1 2
+-1 3
++1 2
+cob=(2)
+cfi=(18)
+cfn=(394)
+calls=1 -43 
+* 1014
++2 5
+
+fl=(185)
+fn=(1394)
+26 2
++3 4
+-3 2
++6 2
++2 12
++24 6
++10 2
++1 6
+-25 1
+-5 1
++5 1
+-5 1
++5 1
++5 2
++5 2
++2 2
+-17 2
++10 2
++5 2
++2 2
+
+fl=(210)
+fn=(1558)
+34 78369
++2 78369
++8 78369
++3 156744
++6 235116
++3 156738
+fi=(161) /build/glibc-B3wQXB/glibc-2.31/nptl/../sysdeps/nptl/futex-internal.h
+364 533869
++4 78369
+fe=(210)
+78 78369
+
+fl=(196)
+fn=(1446)
+27 6
++5 2
++2 1
+-1 1
++1 3
++11 4
++5 5
++4 5
+
+fl=(186) /build/glibc-B3wQXB/glibc-2.31/nptl/../sysdeps/unix/sysv/linux/open64.c
+fn=(1400) open
+37 2
++3 1
+-3 8
++3 2
++8 10
++2 7
+-7 2
++1 1
+-1 3
++2 1
+
+fl=(118)
+fn=(354)
+244 7
++2 1
+fi=(119) /build/glibc-B3wQXB/glibc-2.31/nptl/../sysdeps/unix/sysv/linux/pthread-pids.h
+29 1
+fe=(118)
+244 4
+fi=(119)
+29 3
+fe=(118)
+248 2
++1 1
++5 1
++8 1
+-4 1
++4 1
+-8 3
++8 1
++10 3
++4 1
+-1 1
+fi=(243) /build/glibc-B3wQXB/glibc-2.31/nptl/../include/list.h
+46 1
+-2 1
++4 1
+fe=(118)
+280 2
++3 3
++7 3
+-1 18
++1 1
+-2 1
++2 1
+-2 1
++2 1
+cfi=(120) /build/glibc-B3wQXB/glibc-2.31/nptl/../sysdeps/unix/sysv/linux/sigaction.c
+cfn=(358) __libc_sigaction
+calls=1 43 
+* 51
++5 3
+-2 1
++1 1
+-1 1
++2 1
+cfi=(120)
+cfn=(358)
+calls=1 43 
+* 51
++9 3
+-3 1
++3 1
+-3 1
++3 2
++7 3
+cob=(2)
+cfi=(18)
+cfn=(360)
+calls=1 0 
+* 1050
++3 4
++2 1
++2 2
++5 2
+-5 4
++5 1
+cob=(2)
+cfi=(18)
+cfn=(374)
+calls=1 0 
+* 927
+* 3
++1 3
++4 4
++7 2
++1 3
++5 6
++1 1
+-1 1
++1 3
++1 1
++1 1
+-1 1
++2 4
++5 2
++2 1
+-2 1
++3 1
++2 1
+-5 1
++4 3
++3 1
++3 1
+-3 1
++3 2
++8 1
+-8 1
++8 2
+-8 2
++8 1
+cob=(2)
+cfi=(18)
+cfn=(380)
+calls=1 0 
+* 1352
++4 1
+-6 1
++9 1
+cfi=(128)
+cfn=(392)
+calls=1 42 
+* 1028
++2 8
+
+fl=(182) /build/glibc-B3wQXB/glibc-2.31/nptl/../sysdeps/unix/sysv/linux/shm-directory.c
+fn=(1360) __shm_directory
+122 2
++2 1
+-2 1
++2 2
+cfi=(158)
+cfn=(746)
+calls=1 +12 
+* 926
++3 3
++6 2
++2 2
+
+fn=(1362) where_is_shmfs
+48 2
++9 1
+-9 9
++9 3
+cob=(2)
+cfi=(18)
+cfn=(1364)
+calls=1 -57 
+* 826
+* 5
++60 11
+-56 1
++1 1
+-1 1
++3 1
+
+fl=(227)
+fn=(2492)
+23 2
++1 8
+cfi=(228) /build/glibc-B3wQXB/glibc-2.31/nptl/pthread_join_common.c
+cfn=(2494) __pthread_clockjoin_ex
+calls=2 +61 
+* 296
+
+fl=(120)
+fn=(358)
+43 12
++5 4
++2 2
++1 2
++7 2
+-7 8
+-1 2
++3 2
+-2 10
++7 2
+-5 2
++5 2
+-7 2
++2 2
+-2 2
++2 6
++5 4
+-7 8
++7 12
++4 4
++8 12
+
+fl=(198)
+fn=(1508) start_thread
+379 4
++4 2
+-4 16
++4 4
++3 2
+cob=(2)
+cfi=(18)
+cfn=(1510)
+calls=2 0 
+* 932
++3 8
++11 10
++8 4
++15 4
+cob=(2)
+cfi=(18)
+cfn=(1514)
+calls=2 0 
+* 880
+* 2
++13 2
+-13 2
++13 2
++3 4
++3 4
++6 6
++15 4
++4 4
++10 6
+cob=(7)
+cfi=(140)
+cfn=(1518) 0x00000000000d6de0
+calls=2 0 
+* 48634
++1 2
++7 2
+cob=(2)
+cfi=(18)
+cfn=(2522)
+calls=2 0 
+* 996
+256 8
+491 2
+cob=(2)
+cfi=(18)
+cfn=(2528)
+calls=2 0 
+* 2715
++5 8
++5 6
++31 4
+fi=(199) /build/glibc-B3wQXB/glibc-2.31/nptl/allocatestack.c
+386 2
+cob=(2)
+cfi=(18)
+cfn=(1466)
+calls=2 0 
+* 16
+fe=(198)
+567 2
+fi=(199)
+386 2
++2 10
++1 4
++1 4
+fe=(198)
+571 6
++3 6
+fi=(199)
+391 8
+cob=(2)
+cfi=(18)
+cfn=(2552)
+calls=2 0 
+* 899
+* 2
+fe=(198)
+
+fn=(1462)
+625 34
++6 4
++1 6
++2 8
++1 16
++2 4
+fi=(199)
+416 2
+cob=(2)
+cfi=(18)
+cfn=(1466)
+calls=2 0 
+* 863
+* 6
++2 6
++5 6
++10 4
++95 4
++1 4
++4 10
++1 12
++5 6
++1 2
+-2 4
+-13 2
+176 2
+525 2
+176 6
+525 2
+184 4
+525 4
+-1 4
+184 4
+674 4
++29 10
++38 4
++15 2
+fe=(198)
+-62 2
+fi=(199)
++52 2
++10 2
++12 4
+fe=(198)
+-89 2
+fi=(199)
++89 2
+fe=(198)
+-74 2
+-6 2
+fi=(199)
++68 2
+fe=(198)
+-63 2
+-5 2
++6 2
+-5 2
+fi=(199)
++67 2
+fe=(198)
+-53 2
+-14 2
++1 2
+fi=(199)
++61 2
+fe=(198)
+-61 2
++5 2
++8 2
+-8 2
+-13 2
+fi=(199)
++72 2
+fe=(198)
+-59 2
++5 6
+-6 2
++6 2
++3 4
++5 2
++1 2
+-1 2
++1 2
++4 4
++5 4
+fi=(244) /build/glibc-B3wQXB/glibc-2.31/nptl/../sysdeps/x86/nptl/tls-setup.h
+22 4
+fe=(198)
+731 4
++3 4
++21 4
++4 4
++2 2
++10 2
+608 2
+776 4
+608 6
+817 12
+cfi=(203) /build/glibc-B3wQXB/glibc-2.31/nptl/../sysdeps/unix/sysv/linux/createthread.c
+cfn=(1500) create_thread
+calls=2 51 
+* 931
+* 2
++3 4
++37 4
++10 6
++4 4
++4 24
+630 2
++25 4
++1 2
+-1 4
+756 1
+cob=(2)
+cfi=(18)
+cfn=(1494)
+calls=1 0 
+* 996
+* 1
+fi=(199)
+209 8
+556 4
++6 4
+-6 2
++6 2
+-6 2
++6 8
+-6 2
++6 2
+cob=(2)
+cfi=(18)
+cfn=(1472)
+calls=2 0 
+* 876
+* 2
++3 4
++5 4
++5 6
++1 8
++9 4
+367 6
+-4 2
++4 2
+cob=(2)
+cfi=(18)
+cfn=(1476)
+calls=2 0 
+* 926
+* 4
+597 2
++1 2
++24 2
+-24 2
++11 2
+-12 2
++9 2
+-8 2
++8 2
++5 2
+-13 2
++13 2
++8 2
+-8 2
++11 2
+cob=(2)
+cfi=(18)
+cfn=(1482)
+calls=2 0 
+* 1977
+* 4
++13 8
+151 10
+fi=(243)
+44 2
++1 4
+-1 2
++2 2
++2 2
+fi=(199)
+159 2
+640 8
++7 8
+fe=(198)
+
+fn=(2560) __free_tcb
+345 2
++2 8
+-2 4
++12 6
+fi=(199)
+790 8
++4 2
+136 2
++4 4
+fi=(243)
+-84 2
++1 2
+fi=(199)
+800 2
+144 2
+800 2
+151 6
+fi=(243)
+44 2
++1 4
+-1 2
++2 2
++2 2
+fi=(199)
+309 4
+159 2
+309 2
++1 4
+806 8
+fe=(198)
+370 4
+
+fl=(190)
+fn=(1416)
+26 4
++1 16
++1 1
+-2 6
++1 3
+cfi=(214)
+cfn=(1578)
+calls=3 +20 
+* 36
+* 27
+cfi=(214)
+cfn=(1706)
+calls=3 +49 
+* 39
+* 3
++1 6
+
+fl=(130) /build/glibc-B3wQXB/glibc-2.31/nptl/../sysdeps/unix/sysv/linux/x86/elision-conf.c
+fn=(406) elision_init
+105 2
++5 1
+-5 1
++5 1
+-5 3
++5 3
+cob=(2)
+cfi=(18)
+cfn=(394)
+calls=1 0 
+* 21
++2 4
+cob=(2)
+cfi=(18)
+cfn=(394)
+calls=1 0 
+* 21
++2 4
+cob=(2)
+cfi=(18)
+cfn=(394)
+calls=1 0 
+* 21
++2 4
+cob=(2)
+cfi=(18)
+cfn=(394)
+calls=1 0 
+* 21
++2 4
+cob=(2)
+cfi=(18)
+cfn=(394)
+calls=1 0 
+* 21
++4 3
++1 1
++1 6
+
+fl=(129) ???
+fn=(2666) 0x0000000000006b10
+0 5
+
+fn=(2656) 0x0000000000006b80
+0 9
+cob=(2)
+cfi=(18)
+cfn=(2662)
+calls=1 0 
+0 152
+0 1
+cfn=(2666)
+calls=1 0 
+0 5
+0 3
+
+fn=(400) 0x0000000000006bc0
+0 12
+
+fl=(159) /build/glibc-B3wQXB/glibc-2.31/nptl/cleanup_compat.c
+fn=(750) _pthread_cleanup_push
+26 8
++3 8
++1 8
++1 16
++2 8
++1 8
+
+fn=(792) _pthread_cleanup_pop
+40 8
++3 16
++4 16
++2 8
+
+fl=(228)
+fn=(2494)
+85 22
++4 12
++5 10
++4 2
++3 2
++2 4
++1 4
++16 8
++10 4
++25 2
+-4 2
++7 4
++4 6
+cfi=(198)
+cfn=(2560)
+calls=2 345 
+* 88
++5 2
++3 24
+-35 12
+cfi=(159)
+cfn=(750)
+calls=2 26 
+* 14
++2 4
++11 6
+cfi=(159)
+cfn=(792)
+calls=2 40 
+* 12
+* 2
+-3 5
+cfi=(214)
+cfn=(1578)
+calls=1 -98 
+* 12
+* 9
+cfi=(214)
+cfn=(1706)
+calls=1 -69 
+* 13
+-1 11
+
+fl=(211)
+fn=(1568)
+25 232068
++12 77356
+cfi=(212) /build/glibc-B3wQXB/glibc-2.31/nptl/pthread_testcancel.c
+cfn=(1570) pthread_testcancel
+calls=77356 -12 
+* 464136
+fi=(213) /build/glibc-B3wQXB/glibc-2.31/nptl/sem_waitcommon.c
+137 77356
++3 154712
++2 232062
+fe=(211)
+-98 232062
+-2 2
++2 2
+-2 2
+cfi=(213)
+cfn=(1574) __new_sem_wait_slow.constprop.0
+calls=2 165 
+* 231
+
+fl=(158)
+fn=(748) __pthread_once_slow
+68 3
+fi=(161)
++73 6
+fe=(158)
+-73 24
++8 3
++4 6
++52 27
+-44 6
++4 6
++9 6
++13 15
+cfi=(159)
+cfn=(750)
+calls=3 -88 
+* 21
++2 3
+cob=(6)
+cfi=(139)
+cfn=(2090)
+calls=1 0 
+* 19
+cfi=(182)
+cfn=(1362)
+calls=1 -68 
+* 861
+cob=(7)
+cfi=(140)
+cfn=(752) 0x00000000000be590
+calls=1 0 
+* 79294
++2 9
+cfi=(159)
+cfn=(792)
+calls=3 -78 
+* 18
+fi=(161)
+364 15
+fe=(158)
+124 3
+fi=(161)
+364 9
+fe=(158)
+
+fn=(749) __pthread_once_slow'2
+68 1
+fi=(161)
++73 2
+fe=(158)
+-73 8
++8 1
++4 2
++52 9
+-44 2
++4 2
++9 2
++13 5
+cfi=(159)
+cfn=(750)
+calls=1 -88 
+* 7
++2 1
+cob=(7)
+cfi=(140)
+cfn=(778) 0x00000000000bc270
+calls=1 0 
+* 2216
++2 3
+cfi=(159)
+cfn=(792)
+calls=1 -78 
+* 6
+fi=(161)
+364 5
+fe=(158)
+124 1
+fi=(161)
+364 3
+fe=(158)
+
+fn=(746)
+136 25
++3 25
++1 50
++4 44
+-1 3
+cfn=(748)
+calls=3 -75 
+* 80354
+
+fn=(747)
+136 14
++3 14
++1 28
++4 26
+-1 1
+cfn=(749)
+calls=1 -75 
+* 2276
+
+fl=(177)
+fn=(1312)
+25 1
++1 2
++1 1
+
+fl=(213)
+fn=(1576) do_futex_wait.constprop.0
+106 8
++6 2
+fi=(161)
+319 2
+cfi=(214)
+cfn=(1578)
+calls=2 47 
+* 24
++1 6
+-1 2
++1 18
++3 4
+cfi=(214)
+cfn=(1706)
+calls=2 76 
+* 26
+fe=(213)
+122 2
+fi=(161)
+323 2
+fe=(213)
+122 6
+
+fn=(1574)
+165 6
++8 2
+-8 12
++8 2
++3 2
++39 2
+-39 8
+cfi=(159)
+cfn=(750)
+calls=2 26 
+* 14
++6 10
++33 15
++3 2
++6 6
+cfi=(159)
+cfn=(792)
+calls=2 40 
+* 12
++90 20
+184 4
+cfn=(1576)
+calls=2 -78 
+* 102
++10 8
++10 4
+
+fl=(189)
+fn=(1412)
+29 2
++4 4
++18 2
++9 2
+-9 2
++9 4
++2 2
+-3 2
++4 2
+
+fl=(203)
+fn=(1500)
+51 20
++4 4
++1 4
++1 4
++3 4
++1 4
++40 18
+cob=(2)
+cfi=(18)
+cfn=(1502)
+calls=2 0 
+* 835
+* 8
++7 2
++3 4
++6 6
++23 4
++12 2
++1 12
+
+fl=(147) /build/glibc-B3wQXB/glibc-2.31/nptl/../nptl/pthread_mutex_lock.c
+fn=(524) pthread_mutex_lock
+64 16
++3 48
++2 16
++2 32
+-7 32
++11 32
++81 16
++3 16
++2 16
++3 16
++2 16
++1 48
+-83 32
++11 64
++4 16
++3 32
++13 32
++2 48
++1 32
+
+fl=(212)
+fn=(1570)
+25 77356
++1 386780
+
+fl=(239) /build/glibc-B3wQXB/glibc-2.31/nptl/cleanup_defer_compat.c
+fn=(2760) _pthread_cleanup_push_defer
+25 2
++3 2
++1 2
+-3 2
++4 4
++2 6
++3 6
++17 6
++2 2
++1 2
+
+fn=(2764) _pthread_cleanup_pop_restore
+62 2
++3 2
+-2 2
++2 2
++3 6
++23 4
++1 2
+
+ob=(1)
+fl=(60) /build/glibc-B3wQXB/glibc-2.31/elf/dl-reloc.c
+fn=(200) _dl_relocate_object
+148 99
++15 9
+-15 18
++15 9
++1 45
++6 18
++6 45
+-18 16
++22 16
++7 36
++40 9
+fi=(5) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/x86_64/dl-machine.h
+76 9
+fe=(60)
+227 18
+fi=(5)
+76 27
++6 14
++4 21
++14 7
+-8 7
++8 14
++20 14
++11 28
+fe=(60)
+255 334
+-96 7
+fi=(5)
+481 21
+fe=(60)
+159 14
++96 7
+fi=(4) /build/glibc-B3wQXB/glibc-2.31/elf/do-rel.h
+48 7
+fe=(60)
+255 7
+fi=(4)
+47 7
++11 7
+-11 14
++11 14
+fe=(60)
+255 2
+-96 2
+fi=(5)
+481 6
+fe=(60)
+159 4
++96 2
+fi=(4)
+48 2
+fe=(60)
+255 2
+fi=(4)
+47 2
++11 2
+-11 4
++11 4
+fe=(60)
+255 9
+fi=(4)
+48 9
+fe=(60)
+255 9
+fi=(4)
+47 9
++11 9
+-11 18
++11 18
+-7 7
+-1 14
++11 14
+fi=(5)
+552 2448
++4 2448
++3 3672
++1 1224
+fi=(4)
+61 3834
++2 5120
++2 170
+-4 6
++13 14
++1 14
++1 112
+fi=(5)
+552 56
++25 112
++2 56
+cob=(4)
+cfi=(105)
+cfn=(334)
+calls=1 27 
+* 9
+cob=(4)
+cfi=(116)
+cfn=(332)
+calls=1 26 
+* 9
+cob=(4)
+cfi=(115)
+cfn=(330)
+calls=1 27 
+* 9
+cob=(4)
+cfi=(112)
+cfn=(328)
+calls=1 27 
+* 9
+cob=(4)
+cfi=(114)
+cfn=(326)
+calls=1 26 
+* 9
+cob=(4)
+cfi=(112)
+cfn=(322)
+calls=1 35 
+* 9
+cob=(4)
+cfi=(111)
+cfn=(320)
+calls=1 27 
+* 9
+cob=(4)
+cfi=(110)
+cfn=(318)
+calls=1 27 
+* 9
+cob=(4)
+cfi=(109)
+cfn=(316)
+calls=1 27 
+* 9
+cob=(4)
+cfi=(108)
+cfn=(314)
+calls=1 30 
+* 9
+cob=(4)
+cfi=(107)
+cfn=(312)
+calls=1 26 
+* 9
+cob=(4)
+cfi=(106)
+cfn=(310)
+calls=1 27 
+* 9
+cob=(4)
+cfi=(105)
+cfn=(308)
+calls=1 34 
+* 9
+cob=(4)
+cfi=(104)
+cfn=(306)
+calls=1 27 
+* 9
+cob=(4)
+cfi=(103)
+cfn=(304)
+calls=1 27 
+* 9
+cob=(4)
+cfi=(102)
+cfn=(302)
+calls=1 26 
+* 9
+cob=(3)
+cfi=(101) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strncase_l.c
+cfn=(298) strncasecmp_l
+calls=1 31 
+* 6
+cob=(3)
+cfi=(100) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strchrnul.c
+cfn=(296) strchrnul
+calls=1 31 
+* 10
+cob=(3)
+cfi=(98) /build/glibc-B3wQXB/glibc-2.31/wcsmbs/../sysdeps/x86_64/multiarch/wmemcmp.c
+cfn=(292) wmemcmp
+calls=1 29 
+* 13
+cob=(3)
+cfi=(97) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/stpcpy.c
+cfn=(290) stpcpy
+calls=1 33 
+* 9
+cob=(3)
+cfi=(96) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/stpncpy.c
+cfn=(288) stpncpy
+calls=1 31 
+* 9
+cob=(3)
+cfi=(95) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strspn.c
+cfn=(286) strspn
+calls=1 29 
+* 7
+cob=(3)
+cfi=(94) /build/glibc-B3wQXB/glibc-2.31/wcsmbs/../sysdeps/x86_64/multiarch/wcslen.c
+cfn=(284) wcslen
+calls=1 29 
+* 10
+cob=(3)
+cfi=(93) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/memchr.c
+cfn=(282) memchr
+calls=1 29 
+* 10
+cob=(3)
+cfi=(92) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strcasecmp_l.c
+cfn=(280) strcasecmp_l
+calls=1 31 
+* 6
+cob=(3)
+cfi=(91) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/memrchr.c
+cfn=(278) memrchr
+calls=1 29 
+* 10
+cob=(3)
+cfi=(90) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strlen.c
+cfn=(276) strlen
+calls=1 29 
+* 10
+cob=(3)
+cfi=(89) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strchr.c
+cfn=(274) index
+calls=1 49 
+* 9
+cob=(3)
+cfi=(88) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strpbrk.c
+cfn=(272) strpbrk
+calls=1 29 
+* 7
+cob=(3)
+cfi=(87) /build/glibc-B3wQXB/glibc-2.31/wcsmbs/../sysdeps/x86_64/multiarch/wcscpy.c
+cfn=(270) wcscpy
+calls=1 43 
+* 7
+cob=(3)
+cfi=(85) /build/glibc-B3wQXB/glibc-2.31/wcsmbs/../sysdeps/x86_64/multiarch/wmemset.c
+cfn=(266) wmemset
+calls=2 31 
+* 34
+cob=(3)
+cfi=(84) /build/glibc-B3wQXB/glibc-2.31/wcsmbs/../sysdeps/x86_64/multiarch/wcsnlen.c
+cfn=(264) wcsnlen
+calls=1 49 
+* 9
+cob=(3)
+cfi=(83) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/memcpy.c
+cfn=(260) memcpy@@GLIBC_2.14
+calls=1 29 
+* 17
+cob=(3)
+cfi=(82) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strcpy.c
+cfn=(258) strcpy
+calls=1 29 
+* 9
+cob=(3)
+cfi=(81) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strncase.c
+cfn=(256) strncasecmp
+calls=1 31 
+* 6
+cob=(3)
+cfi=(80) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strcspn.c
+cfn=(254) strcspn
+calls=1 29 
+* 7
+cob=(3)
+cfi=(79) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strnlen.c
+cfn=(252) strnlen
+calls=2 31 
+* 20
+cob=(3)
+cfi=(78) /build/glibc-B3wQXB/glibc-2.31/wcsmbs/../sysdeps/x86_64/multiarch/wcschr.c
+cfn=(250) wcschr
+calls=2 31 
+* 20
+cob=(3)
+cfi=(76) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/memset.c
+cfn=(246) memset
+calls=1 29 
+* 19
+cob=(3)
+cfi=(75) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strcmp.c
+cfn=(244) strcmp
+calls=1 53 
+* 9
+cob=(3)
+cfi=(74) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strncmp.c
+cfn=(242) strncmp
+calls=1 54 
+* 9
+cob=(3)
+cfi=(72) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/memcmp.c
+cfn=(238) bcmp
+calls=1 29 
+* 13
+cob=(3)
+cfi=(71) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/mempcpy.c
+cfn=(234) mempcpy
+calls=1 33 
+* 17
+cob=(3)
+cfi=(70) /build/glibc-B3wQXB/glibc-2.31/wcsmbs/../sysdeps/x86_64/multiarch/wcscmp.c
+cfn=(232) wcscmp
+calls=1 30 
+* 10
+cob=(3)
+cfi=(69) /build/glibc-B3wQXB/glibc-2.31/wcsmbs/../sysdeps/x86_64/multiarch/wmemchr.c
+cfn=(230) wmemchr
+calls=2 31 
+* 20
+cob=(3)
+cfi=(68) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/rawmemchr.c
+cfn=(228) rawmemchr
+calls=1 31 
+* 10
+cob=(3)
+cfi=(67) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strrchr.c
+cfn=(226) rindex
+calls=1 28 
+* 10
+cob=(3)
+cfi=(66) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strcat.c
+cfn=(224) strcat
+calls=1 29 
+* 9
+cob=(3)
+cfi=(65) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strcasecmp.c
+cfn=(222) strcasecmp
+calls=1 31 
+* 6
+cob=(3)
+cfi=(64) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strncpy.c
+cfn=(220) strncpy
+calls=1 29 
+* 9
+cob=(3)
+cfi=(62) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/memmove.c
+cfn=(216) memmove
+calls=2 29 
+* 34
+-27 56
++28 56
+fi=(4)
+75 170
+fe=(60)
+255 72
++3 36
++24 9
++3 18
++17 27
++2 72
+177 18
++3 3
+fi=(4)
+-96 11
+-1 11
++3 11
+-3 11
++3 11
++12 11
+-12 11
++12 22
++10 18
++10 9
++3 20
++3 20
+-73 8
+-1 8
+fi=(5)
+491 24
+fi=(4)
+127 13976
++9 6988
++1 3494
+-1 6988
++1 3494
++2 3494
+-2 3494
++2 6988
+-1 6988
+fi=(5)
+276 6988
++21 6988
++4 6988
++7 13976
+fi=(61) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/generic/ldsodefs.h
+126 10428
+fi=(5)
+308 48892
+fi=(4)
+138 2176
+fi=(5)
+308 2176
+fi=(4)
+138 2176
+fi=(5)
+308 2176
+fi=(4)
+138 2176
+fi=(5)
+308 4352
+fi=(4)
+138 8
+fi=(5)
+308 8
+fi=(4)
+138 8
+fi=(5)
+308 8
+fi=(4)
+138 8
+fi=(5)
+308 26224
+cfi=(6) /build/glibc-B3wQXB/glibc-2.31/elf/dl-lookup.c
+cfn=(208) _dl_lookup_symbol_x
+calls=2184 841 
+* 1987302
+* 13104
++1 10428
++24 20960
+457 10377
++1 3459
+fi=(4)
+124 10482
++19 40
+fi=(5)
+367 6
++1 12
++61 66
++4 88
++5 22
++9 22
+-9 44
++9 44
+-72 6
++11 2
+-9 4
++9 4
+497 24
++4 48
+cfi=(20) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/memmove-vec-unaligned-erms.S
+cfn=(48) memcpy
+calls=8 127 
+* 268
++2 24
++1 8
+fi=(4)
+111 26
++1 8
+fi=(5)
+536 8
+fi=(4)
+112 8
+fi=(5)
+536 16
+fi=(4)
+112 2207
+fi=(5)
+536 2207
+fi=(4)
+112 2207
+fi=(5)
+536 4414
++5 4430
++1 2215
+fi=(4)
+111 2215
+fi=(5)
+542 4430
+fi=(4)
+111 4430
++7 24
+-67 1
+160 5
++2 20
++9 15
+-1 30
+fi=(5)
+276 10
++21 10
++4 10
++7 20
+fi=(61)
+126 15
+fi=(5)
+308 165
+cfi=(6)
+cfn=(208)
+calls=5 841 
+* 3770
+* 35
++1 15
++24 66
+-24 3529
++3 3475
+-3 3475
++3 6950
++2 10
++3 4
++1 6
++1 4
++4 2
++7 2
+cob=(3)
+cfi=(83)
+cfn=(260)
+calls=1 29 
+* 17
+cob=(3)
+cfi=(90)
+cfn=(276)
+calls=1 29 
+* 10
+* 4
++3 4
+-25 244
++1 13828
+fe=(60)
++1 45
++3 9
+-3 9
++3 9
++4 18
++1 36
+cfi=(54) /build/glibc-B3wQXB/glibc-2.31/misc/../sysdeps/unix/syscall-template.S
+cfn=(172) mprotect
+calls=9 78 
+* 54
+* 18
+fi=(5)
+124 28
+-2 14
+fe=(60)
+255 6
+fi=(5)
++53 12294
+457 15
++1 5
+fi=(4)
+160 16
++14 3
+fi=(5)
+309 2
++3 2
+-3 2
++3 4
+-3 8
+-1 32998
+fe=(60)
+
+fl=(21) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/x86/dl-prop.h
+fn=(134) _dl_process_pt_note
+153 140
++4 14
++2 56
+53 22
++6 12
+160 6
+-98 6
++5 12
++89 7
+-89 7
++89 14
+-89 14
++70 28
+-1 7
+-69 21
++3 21
++1 14
++1 14
++4 21
++4 21
++3 21
++1 14
++4 7
++1 14
++11 7
++1 28
++5 14
+-13 14
++1 7
++3 17
++66 6
++16 14
++3 14
++1 112
+-19 45
++6 9
+-6 3
++6 6
+cfi=(53) /build/glibc-B3wQXB/glibc-2.31/io/../sysdeps/unix/sysv/linux/pread64_nocancel.c
+cfn=(170) __pread64_nocancel
+calls=3 29 
+* 21
+* 6
+53 6
++6 2
++3 1
++5 2
++75 35
++1 7
++1 14
++1 14
+-32 14
++3 14
++4 7
+
+fl=(35) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/strcspn.S
+fn=(104) strcspn
+28 1
++2 1
++7 1
++1 1
++2 1
++1 1
++1 1
++1 1
++1 33
++3 3
++7 1
++1 1
++1 1
++1 1
++2 1
++1 1
++1 1
++1 1
++2 1
++1 1
++1 1
++9 3
++12 1
++2 1
++1 1
++1 1
+-4 16
++2 16
++1 16
++1 16
++2 16
++1 16
++1 16
++2 16
++1 16
++1 16
++2 16
++1 16
++1 16
++6 1
++7 1
++4 1
+
+fl=(30) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/memset-vec-unaligned-erms.S
+fn=(80) memset
+108 33
++1 165
++6 33
++1 33
++1 17
++1 17
++2 9
++1 9
++2 9
++65 8
++1 8
++10 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++2 191
++1 191
++1 191
++1 191
++1 191
++1 191
++1 191
++1 8
++15 16
++1 16
++1 16
++1 6
++1 6
++1 2
++1 2
++24 10
++1 10
++2 10
++3 4
++1 4
++2 4
++3 2
++1 2
++2 2
+
+fl=(53)
+fn=(170)
+29 16
++1 32
++1 8
+
+fl=(26) /build/glibc-B3wQXB/glibc-2.31/posix/../sysdeps/unix/syscall-template.S
+fn=(70) uname
+78 5
++1 1
+
+fl=(19)
+fn=(46)
+49 250
++1 200
++11 100
++3 50
+-3 50
++3 288
++18 50
++1 50
++2 200
+-16 12
++1 6
++2 3
++1 21
+cfi=(43) /build/glibc-B3wQXB/glibc-2.31/misc/../sysdeps/unix/sysv/linux/mmap64.c
+cfn=(136) mmap
+calls=3 -25 
+* 60
+* 3
++2 6
++2 6
++2 8
+-23 1
+-1 1
++1 1
++1 2
+-2 3
++24 4
+
+fn=(84) strsep
+262 2
++3 4
++2 2
++1 4
++4 33
++7 84
+-2 56
++13 1
++4 4
+-22 14
++15 14
+-15 30
+
+fn=(42)
+92 42
++4 21
++4 21
+-1 42
++1 42
++3 21
+cob=(2)
+cfi=(18)
+cfn=(44)
+calls=21 0 
+* 613
+
+fn=(94)
+109 10
++2 40
+
+fl=(55) /build/glibc-B3wQXB/glibc-2.31/malloc/scratch_buffer_set_array_size.c
+fn=(176) __libc_scratch_buffer_set_array_size
+30 7
++4 7
+-4 7
++1 7
++3 7
+-3 7
+-1 7
++5 7
+-5 14
++5 7
++11 7
+-1 14
++18 28
+
+fl=(20)
+fn=(48)
+127 55
++1 55
++6 55
++1 55
++1 41
++1 41
++5 21
++1 21
++1 21
++1 21
++5 21
+280 14
++1 14
++1 5
++1 5
++1 1
++1 1
++1 1
++1 1
++1 1
++2 1
++22 9
++1 9
++1 9
++1 9
++1 9
++3 4
++1 4
++1 4
++1 4
++1 4
++17 20
++1 20
++1 18
++1 18
++2 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++2 8
++3 10
++1 10
++1 10
++1 10
++1 10
++1 10
++1 10
++1 10
++2 10
++3 2
++1 2
++2 2
++3 2
++1 2
++1 2
++1 2
++1 2
++2 2
++1 2
++3 2
++1 2
++2 2
++2 2
++2 2
++2 2
++8 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
+-12 4
++1 4
++1 4
++1 4
++1 4
++1 4
++1 4
++1 4
++1 4
++1 4
++1 4
++1 4
++1 4
++2 2
++1 2
++1 2
++1 2
++2 2
++2 2
+
+fn=(78) mempcpy
+114 51
++1 51
++1 51
++1 51
++17 51
++1 51
++1 12
++1 12
++5 7
++1 7
++1 7
++1 7
++5 7
+280 39
++1 39
++1 16
++1 16
++1 11
++1 11
++1 9
++4 9
++22 23
++1 23
++1 23
++1 23
++1 23
++3 5
++1 5
++1 5
++1 5
++1 5
++3 2
++1 2
++1 2
++1 2
++1 2
++10 5
++1 5
++1 5
++1 5
++2 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++2 1
++3 4
++1 4
++1 4
++1 4
++1 4
++1 4
++1 4
++1 4
++2 4
+
+fl=(40) /build/glibc-B3wQXB/glibc-2.31/io/../sysdeps/unix/sysv/linux/read_nocancel.c
+fn=(126) __read_nocancel
+25 7
++1 28
++1 7
+
+fl=(237) /build/glibc-B3wQXB/glibc-2.31/elf/dl-fini.c
+fn=(2594) _dl_fini
+30 9
++20 3
+-3 6
++3 4
++3 2
+cob=(5)
+cfi=(147)
+cfn=(524)
+calls=1 +11 
+* 35
++2 1
++3 2
++2 6
++8 2
+-3 1
++3 15
++5 2
++2 18
++2 18
++2 18
++1 9
++1 9
++4 9
+-12 27
++14 6
++1 4
++6 3
+cfi=(57) /build/glibc-B3wQXB/glibc-2.31/elf/dl-sort-maps.c
+cfn=(180) _dl_sort_maps
+calls=1 -66 
+* 1455
++10 2
+cob=(5)
+cfi=(149)
+cfn=(534)
+calls=1 356 
+* 31
++5 6
++2 1
++2 3
+-2 8
++2 24
++3 18
++3 27
++4 14
++11 7
++1 7
+-1 7
++2 7
+-2 7
++2 7
+-2 7
++3 35
++1 7
+cob=(4)
+cfi=(138)
+cfn=(2738)
+calls=1 0 
+* 170
+cob=(6)
+cfi=(139)
+cfn=(2720)
+calls=1 0 
+* 170
+cob=(7)
+cfi=(140)
+cfn=(2674) 0x00000000000a7160
+calls=1 0 
+* 2201
+cob=(5)
+cfi=(129)
+cfn=(2656)
+calls=1 0 
+* 170
+cob=(8)
+cfi=(154) ???
+cfn=(2638) 0x0000000000002920
+calls=1 0 
+* 170
+cob=(9)
+cfi=(155)
+cfn=(2620)
+calls=1 0 
+* 170
+cob=(10)
+cfi=(156)
+cfn=(2596)
+calls=1 0 
+* 170
+-1 35
++5 14
++1 21
+cob=(2)
+cfi=(18)
+cfn=(2754)
+calls=1 0 
+* 4
+cob=(2)
+cfi=(18)
+cfn=(2736)
+calls=1 0 
+* 4
+cob=(2)
+cfi=(18)
+cfn=(2718)
+calls=1 0 
+* 4
+cob=(2)
+cfi=(18)
+cfn=(2672)
+calls=1 0 
+* 4
+cob=(2)
+cfi=(18)
+cfn=(2654)
+calls=1 0 
+* 4
+cob=(2)
+cfi=(18)
+cfn=(2636)
+calls=1 0 
+* 4
+cob=(2)
+cfi=(18)
+cfn=(2618)
+calls=1 0 
+* 4
++6 54
++19 9
+-59 29
++11 6
+-26 7
++80 6
++6 2
++7 8
+
+fl=(34)
+fn=(98) _dl_count_modids
+108 1
++5 2
++1 1
++15 2
+
+fn=(194) _dl_allocate_tls_storage
+332 2
++13 1
+-13 2
++2 1
++12 2
+cob=(2)
+cfi=(18)
+cfn=(44)
+calls=1 0 
+* 67
++1 3
++8 2
+-69 1
++69 2
++1 1
++4 297
++19 1
+-94 2
++1 2
+cob=(2)
+cfi=(18)
+cfn=(40)
+calls=1 0 
+* 38
++1 2
++3 1
++6 2
++89 5
+
+fn=(372) _dl_get_tls_static_info
+308 1
++1 2
++1 2
++1 1
+
+fn=(174) _dl_next_tls_modid
+48 2
++3 8
++48 2
++4 2
+
+fn=(338) _dl_allocate_tls_init
+437 27
++1 6
++4 3
++6 3
+-6 3
++6 6
++12 3
+-15 3
+-1 6
++21 15
++9 18
++1 12
++6 18
++3 6
+-2 6
++6 6
+-6 6
++2 12
++4 6
+-4 18
++3 12
++4 12
++1 24
++2 12
++1 12
++12 6
+-3 6
++3 12
+cfi=(20)
+cfn=(78)
+calls=6 114 
+* 81
+* 30
+cfi=(30)
+cfn=(80)
+calls=6 108 
+* 141
+* 6
+-42 18
++6 27
++50 6
++3 27
+
+fn=(192) _dl_determine_tlsoffset
+135 4
++6 1
+-6 2
++6 2
++3 2
++36 3
++2 1
+-2 1
+-2 1
+-40 1
+-1 1
+-1 2
++69 4
++3 2
+-3 2
++3 2
+-3 8
++2 4
++10 2
+-12 2
+-25 12
++2 4
++3 2
+-1 2
++5 4
+-5 2
++1 2
+-1 2
++3 4
++2 6
++12 6
++20 1
++52 2
+-1 1
+-51 1
++52 2
+-52 1
++52 2
+
+fn=(1486)
+529 8
++1 6
+285 2
++1 2
+-1 2
++1 4
+cob=(2)
+cfi=(18)
+cfn=(40)
+calls=2 0 
+* 530
++1 4
++3 2
++6 4
+533 2
+-3 2
++3 4
+-3 2
+cfn=(338)
+calls=2 -93 
+* 410
+
+fn=(1860) _dl_tls_get_addr_soft
+845 2
++1 6
++4 2
++1 6
++24 4
+-27 8
+
+fn=(300) _dl_add_to_slotinfo
+887 16
++6 2
++3 2
++1 2
++4 6
++41 4
++3 8
+-1 2
++1 2
++2 12
+
+fl=(47) /build/glibc-B3wQXB/glibc-2.31/io/../sysdeps/unix/sysv/linux/access.c
+fn=(146) access
+25 1
++2 7
++4 1
+
+fl=(12) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/x86/cpu-features.c
+fn=(24) get_common_indices.constprop.0
+71 2
++4 4
++3 3
++4 2
+-4 1
++4 1
+-4 1
++3 1
++1 1
++1 4
++1 4
++1 3
++1 2
++7 2
++1 3
++6 1
+-6 4
++6 1
++1 7
++7 3
++4 2
++2 4
+225 2
++4 3
++1 2
++3 1
+-1 1
++4 1
++2 1
+-2 1
++5 2
++50 3
+118 2
++3 4
++3 2
++8 1
+-5 3
++8 2
++2 2
++2 3
++4 2
++4 2
++7 3
+
+fl=(37) /build/glibc-B3wQXB/glibc-2.31/setjmp/../sysdeps/x86_64/setjmp.S
+fn=(114) __sigsetjmp
+30 18
++2 18
++9 18
++1 36
++1 18
++4 18
++1 18
++1 18
++1 18
++1 18
++2 36
++2 18
++1 18
++1 18
++2 36
++2 18
++8 18
++3 18
++1 18
++7 18
++1 18
+
+fl=(59) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/x86/dl-cet.c
+fn=(198) dl_cet_check
+97 7
++3 1
+-1 1
++4 1
+-4 1
++3 1
++4 2
++1 2
+-1 2
++6 1
++5 2
+326 8
+
+fn=(196) _dl_cet_check
+343 1
++1 1
+cfn=(198)
+calls=1 97 
+* 29
+
+fl=(27) /build/glibc-B3wQXB/glibc-2.31/elf/dl-load.c
+fn=(86) expand_dynamic_string_token
+378 14
+234 2
+378 2
+234 2
+378 2
+234 2
+cfi=(31) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/../strchr.S
+cfn=(88) index
+calls=2 23 
+* 114
++3 4
+403 2
+-11 2
++11 12
+-11 2
+cfi=(32) /build/glibc-B3wQXB/glibc-2.31/string/strdup.c
+cfn=(90) strdup
+calls=2 40 
+* 206
+
+fn=(82) fillin_rpath
+447 7
++2 1
+-2 9
++4 3
+cfi=(19)
+cfn=(84)
+calls=1 262 
+* 240
+* 3
+cfi=(19)
+cfn=(84)
+calls=1 262 
+* 8
+* 6
++7 2
++2 3
+cfn=(86)
+calls=1 -82 
+* 120
+* 1
++4 2
++5 2
+cfi=(14) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/../strlen.S
+cfn=(30) strlen
+calls=1 41 
+* 17
+* 1
++1 2
++7 5
++9 17
++1 8
++57 2
+cob=(2)
+cfi=(18)
+cfn=(92)
+calls=1 0 
+* 7
+* 1
+-39 2
++4 8
+cob=(2)
+cfi=(18)
+cfn=(44)
+calls=1 0 
+* 27
++2 3
++5 1
++1 2
+-2 2
++2 1
+cfi=(20)
+cfn=(78)
+calls=1 114 
+* 13
++1 1
++2 1
+-3 1
++1 1
++2 1
++6 4
++1 10
++1 4
+-1 2
++1 4
+-1 6
++3 1
++1 1
+-1 1
++1 1
++8 1
+-1 1
++4 3
+-60 4
++23 2
++43 1
++3 9
+-15 2
+
+fn=(128) _dl_map_object_from_fd
+866 70
++10 7
+-10 7
++10 7
+-10 21
++10 7
+cfi=(33) /build/glibc-B3wQXB/glibc-2.31/elf/dl-debug.c
+cfn=(96) _dl_debug_initialize
+calls=7 46 
+* 63
+* 7
++7 28
++61 28
++10 14
++7 28
++33 14
+877 7
+997 49
+cfi=(17) /build/glibc-B3wQXB/glibc-2.31/elf/dl-object.c
+cfn=(38) _dl_new_object
+calls=7 59 
+* 2561
+* 7
++1 14
++11 14
++5 7
+-5 7
++1 7
++5 7
+-5 7
++1 7
++2 7
+-2 7
++2 14
++1 21
++20 14
+-2 7
++2 119
++8 7
+-8 7
++8 7
+-8 7
++8 21
++90 7
+-96 7
++96 7
+-97 7
+-5 14
+1132 14
+-89 634
+fi=(41) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/posix/dl-fileid.h
+37 28
+cfi=(42) /build/glibc-B3wQXB/glibc-2.31/io/../sysdeps/unix/sysv/linux/wordsize-64/fxstat.c
+cfn=(132) _fxstat
+calls=7 -4 
+* 77
+* 14
+fe=(27)
+901 14
+fi=(41)
+40 14
++1 7
+fe=(27)
+901 7
+fi=(41)
+40 7
+fe=(27)
+901 133
++1 70
+fi=(41)
+49 112
+fe=(27)
+1417 63
+1018 9
+-98 14
+1066 140
++5 196
++8 28
++1 28
++1 28
+-2 28
++1 56
++1 84
+-1 28
++1 28
+-1 56
++1 112
++3 28
+-3 28
++1 56
++2 28
++4 56
++1 126
++5 42
+-1 21
++1 21
+-1 21
+-14 21
++15 105
+-52 126
++52 14
+-1 7
++1 7
+-1 7
+-14 7
++15 35
+-52 372
+1157 14
+1010 14
+1170 14
++10 28
+fi=(44) /build/glibc-B3wQXB/glibc-2.31/elf/./dl-map-segments.h
+56 7
+fe=(27)
+1180 14
+fi=(44)
+56 14
+fe=(27)
+1180 21
+fi=(44)
+56 14
+-6 7
++6 7
+-6 7
++6 7
+cfi=(43)
+cfn=(136)
+calls=7 -8 
+* 140
+* 7
++4 14
++3 14
++1 7
++2 7
+-3 7
++1 7
++2 7
++7 10
+cfi=(54)
+cfn=(172)
+calls=1 +5 
+* 6
+* 2
++7 7
++2 7
+fi=(45) /build/glibc-B3wQXB/glibc-2.31/elf/./dl-load.h
++8 56
++1 21
++2 56
+fi=(44)
++11 112
++6 7
++2 7
+-2 7
++1 7
++2 14
+-1 14
++3 14
++5 14
++3 14
++8 49
+cfi=(30)
+cfn=(80)
+calls=7 -23 
+* 1479
++1 14
++5 14
++12 28
+-59 140
++2 105
++2 168
+cfi=(43)
+cfn=(136)
+calls=21 -46 
+* 378
+* 42
+fe=(27)
+1107 6
++4 2
++1 4
++1 2
++3 10
++1 2
++3 2
+-3 2
++8 8
+-65 4
++1 2
++88 70
+cfi=(21)
+cfn=(134)
+calls=14 153 
+* 952
+* 56
+1049 14
++5 14
++1 28
+-37 5
++1 2
+-1 1
++1 2
+cfi=(53)
+cfn=(170)
+calls=1 29 
+* 7
+* 2
++24 98
+1144 28
++2 7
+-6 14
++1 7
++51 28
++9 21
+fi=(3) /build/glibc-B3wQXB/glibc-2.31/elf/get-dynamic-info.h
+42 7
++6 7
+-2 7
++2 14
++15 7
++5 7
++3 7
+-2 7
+-2 7
+-3 14
+-1 188
++1 120
+-16 40
++26 40
+-26 229
++26 149
+-26 298
++2 378
++23 298
+-8 35
++3 28
++3 28
++1 28
++9 14
++20 25
++1 28
++1 28
++1 28
++2 28
++5 28
++1 27
++1 28
++5 21
++5 14
++7 14
++1 21
++18 21
++5 8
++2 8
++2 8
++2 8
++3 21
++2 9
++1 6
++9 6
++5 6
++3 14
+fe=(27)
+1208 14
++2 14
++19 21
++19 14
++2 35
++48 21
++1 4
++3 4
+cfi=(46) /build/glibc-B3wQXB/glibc-2.31/io/../sysdeps/unix/sysv/linux/close_nocancel.c
+cfn=(144) __GI___close_nocancel
+calls=2 25 
+* 12
+* 10
+cfi=(46)
+cfn=(144)
+calls=5 25 
+* 30
+* 14
++9 14
++2 28
++2 14
++16 14
+cfi=(6)
+cfn=(10) _dl_setup_hash
+calls=7 961 
+* 168
++4 14
++1 14
++17 14
++4 7
++5 7
+-5 7
++5 7
++10 14
++9 14
++1 8
++5 2
+cfi=(34)
+cfn=(174)
+calls=2 48 
+* 14
+* 2
++7 6
+cfi=(17)
+cfn=(50) _dl_add_to_namespace_list
+calls=2 31 
+* 120
+* 15
+cfi=(17)
+cfn=(50)
+calls=5 31 
+* 272
++4 21
+fi=(45)
+94 25
++2 5
+-1 10
++1 5
+-1 5
++1 5
+-1 5
++1 5
+-1 10
++3 20
+fe=(27)
+1354 4
+fi=(44)
+141 24
+cfi=(43)
+cfn=(136)
+calls=3 -93 
+* 54
++3 6
+fe=(27)
+1018 2
+fi=(3)
+167 4
+fi=(41)
+49 8
+fe=(27)
+
+fn=(72) _dl_init_paths
+681 2
++13 2
+-13 8
++13 3
+cfi=(28) /build/glibc-B3wQXB/glibc-2.31/elf/dl-hwcaps.c
+cfn=(74) _dl_important_hwcaps
+calls=1 42 
+* 747
++5 1
+-5 1
++5 1
+cob=(2)
+cfi=(18)
+cfn=(44)
+calls=1 0 
+* 27
+-1 1
++2 2
++7 2
++1 4
+-1 3
++4 4
+cob=(2)
+cfi=(18)
+cfn=(44)
+calls=1 0 
+* 27
+* 2
++2 2
++7 1
++10 1
+-2 2
++2 1
++3 2
++9 1
+-7 1
++7 2
+-3 1
+-20 1
++12 1
++3 1
++8 1
+-3 17
+cfi=(30)
+cfn=(80)
+calls=4 108 
+* 52
++3 18
+-14 9
++14 3
+-12 6
++4 3
++4 3
+-7 3
++3 3
++1 3
+-2 3
++5 3
++1 3
+-4 3
++4 3
++14 1
+-11 1
++6 1
++1 1
++5 2
++2 4
++2 3
++38 5
+-19 1
+-2 1
++2 2
++21 2
+cfi=(14)
+cfn=(30)
+calls=1 41 
+* 17
+* 10
+-7 2
++7 9
+cfi=(20)
+cfn=(48)
+calls=1 127 
+* 11
+* 1
++5 4
+-1 2
++2 56
+-1 57
++5 1
+cob=(2)
+cfi=(18)
+cfn=(44)
+calls=1 0 
+* 27
+-1 1
++1 1
++1 2
++6 6
+cfn=(82)
+calls=1 447 
+* 588
++3 3
++6 1
++4 8
+-30 2
+
+fn=(122) open_verify.constprop.1
+1466 1
++70 1
+-70 4
++70 1
+-70 6
++70 1
+cfi=(39) /build/glibc-B3wQXB/glibc-2.31/io/../sysdeps/unix/sysv/linux/open64_nocancel.c
+cfn=(124) __open_nocancel
+calls=1 34 
+* 19
+* 1
++2 2
++11 2
++6 1
+-6 1
++1 2
++5 5
+cfi=(40)
+cfn=(126)
+calls=1 25 
+* 6
++2 2
++2 3
++2 2
++6 2
++16 9
+1761 2
+cob=(2)
+cfi=(18)
+cfn=(92)
+calls=1 0 
+* 7
++4 9
+1583 7
++74 2
++5 2
++2 4
++6 2
++6 1
++1 1
+-1 3
++1 1
+-1 1
++1 2
++1 2
++20 4
+1543 2
+1698 66
++1 28
++1 8
++4 8
++17 4
++8 12
++3 18
++3 2
+-4 2
++4 4
++6 4
+-36 6
+
+fn=(154) open_path
+1779 48
++1 6
+-1 36
++1 6
++6 12
++5 102
+-7 6
+1443 12
+1791 6
+-8 6
++8 12
++3 12
++9 36
++7 18
++1 6
+-1 6
+cfi=(20)
+cfn=(78)
+calls=6 114 
+* 78
+-12 6
++12 6
++55 12
+-22 48
+-32 57
++3 48
+-3 48
++3 48
++4 91
+cfi=(20)
+cfn=(78)
+calls=13 114 
+* 179
+* 52
+cfi=(20)
+cfn=(78)
+calls=13 114 
+* 169
++3 26
++3 39
++3 78
+cfn=(156) open_verify.constprop.0
+calls=13 1466 
+* 689
+* 13
++2 39
++2 16
++62 6
++27 54
+1811 105
++85 48
++7 12
+-2 12
++2 12
++3 18
+-51 20
++2 10
+-46 26
++25 16
++1 56
++6 16
++2 24
+-2 16
++2 8
+cfi=(49) /build/glibc-B3wQXB/glibc-2.31/io/../sysdeps/unix/sysv/linux/wordsize-64/xstat.c
+cfn=(158) _xstat
+calls=8 33 
+* 109
+* 8
++3 8
+-3 16
++1 1
++2 1
+-2 1
++2 23
+-57 12
+
+fn=(156)
+1466 209
++39 57
++31 76
+cfi=(39)
+cfn=(124)
+calls=19 34 
+* 400
+* 19
++2 38
++11 12
++6 6
+-6 6
++1 12
++5 30
+cfi=(40)
+cfn=(126)
+calls=6 25 
+* 36
++2 12
++2 18
++2 12
++6 12
++16 54
+-65 13
+1765 171
+1583 42
++74 12
++5 12
++2 24
++6 12
++6 6
++1 6
+-1 18
++1 6
+-1 6
++1 12
++1 10
++20 24
+1543 12
+1698 306
++1 146
++1 48
++4 48
++6 6
++1 48
++10 21
+cfi=(53)
+cfn=(170)
+calls=3 29 
+* 21
+* 27
++8 96
++15 8
++6 12
+-3 4
++1 4
++3 4
+-3 8
++1 4
+-1 4
+-1 4
++4 8
+1583 9
+1761 12
+cob=(2)
+cfi=(18)
+cfn=(92)
+calls=6 0 
+* 42
+* 6
+-29 108
++3 12
+-4 12
++4 24
++5 4
++1 24
+-60 15
++1 2
+-1 1
++1 3
+cfi=(53)
+cfn=(170)
+calls=1 29 
+* 7
+* 8
++23 27
+
+fn=(118) _dl_map_object
+1927 180
++8 36
++1 72
++3 396
++5 665
++2 285
+cfi=(38) /build/glibc-B3wQXB/glibc-2.31/elf/dl-misc.c
+cfn=(120) _dl_name_match_p
+calls=95 282 
+* 9419
+* 190
++4 168
++1 252
++3 53
++1 53
++1 53
+-1 53
++1 53
+cfi=(22) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/strcmp.S
+cfn=(58) strcmp
+calls=53 111 
+* 1992
+* 106
+2238 162
+1972 42
+-43 7
++53 21
++36 14
+-2 7
++2 7
+cfi=(31)
+cfn=(88)
+calls=7 23 
+* 168
+* 14
+2169 2
+-1 3
+cfn=(86)
+calls=1 378 
+* 246
++2 1
+-3 1
++1 1
++2 2
++4 4
+cfn=(122)
+calls=1 1466 
+* 285
+* 1
++3 2
++12 4
++46 1
++1 3
+-1 1
++1 9
+cfn=(128)
+calls=1 866 
+* 1851
+-1 6
++1 18
+-1 6
++1 54
+cfn=(128)
+calls=6 866 
+* 12699
+* 21
+2022 12
+cfi=(14)
+cfn=(30)
+calls=6 41 
+* 102
+* 12
++2 12
++7 24
++36 72
+cfn=(154)
+calls=6 1779 
+* 2710
++6 6
+-6 6
++6 24
+659 6
+2074 6
+659 12
++3 2
+2161 12
++28 24
++2 24
+2035 30
++8 24
+-3 21
+659 7
+2041 7
+659 14
++3 2
++3 3
++3 1
++1 1
+2082 6
++14 12
++2 18
++4 12
+cfi=(50) /build/glibc-B3wQXB/glibc-2.31/elf/dl-cache.c
+cfn=(160) _dl_load_cache_lookup
+calls=6 187 
+* 7939
+* 6
++2 12
++4 12
++8 18
++23 36
+cfn=(156)
+calls=6 1466 
+* 1849
++4 12
+-4 6
++4 6
++1 12
+-89 24
++1 48
+659 6
+2057 6
+659 12
+2066 12
++1 12
+665 3
++3 1
++1 1
+
+fn=(150) _dl_dst_count
+231 34
++3 17
+-3 34
++7 17
+-7 34
++3 17
+cfi=(31)
+cfn=(88)
+calls=17 23 
+* 504
++3 34
++20 119
+
+fl=(148) /build/glibc-B3wQXB/glibc-2.31/elf/dl-open.c
+fn=(532) _dl_find_dso_for_object
+201 9
++4 3
++1 4
++1 28
++1 2
+-2 18
++5 2
++4 7
+
+fl=(50)
+fn=(160)
+187 60
++8 12
++3 18
++66 15
++6 30
++11 6
+-2 6
+fi=(52) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/x86/dl-procinfo.h
+39 12
++3 18
+cfi=(22)
+cfn=(58)
+calls=6 +69 
+* 150
+* 24
+fe=(50)
+285 24
+cfi=(8)
+cfn=(26)
+calls=6 +83 
+* 120
+* 12
++8 12
++15 702
+cfn=(168) _dl_cache_libcmp
+calls=54 141 
+* 4384
+* 372
+cfn=(168)
+calls=6 141 
+* 482
+* 36
+-14 6
+-1 12
++1 12
+-1 12
++15 132
++16 12
++4 12
++8 18
+cfi=(14)
+cfn=(30)
+calls=6 41 
+* 210
+* 78
++1 12
+-1 6
++1 6
+cfi=(20)
+cfn=(48)
+calls=6 127 
+* 98
+* 6
++1 6
+cfi=(32)
+cfn=(90)
+calls=6 40 
+* 578
++1 48
+-3 12
+201 4
+cfi=(38)
+cfn=(162) _dl_sysdep_read_whole_file
+calls=1 44 
+* 99
+* 1
++8 5
++1 8
++3 1
+fi=(51) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/generic/dl-cache.h
+-60 5
+fe=(50)
+320 42
+218 1
++1 2
+
+fn=(342) _dl_unload_cache
+348 1
++1 4
+-1 1
++3 2
+cfi=(54)
+cfn=(344) munmap
+calls=1 78 
+* 6
++1 1
++2 2
+
+fn=(168)
+141 60
++1 252
++2 1344
++20 660
++2 660
++5 552
+-1 276
++1 276
+-29 552
++32 18
+-28 12
++6 6
++2 6
+-2 6
++1 12
+-1 6
++2 18
++2 18
+-3 6
++3 6
++2 12
++9 108
+
+fl=(121)
+fn=(366)
+67 47
++5 47
++3 47
++2 47
++10 47
++6 47
++1 47
++1 47
++1 47
++1 47
++1 47
++1 47
++4 47
++1 47
++3 47
++1 47
++2 47
++1 47
++1 47
++1 47
++1 47
++1 47
++2 47
++7 47
++1 47
++1 47
+cfi=(122) /build/glibc-B3wQXB/glibc-2.31/elf/../elf/dl-runtime.c
+cfn=(368) _dl_fixup
+calls=47 -60 
+* 40120
++1 47
++5 47
++1 47
++1 47
++2 47
++1 47
++1 47
++1 47
++1 47
++1 47
++1 47
++2 47
++2 47
++4 47
++3 47
+
+fn=(367)
+67 83
++5 83
++3 83
++2 83
++10 83
++6 83
++1 83
++1 83
++1 83
++1 83
++1 83
++1 83
++4 83
++1 83
++3 83
++1 83
++2 83
++1 83
++1 83
++1 83
++1 83
++1 83
++2 83
++7 83
++1 83
++1 83
+cfi=(122)
+cfn=(368)
+calls=83 -60 
+* 80445
++1 83
++5 83
++1 83
++1 83
++2 83
++1 83
++1 83
++1 83
++1 83
++1 83
++1 83
++2 83
++2 83
++4 83
++3 83
+
+fl=(28)
+fn=(74)
+42 6
++1 1
+-1 5
++1 1
+-1 1
++1 1
+-1 1
++1 2
+-1 1
++1 1
+cfi=(8)
+cfn=(26)
+calls=1 368 
+* 20
+* 1
++2 1
++1 2
+-1 1
++1 1
++9 1
+-12 1
++12 4
++1 6
++1 1
+-1 2
+-1 12
++10 3
+193 3
++2 1
++1 2
++1 4
++3 1
++1 1
+-1 1
++4 2
++3 5
++4 7
++1 2
++2 2
++1 2
++1 2
+-1 1
++1 1
+-1 2
++9 2
++6 10
++1 2
+-1 1
++1 2
+cob=(2)
+cfi=(18)
+cfn=(44)
+calls=1 0 
+* 27
++1 4
+-1 1
++1 1
++31 10
++3 4
++7 3
++10 9
+-4 2
+-3 1
++3 1
+cfi=(20)
+cfn=(78)
+calls=1 114 
+* 17
+* 2
+-3 1
++3 1
+cfi=(20)
+cfn=(78)
+calls=1 114 
+* 17
++3 2
+-3 6
++3 4
++1 12
++1 5
+cfi=(20)
+cfn=(78)
+calls=1 114 
+* 15
+* 2
+-2 2
++5 6
+cfi=(20)
+cfn=(78)
+calls=2 114 
+* 30
+* 4
++2 6
+-7 3
++13 1
+-1 1
++1 2
+-1 2
++1 7
+-1 7
++1 14
+-1 18
++5 9
++4 4
+-4 12
++4 44
++1 24
+-1 24
++1 24
+-1 24
+-1 24
++4 9
++3 1
++2 2
+-1 1
+-1 1
++2 1
+-2 1
++2 3
+-1 1
++1 2
++2 6
++1 2
++3 2
+-6 5
++13 7
++1 1
+-1 2
++3 2
+-3 3
++1 3
+-1 6
++3 6
++3 3
++3 9
+148 7
++1 1
+-1 2
++37 3
++5 2
+-5 1
++5 5
+-4 10
+fi=(29) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/x86/dl-hwcap.h
+57 6
+fe=(28)
+188 1
++1 1
+cfi=(14)
+cfn=(30)
+calls=1 41 
+* 17
++1 5
+-5 1
++4 1
++1 1
+-5 5
+-37 10
++37 2
+316 1
++1 2
+-6 6
+-94 4
+-2 3
+
+fl=(43)
+fn=(136)
+48 35
++3 70
+-3 140
++6 70
++5 210
++2 105
+-7 22
+
+fl=(57)
+fn=(180)
+28 26
++2 4
++4 38
++1 6
+-1 2
++1 4
+cfi=(30)
+cfn=(80)
+calls=2 +73 
+* 26
+* 16
+-2 8
++6 8
++3 2
+-3 4
++1 6
++2 2
+-3 72
++3 18
+-3 36
++1 54
++2 18
++12 94
++2 54
++1 36
+-1 126
++1 84
++33 112
+-36 224
++61 90
++7 16
+-63 504
++1 378
++6 4
+-1 12
++1 8
+-1 8
++1 4
+-1 12
+cfi=(20)
+cfn=(48)
+calls=4 +62 
+* 44
++4 8
+-2 4
++2 24
++8 28
++41 84
+cfi=(30)
+cfn=(80)
+calls=14 -10 
+* 212
+* 42
+-34 24
+cfi=(20)
+cfn=(48)
+calls=4 +43 
+* 52
++1 12
++2 4
+-2 4
++2 4
++3 84
+-44 40
+
+fl=(49)
+fn=(158)
+33 32
++1 16
++1 32
++4 1
+-4 28
+
+fl=(32)
+fn=(90)
+40 40
++1 8
+cfi=(14)
+cfn=(30)
+calls=8 * 
+* 288
+* 8
++1 16
+cob=(2)
+cfi=(18)
+cfn=(44)
+calls=8 -42 
+* 216
++2 16
++4 8
+-1 24
++1 16
+-1 8
+cfi=(20)
+cfn=(48)
+calls=8 +80 
+* 136
+
+fl=(46)
+fn=(144)
+25 8
++1 32
++1 8
+
+fl=(31)
+fn=(88)
+23 26
++1 26
++1 26
++1 26
++1 26
++1 26
++1 26
++1 26
++1 26
++1 26
++1 26
++1 26
++1 26
++1 26
++1 26
++1 26
++1 26
++1 26
++1 21
++4 21
++1 21
++1 21
++1 21
++2 21
++4 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 7
++5 1
++1 1
++3 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++2 1
++1 1
++2 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++2 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++3 1
++4 1
++1 1
++1 1
++1 1
++2 1
+-9 4
++4 4
++1 4
++1 4
++1 4
++2 4
+
+fl=(225)
+fn=(1768)
+29 6
++1 6
++1 6
++2 6
++1 6
++1 6
++3 6
++1 6
++4 6
++1 6
++1 6
++1 6
+
+fl=(48) /build/glibc-B3wQXB/glibc-2.31/elf/dl-deps.c
+fn=(152) openaux
+61 51
++7 17
+-4 34
++1 17
+-1 136
+cfi=(27)
+cfn=(118)
+calls=17 1927 
+* 40192
+* 17
++5 34
+
+fn=(148) _dl_map_object_deps
+159 2
++1 3
+-1 2
++1 1
+-1 1
++1 1
+-1 5
++1 3
+-1 1
++1 1
+-1 1
++1 7
+-15 1
++15 2
+-8 1
+-6 1
+-1 1
++15 1
+-16 1
++8 3
+-6 1
++6 1
++24 3
+-28 3
+-2 1
++31 1
+-33 2
++2 5
+-1 4
++7 4
++24 7
++4 1
+fi=(56) /build/glibc-B3wQXB/glibc-2.31/elf/../include/scratch_buffer.h
+77 3
+fe=(48)
+198 1
+fi=(56)
+78 1
+fe=(48)
+200 2
++87 1
+-89 1
++4 1
++7 1
++4 4
+-4 8
++4 32
++11 22
+-18 2
++18 4
+433 27
++2 7
++3 7
+-3 14
++3 14
+cob=(2)
+cfi=(18)
+cfn=(44)
+calls=7 0 
+* 189
+* 7
++1 14
++6 7
++1 35
+cfi=(20)
+cfn=(48)
+calls=7 127 
+* 85
++1 35
+cfi=(20)
+cfn=(48)
+calls=7 127 
+* 85
++4 7
+-1 7
++5 36
+202 24
+458 24
+-1 9
++1 18
+199 3
++27 7
++11 7
+-5 7
+-6 14
++5 7
++2 14
++1 14
++3 28
++66 7
+-97 7
++97 7
+-66 7
++66 14
+-65 21
++6 28
+cfi=(27)
+cfn=(150)
+calls=7 -13 
+* 318
+* 40
+cfi=(27)
+cfn=(150)
+calls=10 -13 
+* 492
+* 51
++4 51
+-2 17
++2 17
+cob=(2)
+cfi=(18)
+cfn=(110)
+calls=17 0 
+* 41535
++1 34
++9 17
++2 34
++5 35
++6 7
++2 7
+-8 14
++3 7
++1 7
++1 7
++1 7
++4 35
++4 51
++1 36
+-43 796
++1 384
++44 546
+-38 34
+fi=(56)
+85 3
+fe=(48)
+464 3
+
+ob=(8)
+fl=(181)
+fn=(1352)
+35 9
++1 1
+-1 6
++1 1
+cob=(2)
+cfi=(18)
+cfn=(1354)
+calls=1 -36 
+* 1723
+* 11
+cob=(2)
+cfi=(18)
+cfn=(1370)
+calls=1 -36 
+* 826
+* 8
+cob=(2)
+cfi=(18)
+cfn=(1374)
+calls=1 -36 
+* 831
+* 19
++2 1
+-2 4
+cob=(2)
+cfi=(18)
+cfn=(1380)
+calls=1 -36 
+* 895
+* 4
+cob=(2)
+cfi=(18)
+cfn=(1386)
+calls=1 -36 
+* 959
++6 3
+cob=(2)
+cfi=(18)
+cfn=(1390)
+calls=1 -42 
+* 890
++2 1
+-6 1
++6 4
+cob=(2)
+cfi=(18)
+cfn=(1396)
+calls=1 -44 
+* 694
+* 1
++1 2
++6 3
+cob=(2)
+cfi=(18)
+cfn=(1390)
+calls=1 -51 
+* 28
++3 12
+-18 2
+
+fl=(154)
+fn=(2648) 0x00000000000028b0
+0 5
+
+fn=(692) 0x0000000000002960
+0 12
+
+fn=(2638)
+0 3
+
+ob=(1)
+fl=(48)
+fn=(148)
+464 3
++1 1
++3 5
++11 4
+cob=(2)
+cfi=(18)
+cfn=(44)
+calls=1 0 
+* 66
+* 1
++2 2
++5 6
++1 1
++2 4
++2 1
++4 3
++4 2
+-10 3
++2 8
++4 24
++4 16
+-10 24
++13 2
++51 3
++2 1
+-1 1
++1 2
++35 5
+cfi=(20)
+cfn=(48)
+calls=1 127 
+* 27
++4 5
+cfi=(57)
+cfn=(180)
+calls=1 28 
+* 1331
++3 1
++2 1
++1 1
+-1 1
++2 2
++7 3
++3 3
++3 8
+214 60
++3 7
+fi=(56)
+-86 21
+cfi=(55)
+cfn=(176)
+calls=7 30 
+* 126
+fe=(48)
++86 14
++4 21
+-61 2
+380 16
+
+fl=(14)
+fn=(30)
+41 38
++38 38
++1 38
++1 38
++1 38
++1 38
++1 38
++1 38
++2 38
++2 38
++31 38
++1 38
++1 38
++1 38
++1 38
++1 17
++2 17
++4 21
++1 21
++1 21
++1 21
++1 21
++1 21
++1 21
++1 21
++1 21
++1 21
++1 21
++1 21
++5 162
++74 3
++1 3
++1 3
++1 3
++1 3
++1 3
++1 3
++1 3
++16 3
++2 3
++1 42
++2 3
++1 3
++1 3
++2 3
+
+fl=(117) /build/glibc-B3wQXB/glibc-2.31/elf/dl-init.c
+fn=(350) call_init.part.0
+28 72
++8 9
+-8 9
++11 9
+-3 18
++3 27
++5 24
++5 14
++9 42
+cob=(2)
+cfi=(18)
+cfn=(698)
+calls=1 -58 
+* 7
+cob=(2)
+cfi=(18)
+cfn=(688)
+calls=1 -58 
+* 7
+cob=(2)
+cfi=(18)
+cfn=(450)
+calls=1 -58 
+* 7
+cob=(2)
+cfi=(18)
+cfn=(438)
+calls=1 -58 
+* 7
+cob=(2)
+cfi=(18)
+cfn=(428)
+calls=1 -58 
+* 7
+cob=(3)
+cfi=(131) /build/glibc-B3wQXB/glibc-2.31/csu/init-first.c
+cfn=(408) _init
+calls=1 -6 
+* 109
+cob=(2)
+cfi=(18)
+cfn=(352)
+calls=1 -58 
+* 4628
+* 7
++4 14
++6 7
++2 14
+-2 14
++3 35
++1 28
+cob=(9)
+cfi=(155)
+cfn=(702)
+calls=1 -72 
+* 12
+cob=(8)
+cfi=(154)
+cfn=(692)
+calls=1 -72 
+* 12
+cob=(7)
+cfi=(140)
+cfn=(454) 0x00000000000a71a0
+calls=1 -72 
+* 12
+cob=(6)
+cfi=(139)
+cfn=(442)
+calls=1 -72 
+* 160
+cob=(4)
+cfi=(138)
+cfn=(432)
+calls=1 -72 
+* 12
+cob=(3)
+cfi=(135) /build/glibc-B3wQXB/glibc-2.31/libio/vtables.c
+cfn=(418) check_stdfiles_vtables
+calls=1 +11 
+* 12
+cob=(5)
+cfi=(129)
+cfn=(400)
+calls=1 -72 
+* 12
+* 56
+cob=(7)
+cfi=(140)
+cfn=(682) 0x00000000000a7090
+calls=1 -72 
+* 237
+cob=(7)
+cfi=(140)
+cfn=(656) 0x00000000000a6fd0
+calls=1 -72 
+* 50
+cob=(7)
+cfi=(140)
+cfn=(630) 0x00000000000a6f10
+calls=1 -72 
+* 50
+cob=(7)
+cfi=(140)
+cfn=(612) 0x00000000000a6e90
+calls=1 -72 
+* 34
+cob=(7)
+cfi=(140)
+cfn=(594) 0x00000000000a6e10
+calls=1 -72 
+* 34
+cob=(7)
+cfi=(140)
+cfn=(590) 0x00000000000a6dd0
+calls=1 -72 
+* 159
+cob=(7)
+cfi=(140)
+cfn=(588) 0x00000000000a6bc0
+calls=1 -72 
+* 52
+cob=(7)
+cfi=(140)
+cfn=(562) 0x00000000000a6ab0
+calls=1 -72 
+* 74
+cob=(7)
+cfi=(140)
+cfn=(508) 0x00000000000a6a30
+calls=1 -72 
+* 76397
+cob=(7)
+cfi=(140)
+cfn=(486) 0x00000000000a6a10
+calls=1 -72 
+* 2586
+cob=(7)
+cfi=(140)
+cfn=(460) 0x00000000000a6980
+calls=1 -72 
+* 1965
+cob=(6)
+cfi=(139)
+cfn=(444)
+calls=1 -72 
+* 12
+cob=(3)
+cfi=(136) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86/cacheinfo.c
+cfn=(420) init_cacheinfo
+calls=1 488 
+* 1688
+cob=(5)
+cfi=(130)
+cfn=(406)
+calls=1 +33 
+* 142
+-1 63
++3 54
+-29 3
+-5 3
+
+fn=(348) _dl_init
+79 12
++1 1
++1 1
++3 3
++8 2
++25 1
++1 5
++1 2
+-89 2
++89 16
+-89 48
+cfn=(350)
+calls=8 -2 
+* 84164
++88 27
++7 8
+-95 3
+cfn=(350)
+calls=1 -2 
+* 4842
++57 2
+
+fl=(15) /build/glibc-B3wQXB/glibc-2.31/elf/../misc/sbrk.c
+fn=(32) sbrk
+32 5
++8 6
++4 2
++16 5
+
+fl=(1) ???
+fn=(0) 0x0000000000001100
+0 2
+cfi=(2) /build/glibc-B3wQXB/glibc-2.31/elf/rtld.c
+cfn=(2) _dl_start
+calls=1 463 
+0 2497250
+0 14
+cfi=(117)
+cfn=(348)
+calls=1 79 
+0 89139
+0 3
+cob=(10)
+cfi=(156)
+cfn=(710)
+calls=1 0 
+0 976649749
+
+fl=(7) /build/glibc-B3wQXB/glibc-2.31/elf/../elf/dl-sysdep.c
+fn=(12) _dl_sysdep_start
+89 9
++25 1
+-1 1
++1 217
++6 1
+-3 1
++1 1
+-4 1
++3 1
++3 8
+-29 1
+-1 2
++30 20
++1 111
++61 1
++1 1
+-1 1
++1 1
+-63 79
++34 1
+-34 2
++35 1
+-35 2
++46 1
+-46 1
++47 1
+-1 1
+-46 3
++40 1
+-40 1
++41 1
+-1 1
+-40 3
++37 1
+-37 2
++38 1
+-38 3
++13 1
+-13 2
++14 1
+-14 2
++10 1
+-10 2
++11 1
+-11 2
++7 1
+-7 4
++4 1
+-4 4
+223 1
+cfi=(8)
+cfn=(14) __GI___tunables_init
+calls=1 +64 
+* 31789
+fi=(10) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/unix/sysv/linux/dl-sysdep.c
+36 2
+cfi=(11) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/unix/sysv/linux/x86_64/brk.c
+cfn=(20) brk
+calls=1 -8 
+* 10
+fi=(12)
+309 1
++13 1
+-12 1
++1 1
++11 2
++3 6
+476 3
++1 1
++3 2
++1 1
++6 1
++6 1
+-5 1
++5 1
+-3 1
++3 1
+-4 1
++4 1
+cfi=(8)
+cfn=(26)
+calls=1 368 
+* 18
++2 4
+cfi=(8)
+cfn=(26)
+calls=1 368 
+* 20
+* 1
++2 3
+-2 1
++2 1
+cfi=(8)
+cfn=(26)
+calls=1 368 
+* 20
+* 1
++2 3
+-2 1
++2 1
+cfi=(8)
+cfn=(26)
+calls=1 368 
+* 20
+* 1
++12 1
+-1 1
+-11 1
++12 1
++47 4
+cfi=(8)
+cfn=(26)
+calls=1 368 
+* 18
++2 4
+cfi=(8)
+cfn=(26)
+calls=1 368 
+* 18
+fi=(13) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/unix/sysv/linux/x86/cpu-features.c
+28 6
+fe=(7)
+234 3
++1 1
+cfi=(14)
+cfn=(30)
+calls=1 41 
+* 17
+* 1
++2 2
+cfi=(15)
+cfn=(32)
+calls=1 32 
+* 18
+* 3
++12 3
++3 5
+cfi=(2)
+cfn=(34) dl_main
+calls=1 1090 
+* 2463430
++1 1
++1 8
+fi=(12)
+515 3
++28 2
+-9 3
++2 4
++1 2
++2 4
++1 2
+331 6
+cfn=(24)
+calls=1 71 
+* 99
+49 4
++1 2
++1 6
++5 2
++1 6
++5 2
++1 6
+336 7
++89 4
+-96 1
++96 2
+-99 1
++12 10
++38 2
++14 1
++10 5
++14 2
++1 1
+fe=(7)
+
+fn=(340) _dl_sysdep_start_cleanup
+258 1
++1 1
+
+fl=(36)
+fn=(108)
+225 10
++2 2
+cob=(2)
+cfi=(18)
+cfn=(110)
+calls=1 0 
+* 2830
++1 2
++1 1
++1 1
+-1 1
++1 1
++2 5
+
+fn=(112)
+175 144
++3 36
++22 18
+-1 18
++7 36
+-6 18
++3 36
++3 18
+cfi=(37)
+cfn=(114)
+calls=18 30 
+* 432
+* 72
++2 54
+cfi=(48)
+cfn=(152)
+calls=17 61 
+* 40498
+cfi=(2)
+cfn=(116) map_doit
+calls=1 606 
+* 2769
++2 18
+-1 18
++1 18
+-1 18
++1 36
++9 72
+
+fn=(182) _dl_receive_error
+238 6
++1 1
++1 1
++3 1
++1 1
++2 1
+cfi=(2)
+cfn=(184) version_check_doit
+calls=1 639 
+* 27062
++2 1
++1 1
++1 4
+
+fl=(39)
+fn=(124)
+34 21
++3 21
+-3 63
++3 126
++8 147
++2 8
+-2 39
++2 13
+
+fl=(10)
+fn=(68) _dl_discover_osversion
+46 5
++2 3
++85 5
+-45 2
+cfi=(26)
+cfn=(70)
+calls=1 -10 
+* 6
++15 1
+-15 2
++20 1
+-1 1
++3 12
++4 3
+-2 6
++2 10
++2 1
++1 2
+-3 4
++7 3
+-1 3
++4 3
+-2 3
++2 10
++5 2
+
+fl=(8)
+fn=(14)
+287 9
+-9 5
+67 212
++6 69
+-3 69
++3 6560
++4 138
++5 138
+fi=(9) /build/glibc-B3wQXB/glibc-2.31/elf/dl-tunables.h
++37 69
+fe=(8)
+-37 276
+fi=(9)
++38 38
+-1 133
++1 38
+-1 69
++1 138
+fe=(8)
+328 276
+-12 8970
+fi=(9)
+119 3726
++1 1314
+-1 837
++1 1314
+fe=(8)
+310 7176
+70 69
+-3 138
+362 8
+
+fn=(26)
+368 31
++3 186
++9 31
+-9 118
++9 9
++17 155
++2 31
+-9 22
++1 22
+
+fl=(17)
+fn=(38)
+59 88
++3 8
+-3 16
++3 16
++15 28
+cfi=(14)
+cfn=(30)
+calls=7 -36 
+* 163
+* 35
++12 28
+cob=(2)
+cfi=(18)
+cfn=(40)
+calls=7 -89 
+* 305
+* 4
+cob=(2)
+cfi=(18)
+cfn=(40)
+calls=1 -89 
+* 45
+* 8
++3 16
++4 8
++5 8
+-6 8
++6 8
+-5 8
++5 8
+-5 8
++5 8
+-1 8
++1 8
+-1 8
++1 8
+cfi=(20)
+cfn=(48)
+calls=8 +26 
+* 107
+* 8
++15 16
+-15 8
++15 8
+-13 8
++13 30
++6 1
++2 7
++3 2
+-3 49
++3 14
++2 8
++4 8
++3 24
++2 1
+-2 3
++2 15
+-2 45
++16 16
+-5 8
++5 8
+-6 8
++6 8
+-6 8
++6 16
++2 14
++3 14
+-3 14
++7 32
++4 14
++2 1
++6 1
++3 1
++10 2
+-10 1
++10 1
+-10 7
++10 14
+-10 7
++10 7
++2 7
++21 7
+-21 7
+cfi=(14)
+cfn=(30)
+calls=7 41 
+* 271
++4 7
+-4 21
++17 7
+-13 21
++50 21
+cfi=(20)
+cfn=(78)
+calls=7 114 
+* 139
+* 7
++5 14
++1 14
+-1 212
++1 212
++2 14
++3 7
++3 7
++4 72
+128 16
++37 21
+-15 1
++7 4
+-21 14
++60 14
+cob=(2)
+cfi=(18)
+cfn=(44)
+calls=7 0 
+* 189
+* 7
++1 28
+64 2
++1 6
++9 1
+-5 2
+
+fn=(50)
+31 16
++2 8
+-2 16
++2 8
+-2 16
++2 8
+cfi=(2)
+cfn=(52) rtld_lock_default_lock_recursive
+calls=8 801 
+* 24
++2 55
++3 140
++2 7
++2 7
++4 7
++4 7
++1 7
+-5 14
++1 14
++1 7
++3 7
+-3 7
++3 7
+-1 7
+cfi=(2)
+cfn=(54) rtld_lock_default_unlock_recursive
+calls=7 807 
+* 21
+-4 1
++4 1
++1 1
+-5 2
++1 2
++1 1
++3 1
+-3 1
++3 1
+-1 1
+cfi=(2)
+cfn=(54)
+calls=1 807 
+* 3
+-5 2
+
+fl=(42)
+fn=(132)
+33 32
++1 16
++1 32
++4 8
+
+fl=(2)
+fn=(102) handle_preload_list
+858 10
++5 5
+-4 1
++10 2
+-3 3
+cfi=(35)
+cfn=(104)
+calls=1 28 
+* 273
+* 1
++1 3
++9 1
+168 1
+878 2
+168 2
+880 2
+780 2
+-10 1
++8 1
++2 2
+-6 1
++6 1
+-5 1
++1 1
++4 1
+cob=(2)
+cfi=(18)
+cfn=(106)
+calls=1 0 
+* 2855
++1 3
++8 4
++74 2
++21 9
+-15 4
+cfi=(20)
+cfn=(48)
+calls=1 127 
+* 27
++1 2
+
+fn=(34)
+1090 2
++12 1
+-12 10
++12 1
++4 2
+-16 1
++22 1
+-22 1
++16 1
++6 1
+-6 1
+2533 1
++7 1
+1106 1
+2535 1
+-2 1
++7 3
+1106 1
+2540 1
+-4 1
++4 1
++2 4
+cfi=(16) /build/glibc-B3wQXB/glibc-2.31/elf/dl-environ.c
+cfn=(36) _dl_next_ld_env_entry
+calls=1 28 
+* 67
+* 4
+cfi=(16)
+cfn=(36)
+calls=2 28 
+* 400
+* 9
++4 6
+-2 2
++2 42
++1 19
+-1 57
++9 12
+2704 3
++32 3
+1122 3
+2631 3
++1 3
+-56 2
++7 2
+1330 7
+cfi=(17)
+cfn=(38)
+calls=1 59 
+* 231
+* 1
++2 2
++1 1
++1 1
++5 2
+-5 1
++1 2
++4 1
+cfi=(17)
+cfn=(50)
+calls=1 31 
+* 35
++1 2
+1099 1
+1369 1
+-5 1
+-2 1
++4 1
++3 1
+-5 1
++5 5
++56 1
+1096 1
+1425 1
+-15 2
+-22 1
++22 1
++15 3
+-55 102
+fi=(21)
+142 4
++1 1
++1 2
++1 1
+fe=(2)
+1369 24
+1478 7
++3 2
++2 2
++2 3
++13 3
++3 2
+-2 1
++2 1
+-2 2
+cfi=(22)
+cfn=(58)
+calls=1 111 
+* 25
+* 2
++7 1
++3 1
+-5 1
++3 1
++2 1
++1 2
++4 2
++2 2
+fi=(3)
+33 1
++9 2
++6 1
+-2 1
++2 2
++15 1
++5 1
++4 1
+-1 1
+-2 1
+-5 2
+-1 24
++1 15
+-16 5
++26 5
+-26 10
++2 60
++23 25
+-25 25
++26 25
+-26 50
++33 3
++20 3
++1 4
++1 4
++1 4
++2 4
++5 4
++1 4
++1 4
++5 3
++5 2
++7 2
++1 3
++18 3
++5 2
++2 2
++2 2
++2 2
++3 3
++2 3
++1 2
++9 2
++5 2
++3 2
+fe=(2)
+1521 2
+cfi=(6)
+cfn=(10)
+calls=1 961 
+* 24
++3 2
+fi=(23) /build/glibc-B3wQXB/glibc-2.31/elf/./setup-vdso.h
+24 2
+fi=(21)
++35 6
+190 2
+67 2
+189 1
+67 1
+189 1
+64 1
++3 1
+-2 1
++2 2
++70 5
+-1 1
+-69 4
++3 4
++1 2
++1 2
++4 3
++4 3
++3 3
++1 2
++4 1
++1 3
++11 1
++1 4
++5 2
+-12 2
+-1 1
++1 2
++3 2
+fe=(2)
+1398 1
+-9 1
++27 1
+-27 1
++2 1
+-3 1
++10 2
+-19 2
+-10 1
++10 1
+-10 2
++56 8
+-1 4
++1 4
+-1 4
++2 8
++1 1
++3 2
++1 2
+-1 6
++1 6
++1 4
++1 10
++1 1
+-65 3
++5 2
+-5 1
++5 1
+-5 2
++1 14
++95 2
+-96 1
++96 2
+-96 3
+fi=(24) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/unix/sysv/linux/dl-vdso.h
+40 1
++1 2
+fi=(25) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/unix/sysv/linux/dl-vdso-setup.h
++4 1
+fe=(2)
+1549 2
+cfi=(10)
+cfn=(68)
+calls=1 46 
+* 88
+* 8
+fi=(3)
+65 5
+fe=(2)
+1461 1
+-92 1
++92 1
+-92 2
+fi=(3)
+68 4
++3 4
++1 4
+fe=(2)
+1554 2
+cfi=(27)
+cfn=(72)
+calls=1 681 
+* 1823
++3 3
+cfi=(33)
+cfn=(96)
+calls=1 46 
+* 18
++7 1
+-7 1
++2 1
++5 1
++4 1
++3 1
+-3 3
++1 2
++3 1
++5 1
+-7 1
++7 1
++18 2
++1 2
++5 1
+-3 2
++2 1
++1 2
++5 3
++1 5
+-1 2
++15 3
++1 1
+-2 1
++2 3
++18 1
+cfi=(34)
+cfn=(98)
+calls=1 108 
+* 6
+* 1
++8 3
++3 2
++4 3
++5 2
++1 1
+cfi=(33)
+cfn=(100) _dl_debug_state
+calls=1 73 
+* 2
++1 1
++4 3
++16 3
++2 1
++2 2
++8 2
++15 3
+cfi=(47)
+cfn=(146)
+calls=1 25 
+* 9
+* 2
++76 4
+66 1
+1805 1
+66 2
+1805 1
+66 1
+1805 6
+cfi=(48)
+cfn=(148)
+calls=1 159 
+* 47421
+73 1
+1810 1
+73 2
++9 2
+1810 2
++1 5
+-1 4
++1 16
+-1 32
++4 3
++1 3
++1 1
++2 3
++1 4
+-1 18
++1 28
++12 1
++1 1
+-1 2
++1 2
++2 1
++2 4
++2 1
+-4 1
++5 1
+-1 2
++14 2
++1 2
++1 3
++2 2
++1 1
+-28 2
+1609 2
++6 1
+-6 2
++6 1
+-37 6
+fi=(3)
+181 3
+-20 2
+fe=(2)
+1567 4
+1865 1
++1 1
+-1 1
++2 4
+-2 3
++2 1
+cfi=(36)
+cfn=(182)
+calls=1 238 
+* 27079
++10 1
++1 1
+-1 1
++1 1
++3 2
+817 1
+fi=(245) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/unix/sysv/linux/dl-osinfo.h
+64 2
+fe=(2)
+819 1
+fi=(245)
+77 1
+fe=(2)
+828 1
++7 1
+-5 1
+1886 3
+2116 3
++60 1
++6 1
+-10 1
++10 1
+-6 1
++9 2
++8 1
+fi=(21)
+33 3
+cfi=(59)
+cfn=(196)
+calls=1 343 
+* 31
+fe=(2)
+2239 3
++3 1
+66 2
+2246 1
+66 2
+2247 31
++2 18
++5 18
++2 18
++6 9
++2 18
++1 64
+cfi=(60)
+cfn=(200)
+calls=8 148 
+* 2372304
++4 22
++1 6
+cfi=(34)
+cfn=(300)
+calls=2 887 
+* 56
+* 2
++13 4
++2 1
++7 3
+cfi=(34)
+cfn=(338)
+calls=1 437 
+* 205
++3 2
+-37 1
++1 1
+-3 2
+73 3
++1 1
+2278 1
+74 1
+2278 1
+1829 3
+2304 3
++2 2
++24 1
+cfi=(7)
+cfn=(340)
+calls=1 258 
+* 2
++4 3
++21 3
+cfi=(33)
+cfn=(96)
+calls=1 46 
+* 9
++1 1
+-1 1
++2 1
+cfi=(33)
+cfn=(100)
+calls=1 73 
+* 2
++1 1
++4 1
+cfi=(50)
+cfn=(342)
+calls=1 348 
+* 17
++5 8
+2583 4
++2 2
++1 1
++46 2
++2 2
++1 1
+fi=(25)
+30 5
++3 1
++3 1
++3 1
+fi=(24)
++16 2
+fe=(2)
++11 1
+2319 1
++1 3
+66 3
+2320 2
+cfi=(60)
+cfn=(200)
+calls=1 148 
+* 8050
+73 3
++9 3
+fi=(21)
++31 2
++3 1
++4 1
+fe=(2)
+1879 1
+cfn=(190) init_tls
+calls=1 699 
+* 681
+* 2
+66 1
+1690 1
+66 2
+1690 1
+66 1
+1690 2
+cfn=(102)
+calls=1 858 
+* 3223
+* 1
+73 3
++9 3
+1789 17
++1 1
+-1 1
++4 3
++1 1
++1 2
++1 2
+-7 2
+
+fn=(52)
+801 130
++1 130
++1 130
+
+fn=(190)
+699 1
++2 1
++4 1
+-4 1
++4 1
++11 1
+-1 3
+cob=(2)
+cfi=(18)
+cfn=(40)
+calls=1 0 
+* 38
+-4 1
++15 1
+-12 1
++6 1
+-9 1
++11 1
++4 1
++2 3
+-1 2
++3 27
++4 2
++2 2
+-2 2
+-5 6
+-1 4
++10 2
++3 1
+cfi=(34)
+cfn=(192)
+calls=1 135 
+* 103
++7 1
+cfi=(34)
+cfn=(194)
+calls=1 332 
+* 434
+* 1
++1 2
++6 1
++3 1
+-3 1
++3 6
++6 1
+-3 1
++3 2
+-35 7
+-1 15
+
+fn=(2)
+463 10
+66 3
+fi=(5)
+-7 1
+fe=(2)
++7 1
+fi=(3)
+-18 1
+fi=(5)
++11 2
+fe=(2)
+507 1
+-3 1
+fi=(3)
+48 2
++15 1
++5 1
++3 1
++1 1
++1 1
+-4 1
+-2 1
+-3 2
+-1 20
++1 12
+-16 4
++26 4
+-26 8
++2 36
++23 13
+-25 13
++26 13
+-26 27
++26 1
+-26 2
++33 2
++20 4
++1 4
++1 4
++1 4
++2 4
++5 4
++1 4
++1 4
++5 3
++5 2
++7 3
++1 3
++8 3
++3 3
++4 2
++1 2
+fe=(2)
+518 2
++7 1
+66 1
+430 1
+66 3
+430 1
+cfi=(6)
+cfn=(10)
+calls=1 961 
+* 24
++1 1
++18 2
+-18 1
++1 2
++1 2
++1 2
++9 1
++6 1
+cfi=(7)
+cfn=(12)
+calls=1 89 
+* 2496166
+* 1
++2 2
++99 9
+fi=(3)
+65 5
++3 4
+fe=(2)
+523 25
+fi=(4)
+84 1
+-1 1
++28 3
++1 2
+fi=(5)
+541 2
+fi=(4)
+112 82
+fi=(5)
+541 82
++1 42
+fi=(4)
+111 42
+fi=(5)
+542 84
+fi=(4)
+111 84
++5 2
+fi=(5)
+421 1
+fi=(4)
+124 2
+fi=(5)
+333 18
+fi=(4)
+124 27
++12 9
++3 9
+-3 9
+fi=(5)
+301 9
+fi=(4)
+139 9
+-3 9
++1 18
+fi=(5)
+301 18
++8 90
++3 18
++21 45
+fi=(3)
+71 4
++1 3
++1 2
+fi=(5)
+353 18
++1 9
+fe=(2)
+
+fn=(54)
+807 130
++1 130
++1 130
+
+fn=(116)
+606 2
++2 1
+-2 1
++2 1
++1 2
+-1 2
++1 3
+cfi=(27)
+cfn=(118)
+calls=1 1927 
+* 2754
+* 1
++2 2
+
+fn=(184)
+639 3
++2 4
+cfi=(58) /build/glibc-B3wQXB/glibc-2.31/elf/dl-version.c
+cfn=(186) _dl_check_all_versions
+calls=1 362 
+* 27051
+* 2
++4 2
+
+fl=(38)
+fn=(162)
+44 2
++3 1
+-3 6
++3 1
+-3 1
++3 1
+cfi=(39)
+cfn=(124)
+calls=1 -13 
+* 19
++1 2
++23 7
+-21 5
+cfi=(42)
+cfn=(132)
+calls=1 -17 
+* 11
+* 2
++2 2
++3 2
++13 2
+cfi=(46)
+cfn=(144)
+calls=1 -43 
+* 6
+* 1
+-11 6
+cfi=(43)
+cfn=(136)
+calls=1 -9 
+* 20
+* 2
+
+fn=(336) _dl_higher_prime_number
+300 2
++38 2
+-1 2
++3 2
++2 80
++1 37
+-3 24
++18 2
++1 2
+-15 6
+
+fn=(120)
+282 1236
++1 412
+cfi=(22)
+cfn=(58)
+calls=206 111 
+* 6190
+* 206
++1 206
+-1 412
++3 206
++2 412
++4 201
+-4 402
++1 687
+cfi=(22)
+cfn=(58)
+calls=229 111 
+* 7431
+* 458
+-5 28
++11 290
+-1 178
++1 534
+
+fl=(122)
+fn=(368)
+66 390
++6 260
+-6 130
++3 260
++3 390
+-4 130
++5 130
++2 130
+-2 650
++2 130
+-2 130
++2 130
++5 260
++4 260
++4 390
++4 260
++1 520
+-7 520
++16 130
+-1 130
++1 260
++10 1300
+cfi=(6)
+cfn=(208)
+calls=130 841 
+* 109781
+* 130
++4 650
++10 1170
++7 130
++8 520
++4 390
+fi=(5)
++97 130
+fe=(122)
+-93 390
+fi=(171) /build/glibc-B3wQXB/glibc-2.31/elf/../sysdeps/x86_64/dl-irel.h
+32 8
+cob=(3)
+cfi=(83)
+cfn=(260)
+calls=1 -3 
+* 17
+cob=(3)
+cfi=(71)
+cfn=(234)
+calls=1 +1 
+* 17
+cob=(3)
+cfi=(89)
+cfn=(274)
+calls=1 +17 
+* 9
+cob=(3)
+cfi=(72)
+cfn=(238)
+calls=1 -3 
+* 13
+cob=(3)
+cfi=(90)
+cfn=(276)
+calls=3 -3 
+* 30
+cob=(3)
+cfi=(75)
+cfn=(244)
+calls=1 +21 
+* 9
+* 8
+fe=(122)
++85 156
+-13 39
++1 78
+
+fl=(58)
+fn=(188) _dl_check_map_versions
+156 72
++15 9
+-15 18
++15 18
++2 9
++3 18
+-3 9
++2 9
++1 9
+-1 9
++3 18
++3 14
+-16 7
+-8 7
++28 7
+-4 7
++4 42
++16 7
+37 14
+201 7
+37 35
+201 10
+37 20
+201 10
+37 50
++1 94
+-1 188
++2 333
+cfi=(38)
+cfn=(120)
+calls=111 282 
+* 10070
+* 222
+209 51
++5 17
+-71 34
++71 34
+-71 51
++79 17
+-2 17
+-2 34
++4 17
+-4 102
++4 40
+-2 40
+-2 80
++4 40
+-4 325
+57 51
++8 51
+-8 120
++8 120
++6 171
++16 57
++1 114
++2 57
++5 399
++14 1224
++12 1665
++4 555
+-30 1110
+225 228
++3 171
++5 40
+-11 40
+111 57
++3 228
+cfi=(22)
+cfn=(58)
+calls=57 -3 
+* 2429
+* 245
+237 68
++5 20
+-44 10
++1 10
++11 7
++41 28
++3 28
++10 242
+-7 484
++3 363
+-3 28
++3 21
++8 16
++89 81
+165 2
++86 2
+-94 2
++94 3
++23 32
+cob=(2)
+cfi=(18)
+cfn=(40)
+calls=8 0 
+* 304
+-1 8
++1 8
++1 16
++13 8
+-3 8
++3 16
++2 24
++3 28
++4 51
++7 57
++1 57
+-1 114
++1 57
+-1 57
++1 57
++1 57
+-2 57
++2 114
++1 171
++3 171
++5 40
+-15 40
++2 40
+-2 40
++2 40
+-2 40
++2 80
+-2 17
++2 17
+-2 17
++2 17
+-2 17
++2 34
++16 51
++5 10
+-28 10
++33 24
++3 28
++4 121
++6 121
++1 121
++1 121
+-1 363
++1 121
+-1 121
++1 121
++1 121
++3 363
++4 121
+-14 256
++10 21
+
+fn=(186)
+362 6
++4 5
+-2 2
++4 54
+cfn=(188)
+calls=9 156 
+* 26914
+-2 9
++2 36
+-2 18
++5 7
+
+fl=(6)
+fn=(208)
+841 23190
+582 2319
+841 9276
+582 6957
+-1 4638
++2 4638
+-1 2319
++1 6957
+-1 6957
++1 188584
+-1 94292
++1 282876
+-1 285195
+847 2319
+-4 2319
++1 2319
++7 2319
+-8 2319
++1 2319
++7 6895
++3 11595
++6 4638
+-7 13914
++7 132
++1 30147
+cfn=(210) do_lookup_x
+calls=2319 368 
+* 1020517
+* 9254
++5 4638
++24 18376
++40 9188
++14 6891
++3 9188
++5 2297
++2 20871
+-86 132
++17 22
++1 44
++59 2
+
+fn=(10)
+961 9
++3 27
++2 9
++2 18
++2 9
+-1 9
++3 27
++1 9
++4 9
+-3 9
++7 9
+-7 9
++3 9
+-1 9
++3 9
++2 9
+-7 9
++7 9
++5 9
+
+fn=(212) check_match
+75 29965
++3 4610
++13 9192
+-13 9192
++13 4596
++3 5360
+cfi=(22)
+cfn=(58)
+calls=191 +17 
+* 11606
+* 382
++4 2298
++1 4596
++2 4578
++19 4578
++1 18312
++2 10
++1 8
++36 2295
++7 13770
+-18 18
++2 18
++1 9
+-1 18
++1 27
+-1 18
++4 4
++1 14
++2 6
++2 2
++7 12
+-7 1
++7 48
+-45 6852
+cfi=(22)
+cfn=(58)
+calls=2284 -11 
+* 73024
+* 4568
+-44 28
++82 14
+
+fn=(210)
+368 18552
++1 2319
+-1 13914
++48 2319
++35 6957
+-65 2319
+-11 2319
++41 2319
+-30 4638
++65 4638
+-51 35835
++4 11945
++4 11945
+-3 11945
++3 23890
++1 35835
++3 11945
++1 23890
++7 23890
+-3 23890
+-2 11945
++5 35835
++3 83615
+571 28968
+379 23906
++3 23906
++4 23986
++4 23890
++4 23890
++88 4594
+fi=(61)
+126 6891
+fe=(6)
+533 4594
++3 12084
++16 10875
++2 4594
+427 8193
+-1 5462
++2 5462
++2 2544
++6 7632
+-6 2544
++6 22896
++7 11799
+-10 31140
++3 2305
+-1 4610
++1 4610
+-1 2305
++2 4610
+-1 27660
+cfn=(212)
+calls=2305 75 
+* 210029
++4 6935
+574 22
++1 18552
+-35 4536
+227 244
+-1 122
++3 244
+-2 122
++2 244
++2 122
+-2 366
+cfi=(2)
+cfn=(52)
+calls=122 801 
+* 366
++2 122
++1 122
++1 244
+-2 122
++2 122
++2 242
++1 121
+-1 363
++1 121
+-1 121
++1 242
+-1 363
++1 242
+-1 1232
++24 426
++3 132
++1 396
+-24 1012
++1 80
+cfi=(22)
+cfn=(58)
+calls=40 111 
+* 2815
+* 80
++2 200
++10 40
++1 160
++2 160
+cfi=(2)
+cfn=(54)
+calls=40 807 
+* 120
++1 40
+474 500
++2 4
+267 1215
++61 656
++19 574
++5 328
+cfi=(2)
+cfn=(54)
+calls=82 807 
+* 246
++2 328
+181 518
+-2 84
++1 252
+-3 332
++8 164
+-1 82
++1 82
++2 82
+-2 82
+336 328
+-72 132
++46 2
++9 4
+cob=(2)
+cfi=(18)
+cfn=(40)
+calls=1 0 
+* 38
+* 1
++1 2
++3 1
++1 2
+-6 1
++7 1
+-1 1
++1 1
+-7 1
++7 1520
+-51 8
+cfi=(38)
+cfn=(336)
+calls=2 +26 
+* 159
++2 4
+-2 2
++2 2
+cob=(2)
+cfi=(18)
+cfn=(40)
+calls=2 0 
+* 76
+* 2
++1 4
++7 296
++1 276
++1 140
+175 70
+286 140
+175 70
+286 70
+175 70
++1 70
+-1 70
++1 210
++1 440
++2 14
++1 42
+-3 168
++8 70
+-1 70
++1 70
++2 70
+-2 70
++3 70
+-7 10
+290 18
+cfi=(19)
+cfn=(94)
+calls=2 109 
+* 10
++1 2
++2 2
+-19 2
++20 4
+-3 2
++2 2
++1 16085
+
+fl=(11)
+fn=(20)
+28 1
++3 5
++2 2
++6 1
++1 1
+
+fl=(33)
+fn=(100)
+73 2
++1 2
+
+fn=(96)
+46 9
++3 18
++5 16
++5 2
+-1 1
++1 2
++1 2
+-1 1
++5 1
+-14 9
++4 18
++3 1
++1 10
+
+fl=(16)
+fn=(36)
+28 3
++1 3
++3 77
++13 67
+-13 134
++2 138
++1 36
++5 2
+-3 2
++3 2
++2 2
++7 1
+
+fl=(22)
+fn=(58)
+111 3067
++33 3067
++1 3067
++2 3067
++1 3067
++21 3067
++1 3067
++1 2358
++1 2358
++1 2199
++1 2199
++1 2199
++1 2199
++21 2199
++1 2199
++1 2199
++1 2199
++1 2199
++1 2199
++1 2199
++5 87
++1 261
++9 87
++1 87
++1 87
++1 87
++1 87
++1 87
++1 87
++1 87
+-7 868
++1 868
++1 868
++1 868
++1 868
++1 868
++1 868
++1 868
++1 324
++1 213
++1 213
++1 213
++2 213
++1 213
++1 213
++1 213
++1 213
++1 213
+-5 111
++1 111
++1 111
++1 111
++1 111
++1 111
++10 631
++1 631
++1 631
++2 631
++6 631
++1 631
++1 631
++1 631
++1 631
++5 631
++2 617
++1 617
++1 1234
++8 617
++1 617
++3 617
++1 617
++1 617
++1 617
++1 617
++1 617
+-9 20
++1 20
++3 20
++1 20
++1 20
++1 20
++1 20
++1 20
++6 33
++1 33
++1 33
++3 33
++1 33
++1 33
++1 33
++1 33
++1 33
++5 20
++1 20
++9 28
++1 28
++1 28
++1 28
++1 28
++2 28
++1 28
++1 28
++1 28
++1 28
++1 28
++1 28
++1 10
++3 10
++1 10
++1 10
++6 10
++1 10
++1 20
++4 10
++1 10
++3 10
++1 10
++1 10
++3 10
++1 10
++1 10
++6 10
++1 10
++1 10
++1 10
++1 10
++1 10
++78 5
++1 5
++1 5
++1 5
++1 5
++2 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++3 5
++1 5
++1 5
++6 5
++1 5
++1 10
++4 5
++1 5
++3 5
++1 5
++1 5
++3 5
++1 5
++1 5
++6 5
++1 5
++1 5
++1 5
++1 5
++1 5
++72 3
++1 3
++1 3
++1 3
++1 3
++2 3
++1 3
++1 3
++1 3
++1 3
++1 3
++1 3
++1 3
++4 3
++1 3
++1 3
++6 3
++1 3
++1 6
++4 3
++1 3
++3 3
++1 3
++1 3
++3 3
++1 3
++1 3
++6 3
++1 3
++1 3
++1 3
++1 3
++1 3
++7 1
++1 1
++2 1
++1 1
++2 1
++1 1
++1 1
++3 1
++1 1
++1 1
++6 1
++1 1
++1 1
++1 1
++1 1
++1 1
++41 5
++1 5
++1 5
++1 5
++1 5
++2 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++1 5
++4 5
++1 5
++1 5
++6 5
++1 5
++1 10
++4 5
++1 5
++3 5
++1 5
++1 5
++3 5
++1 5
++1 5
++6 5
++1 5
++1 5
++1 5
++1 5
++1 5
++7 1
++1 1
++2 1
++1 1
++2 1
++1 1
++1 1
++3 1
++1 1
++1 1
++6 1
++1 1
++1 1
++1 1
++1 1
++1 1
++41 11
++1 11
++1 11
++1 11
++1 11
++2 11
++1 11
++1 11
++1 11
++1 11
++1 11
++1 11
++1 11
++4 11
++1 11
++1 11
++6 11
++1 11
++1 22
++4 11
++1 11
+-1 1
++1 1
++3 12
++1 12
++1 12
++3 12
++1 12
++1 12
++6 12
++1 12
++1 12
++1 12
++1 12
++1 12
++7 5
++1 5
++2 5
++1 5
++2 5
++1 5
++1 5
++3 5
++1 5
++1 5
++6 5
++1 5
++1 5
++1 5
++1 5
++1 5
++7 1
++1 1
++1 1
++32 6
++1 6
++1 6
++1 6
++1 6
++2 6
++1 6
++1 6
++1 6
++1 6
++1 6
++1 6
++1 6
++4 6
++1 6
++1 6
++6 6
++1 6
++1 12
++4 6
++1 6
+-1 3
++1 3
++3 9
++1 9
++1 9
++3 9
++1 9
++1 9
++6 9
++1 9
++1 9
++1 9
++1 9
++1 9
++7 5
++1 5
++2 5
++1 5
++2 5
++1 5
++1 5
++3 5
++1 5
++1 5
++6 5
++1 5
++1 5
++1 5
++1 5
++1 5
++7 3
++1 3
++1 3
++32 9
++1 9
++1 9
++1 9
++1 9
++2 9
++1 9
++1 9
++1 9
++1 9
++1 9
++1 9
++1 8
++4 8
++1 8
++1 8
++6 8
++1 8
++1 16
++4 8
++1 8
+-1 3
++1 3
++3 11
++1 11
++1 11
++3 11
++1 11
++1 11
++6 11
++1 11
++1 11
++1 11
++1 11
++1 11
++7 5
++1 5
++2 5
++1 5
++2 5
++1 5
++1 5
++3 5
++1 5
++1 5
++6 5
++1 5
++1 5
++1 5
++1 5
++1 5
++7 3
++1 3
++1 3
++32 28
++1 28
++1 28
++1 28
++1 28
++2 28
++1 28
++1 28
++1 28
++1 28
++1 28
++1 28
++1 23
++4 23
++1 23
++1 23
++6 23
++1 23
++1 46
++4 23
++1 23
+-1 1
++1 1
++3 24
++1 24
++1 24
++3 24
++1 24
++1 24
++6 24
++1 24
++1 24
++1 24
++1 24
++1 24
++7 2
++1 2
++2 2
++1 2
++2 2
++1 2
++1 2
++3 2
++1 2
++1 2
++6 2
++1 2
++1 2
++1 2
++1 2
++1 2
++7 1
++1 1
++1 1
++32 17
++1 17
++1 17
++1 17
++1 17
++2 17
++1 17
++1 17
++1 17
++1 17
++1 17
++1 17
++1 10
++4 10
++1 10
++1 10
++6 10
++1 10
++1 20
++4 10
++1 10
++3 10
++1 10
++1 10
++3 10
++1 10
++1 10
++6 10
++1 10
++1 10
++1 10
++1 10
++1 10
++72 42
++1 42
++1 42
++1 42
++1 42
++2 42
++1 42
++1 42
++1 42
++1 42
++1 42
++1 42
++1 38
++4 38
++1 38
++1 38
++6 38
++1 38
++1 76
++4 38
++1 38
+-1 5
++1 5
++3 43
++1 43
++1 43
++3 43
++1 43
++1 43
++6 43
++1 43
++1 43
++1 43
++1 43
++1 43
++7 14
++1 14
++2 14
++1 14
++2 14
++1 14
++1 14
++3 14
++1 14
++1 14
++6 14
++1 14
++1 14
++1 14
++1 14
++1 14
++7 5
++1 5
++1 5
++32 28
++1 28
++1 28
++1 28
++1 28
++2 28
++1 28
++1 28
++1 28
++1 28
++1 28
++1 28
++1 24
++4 24
++1 24
++1 24
++6 24
++1 24
++1 48
++4 24
++1 24
+-1 4
++1 4
++3 28
++1 28
++1 28
++3 28
++1 28
++1 28
++6 28
++1 28
++1 28
++1 28
++1 28
++1 28
++7 9
++1 9
++2 9
++1 9
++2 9
++1 9
++1 9
++3 9
++1 9
++1 9
++6 9
++1 9
++1 9
++1 9
++1 9
++1 9
++7 4
++1 4
++1 4
++32 13
++1 13
++1 13
++1 13
++1 13
++2 13
++1 13
++1 13
++1 13
++1 13
++1 13
++1 13
++1 10
++4 10
++1 10
++1 10
++6 10
++1 10
++1 20
++4 10
++1 10
+-1 1
++1 1
++3 11
++1 11
++1 11
++3 11
++1 11
++1 11
++6 11
++1 11
++1 11
++1 11
++1 11
++1 11
++7 2
++1 2
++2 2
++1 2
++2 2
++1 2
++1 2
++3 2
++1 2
++1 2
++6 2
++1 2
++1 2
++1 2
++1 2
++1 2
++7 1
++1 1
++1 1
++32 28
++1 28
++1 28
++1 28
++1 28
++2 28
++1 28
++1 28
++1 28
++1 28
++1 28
++1 28
++1 22
++4 22
++1 22
++1 22
++6 22
++1 22
++1 44
++4 22
++1 22
+-1 1
++1 1
++3 23
++1 23
++1 23
++3 23
++1 23
++1 23
++6 23
++1 23
++1 23
++1 23
++1 23
++1 23
++7 2
++1 2
++2 2
++1 2
++2 2
++1 2
++1 2
++3 2
++1 2
++1 2
++6 2
++1 2
++1 2
++1 2
++1 2
++1 2
++7 1
++1 1
++1 1
++32 27
++1 27
++1 27
++1 27
++1 27
++2 27
++1 27
++1 27
++1 27
++1 27
++1 27
++1 27
++1 20
++4 20
++1 20
++1 20
++6 20
++1 20
++1 40
++4 20
++1 20
++3 20
++1 20
++1 20
++3 20
++1 20
++1 20
++6 20
++1 20
++1 20
++1 20
++1 20
++1 20
++72 74
++1 74
++1 74
++1 74
++1 74
++2 74
++1 74
++1 74
++1 74
++1 74
++1 74
++1 74
++2 19
++4 19
++1 19
++1 19
++6 19
++1 19
++2 38
++4 19
++1 19
+-1 3
++1 3
++3 22
++1 22
++1 22
++3 22
++1 22
++1 22
++6 22
++1 22
++1 22
++1 22
++1 22
++1 22
++7 4
++1 4
++2 4
++1 4
++2 4
++1 4
++1 4
++3 4
++1 4
++1 4
++6 4
++1 4
++1 4
++1 4
++1 4
++1 4
++7 3
++1 3
++1 3
++34 831
++2 831
++1 831
++1 831
++1 831
+-3 124
++1 124
++1 124
++1 124
++1 426
++5 213
++6 213
++1 213
++8 213
++1 213
+
+ob=(8)
+fl=(154)
+fn=(2638)
+0 6
+cob=(2)
+cfi=(18)
+cfn=(2644)
+calls=1 0 
+0 152
+0 1
+cfn=(2648)
+calls=1 0 
+0 5
+
+ob=(1)
+fl=(22)
+fn=(58)
+2211 2854
++6 2854
++1 2854
++8 2854
++1 2854
+
+fl=(54)
+fn=(172)
+78 50
++1 10
+
+fn=(344)
+78 5
++1 1
+
+ob=(8)
+fl=(154)
+fn=(2638)
+0 3
+
+ob=(7)
+fl=(140)
+fn=(498) __cxa_guard_acquire
+0 19
+
+fn=(594)
+0 34
+
+fn=(764)
+0 21
+
+fn=(812) std::codecvt<char, char, __mbstate_t>::codecvt(unsigned long)
+0 13
+cob=(2)
+cfi=(18)
+cfn=(772)
+calls=1 0 
+0 21
+0 5
+
+fn=(848) std::__cxx11::messages<char>::messages(unsigned long)
+0 13
+cob=(2)
+cfi=(18)
+cfn=(772)
+calls=1 0 
+0 21
+0 2
+cob=(2)
+cfi=(18)
+cfn=(760)
+calls=1 0 
+0 5
+0 5
+
+fn=(916) std::__cxx11::numpunct<wchar_t>::_M_initialize_numpunct(__locale_struct*)
+0 350
+
+fn=(922) std::__cxx11::moneypunct<wchar_t, false>::_M_initialize_moneypunct(__locale_struct*, char const*)
+0 109
+
+fn=(1256)
+0 20
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=4 0 
+0 32
+0 48
+cob=(2)
+cfi=(18)
+cfn=(1180)
+calls=4 0 
+0 364
+0 20
+
+fn=(2474)
+0 4
+
+fn=(2482)
+0 18
+cob=(2)
+cfi=(18)
+cfn=(1746)
+calls=2 0 
+0 171
+
+fn=(2590)
+0 30
+cfn=(2592) __gnu_cxx::stdio_sync_filebuf<wchar_t, std::char_traits<wchar_t> >::sync()
+calls=3 0 
+0 240
+0 15
+
+fn=(2686) 0x00000000001705d0
+0 2
+
+fn=(736)
+0 154
+cfn=(738) 0x00000000000be5e0
+calls=22 0 
+0 80480
+0 220
+
+fn=(928) std::__cxx11::moneypunct<wchar_t, true>::_M_initialize_moneypunct(__locale_struct*, char const*)
+0 109
+
+fn=(1132) std::locale::locale(std::locale::_Impl*)
+0 3
+
+fn=(1238)
+0 32
+cob=(2)
+cfi=(18)
+cfn=(1240)
+calls=4 0 
+0 1464
+0 16
+cob=(2)
+cfi=(18)
+cfn=(1246)
+calls=4 0 
+0 1476
+0 12
+cob=(2)
+cfi=(18)
+cfn=(1252)
+calls=4 0 
+0 1871
+0 16
+cob=(2)
+cfi=(18)
+cfn=(1258)
+calls=4 0 
+0 1913
+0 12
+cob=(2)
+cfi=(18)
+cfn=(1264)
+calls=4 0 
+0 1924
+0 16
+cob=(2)
+cfi=(18)
+cfn=(1270)
+calls=4 0 
+0 1914
+0 20
+
+fn=(1262)
+0 20
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=4 0 
+0 32
+0 44
+cob=(2)
+cfi=(18)
+cfn=(1180)
+calls=4 0 
+0 364
+0 16
+
+fn=(1268)
+0 20
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=4 0 
+0 32
+0 48
+cob=(2)
+cfi=(18)
+cfn=(1180)
+calls=4 0 
+0 364
+0 20
+
+fn=(1646) std::num_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >::do_put(std::ostreambuf_iterator<char, std::char_traits<char> >, std::ios_base&, char, unsigned long) const
+0 42
+cob=(2)
+cfi=(18)
+cfn=(1648)
+calls=14 0 
+0 5989
+
+fn=(1654) 0x0000000000125280
+0 126
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=14 0 
+0 112
+0 182
+
+fn=(2444)
+0 8
+cob=(2)
+cfi=(18)
+cfn=(1758)
+calls=2 0 
+0 46
+0 48
+
+fn=(2514)
+0 12
+cob=(2)
+cfi=(18)
+cfn=(2516)
+calls=6 0 
+0 1204
+
+fn=(2674)
+0 9
+cob=(2)
+cfi=(18)
+cfn=(2680)
+calls=1 0 
+0 2183
+0 1
+cfn=(2712) 0x00000000000a70f0
+calls=1 0 
+0 5
+0 3
+
+fn=(2700) 0x00000000000a8230
+0 4
+cob=(2)
+cfi=(18)
+cfn=(2702)
+calls=1 0 
+0 867
+
+fn=(492) std::future_category()
+0 7
+cob=(2)
+cfi=(18)
+cfn=(494)
+calls=1 0 
+0 815
+0 6
+cob=(2)
+cfi=(18)
+cfn=(472)
+calls=1 0 
+0 74
+0 2
+cob=(2)
+cfi=(18)
+cfn=(500)
+calls=1 0 
+0 796
+0 3
+
+fn=(588)
+0 52
+
+fn=(1208) __cxxabiv1::__si_class_type_info::__do_dyncast(long, __cxxabiv1::__class_type_info::__sub_kind, __cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info::__dyncast_result&) const
+0 1480
+
+fn=(1214)
+0 20
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=4 0 
+0 32
+0 44
+cob=(2)
+cfi=(18)
+cfn=(1180)
+calls=4 0 
+0 364
+0 16
+
+fn=(1244)
+0 20
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=4 0 
+0 32
+0 48
+cob=(2)
+cfi=(18)
+cfn=(1180)
+calls=4 0 
+0 364
+0 20
+
+fn=(1274)
+0 20
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=4 0 
+0 32
+0 44
+cob=(2)
+cfi=(18)
+cfn=(1180)
+calls=4 0 
+0 364
+0 16
+
+fn=(1644) std::ctype<char>::_M_widen_init() const
+0 1077
+cob=(2)
+cfi=(18)
+cfn=(1306)
+calls=1 0 
+0 48
+0 10
+
+fn=(1670)
+0 196
+cob=(2)
+cfi=(18)
+cfn=(1588)
+calls=14 0 
+0 322
+0 364
+cfn=(1672) __gnu_cxx::stdio_sync_filebuf<char, std::char_traits<char> >::overflow(int)
+calls=14 0 
+0 4602
+0 28
+
+fn=(1694) __gnu_cxx::stdio_sync_filebuf<char, std::char_traits<char> >::sync()
+0 51
+cob=(2)
+cfi=(18)
+cfn=(1696)
+calls=17 0 
+0 2145
+
+fn=(1762)
+0 16
+cob=(2)
+cfi=(18)
+cfn=(1764)
+calls=4 0 
+0 994
+0 12
+
+fn=(2246) 0x00000000000a98f0
+0 662
+
+fn=(2580) std::ios_base::Init::~Init()
+0 29
+cob=(2)
+cfi=(18)
+cfn=(2582)
+calls=1 0 
+0 874
+0 2
+cob=(2)
+cfi=(18)
+cfn=(2582)
+calls=1 0 
+0 97
+0 2
+cob=(2)
+cfi=(18)
+cfn=(2582)
+calls=1 0 
+0 97
+0 2
+cob=(2)
+cfi=(18)
+cfn=(2586)
+calls=1 0 
+0 1167
+0 2
+cob=(2)
+cfi=(18)
+cfn=(2586)
+calls=1 0 
+0 97
+0 2
+cob=(2)
+cfi=(18)
+cfn=(2586)
+calls=1 0 
+0 97
+0 2
+
+fn=(454)
+0 12
+
+fn=(486)
+0 3
+cob=(2)
+cfi=(18)
+cfn=(488)
+calls=1 0 
+0 2579
+0 4
+
+fn=(590)
+0 6
+cob=(2)
+cfi=(18)
+cfn=(472)
+calls=1 0 
+0 74
+0 5
+cob=(2)
+cfi=(18)
+cfn=(472)
+calls=1 0 
+0 74
+
+fn=(682)
+0 6
+cob=(2)
+cfi=(18)
+cfn=(472)
+calls=1 0 
+0 74
+0 4
+cob=(2)
+cfi=(18)
+cfn=(472)
+calls=1 0 
+0 74
+0 5
+cob=(2)
+cfi=(18)
+cfn=(472)
+calls=1 0 
+0 74
+
+fn=(752)
+0 5
+cob=(2)
+cfi=(18)
+cfn=(754)
+calls=1 0 
+0 78427
+0 8
+cob=(2)
+cfi=(18)
+cfn=(1128)
+calls=1 0 
+0 854
+
+fn=(758) std::locale::_Impl::_Impl(unsigned long)
+0 140
+cob=(2)
+cfi=(18)
+cfn=(760)
+calls=1 0 
+0 943
+0 7
+cob=(2)
+cfi=(18)
+cfn=(766)
+calls=1 0 
+0 4207
+0 4
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 2391
+0 3
+cob=(2)
+cfi=(18)
+cfn=(808)
+calls=1 0 
+0 970
+0 4
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 23
+cob=(2)
+cfi=(18)
+cfn=(814)
+calls=1 0 
+0 1689
+0 4
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 5
+cob=(2)
+cfi=(18)
+cfn=(772)
+calls=1 0 
+0 21
+0 5
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 28
+cob=(2)
+cfi=(18)
+cfn=(820)
+calls=1 0 
+0 1487
+0 4
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 28
+cob=(2)
+cfi=(18)
+cfn=(826)
+calls=1 0 
+0 1488
+0 4
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 56
+cob=(2)
+cfi=(18)
+cfn=(832)
+calls=1 0 
+0 2431
+0 4
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 3
+cob=(2)
+cfi=(18)
+cfn=(844)
+calls=1 0 
+0 952
+0 4
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 3
+cob=(2)
+cfi=(18)
+cfn=(850)
+calls=1 0 
+0 27684
+0 4
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 3
+cob=(2)
+cfi=(18)
+cfn=(906)
+calls=1 0 
+0 970
+0 4
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 22
+cob=(2)
+cfi=(18)
+cfn=(912)
+calls=1 0 
+0 1608
+0 4
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 5
+cob=(2)
+cfi=(18)
+cfn=(772)
+calls=1 0 
+0 21
+0 5
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 27
+cob=(2)
+cfi=(18)
+cfn=(918)
+calls=1 0 
+0 1500
+0 4
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 27
+cob=(2)
+cfi=(18)
+cfn=(924)
+calls=1 0 
+0 1475
+0 4
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 56
+cob=(2)
+cfi=(18)
+cfn=(930)
+calls=1 0 
+0 2590
+0 4
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 3
+cob=(2)
+cfi=(18)
+cfn=(942)
+calls=1 0 
+0 945
+0 4
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 8
+cob=(2)
+cfi=(18)
+cfn=(796)
+calls=1 0 
+0 399
+0 10
+cfn=(948) 0x00000000000d7450
+calls=1 0 
+0 11116
+0 4
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 8
+0 5
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 8
+0 4
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 8
+0 4
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 8
+0 5
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 8
+0 4
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 8
+0 4
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 8
+0 5
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 8
+0 13
+
+fn=(954) std::numpunct<char>::_M_initialize_numpunct(__locale_struct*)
+0 414
+
+fn=(1142)
+0 472
+cob=(2)
+cfi=(18)
+cfn=(732)
+calls=8 0 
+0 312
+
+fn=(1160)
+0 136
+
+fn=(1586)
+0 504
+cob=(2)
+cfi=(18)
+cfn=(1588)
+calls=28 0 
+0 1459
+0 924
+cfn=(1594) __gnu_cxx::stdio_sync_filebuf<char, std::char_traits<char> >::xsputn(char const*, long)
+calls=28 0 
+0 7613
+0 140
+
+fn=(1594)
+0 252
+cob=(2)
+cfi=(18)
+cfn=(1596)
+calls=42 0 
+0 9662
+
+fn=(1672)
+0 98
+cob=(2)
+cfi=(18)
+cfn=(1674)
+calls=14 0 
+0 4504
+
+fn=(1734)
+0 24
+cob=(2)
+cfi=(18)
+cfn=(1736)
+calls=2 0 
+0 1182
+
+fn=(1780)
+0 8
+
+fn=(1786)
+0 8
+
+fn=(2300) 0x00000000000a97a0
+0 42
+cfn=(2270) 0x00000000000a9650
+calls=2 0 
+0 62
+0 12
+
+fn=(2454)
+0 8
+cob=(2)
+cfi=(18)
+cfn=(1764)
+calls=2 0 
+0 28
+0 6
+
+fn=(2694)
+0 6
+
+fn=(460)
+0 6
+cob=(2)
+cfi=(18)
+cfn=(462)
+calls=1 0 
+0 847
+0 7
+cob=(2)
+cfi=(18)
+cfn=(472)
+calls=1 0 
+0 1014
+0 3
+cob=(2)
+cfi=(18)
+cfn=(462)
+calls=1 0 
+0 7
+0 7
+cob=(2)
+cfi=(18)
+cfn=(472)
+calls=1 0 
+0 74
+
+fn=(738)
+0 154
+cob=(2)
+cfi=(18)
+cfn=(742)
+calls=22 0 
+0 80216
+0 110
+
+fn=(800)
+0 448
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=32 0 
+0 1375
+0 11712
+
+fn=(806)
+0 1176
+
+fn=(948)
+0 21
+cob=(2)
+cfi=(18)
+cfn=(950)
+calls=1 0 
+0 1578
+0 7
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 8
+cob=(2)
+cfi=(18)
+cfn=(772)
+calls=1 0 
+0 21
+0 7
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 12
+cob=(2)
+cfi=(18)
+cfn=(972)
+calls=1 0 
+0 1378
+0 6
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 12
+cob=(2)
+cfi=(18)
+cfn=(986)
+calls=1 0 
+0 1394
+0 6
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 13
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 13
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 13
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 6
+cob=(2)
+cfi=(18)
+cfn=(1018)
+calls=1 0 
+0 867
+0 6
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 16
+cob=(2)
+cfi=(18)
+cfn=(1032)
+calls=1 0 
+0 1515
+0 6
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 8
+cob=(2)
+cfi=(18)
+cfn=(772)
+calls=1 0 
+0 21
+0 7
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 13
+cob=(2)
+cfi=(18)
+cfn=(1054)
+calls=1 0 
+0 1406
+0 6
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 12
+cob=(2)
+cfi=(18)
+cfn=(1068)
+calls=1 0 
+0 1427
+0 6
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 13
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 13
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 13
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 6
+cob=(2)
+cfi=(18)
+cfn=(1100)
+calls=1 0 
+0 867
+0 5
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 17
+0 5
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 8
+0 4
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 8
+0 4
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 8
+0 4
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 8
+0 5
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 8
+0 5
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=1 0 
+0 8
+0 41
+
+fn=(1172)
+0 32
+cob=(2)
+cfi=(18)
+cfn=(1174)
+calls=4 0 
+0 3283
+0 16
+cob=(2)
+cfi=(18)
+cfn=(1196)
+calls=4 0 
+0 1688
+0 12
+cob=(2)
+cfi=(18)
+cfn=(1202)
+calls=4 0 
+0 1871
+0 16
+cob=(2)
+cfi=(18)
+cfn=(1210)
+calls=4 0 
+0 1890
+0 12
+cob=(2)
+cfi=(18)
+cfn=(1216)
+calls=4 0 
+0 1871
+0 16
+cob=(2)
+cfi=(18)
+cfn=(1222)
+calls=4 0 
+0 1897
+0 20
+
+fn=(1186) __cxxabiv1::__vmi_class_type_info::__do_dyncast(long, __cxxabiv1::__class_type_info::__sub_kind, __cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info const*, void const*, __cxxabiv1::__class_type_info::__dyncast_result&) const
+0 480
+cob=(2)
+cfi=(18)
+cfn=(1188)
+calls=8 0 
+0 1033
+0 56
+
+fn=(1322)
+0 77
+cob=(2)
+cfi=(18)
+cfn=(510)
+calls=11 0 
+0 2165
+0 44
+
+fn=(1346)
+0 64
+
+fn=(1546)
+0 313472
+cob=(2)
+cfi=(18)
+cfn=(1548)
+calls=39184 0 
+0 902233
+0 274288
+
+fn=(1592)
+0 1176
+
+fn=(1660) 0x0000000000125100
+0 448
+
+fn=(1730)
+0 10
+cob=(2)
+cfi=(18)
+cfn=(510)
+calls=2 0 
+0 1651
+0 60
+
+fn=(1774)
+0 14
+cob=(2)
+cfi=(18)
+cfn=(1776)
+calls=2 0 
+0 863
+0 4
+cob=(2)
+cfi=(18)
+cfn=(1782)
+calls=2 0 
+0 830
+0 16
+
+fn=(2226) 0x00000000000a9970
+0 72
+cob=(2)
+cfi=(18)
+cfn=(2230)
+calls=6 0 
+0 981
+0 240
+
+fn=(2320) std::type_info::__is_pointer_p() const
+0 6
+
+fn=(778)
+0 5
+cob=(2)
+cfi=(18)
+cfn=(780)
+calls=1 0 
+0 2211
+
+fn=(854) std::ctype<wchar_t>::ctype(unsigned long)
+0 13
+cob=(2)
+cfi=(18)
+cfn=(772)
+calls=1 0 
+0 21
+0 7
+cob=(2)
+cfi=(18)
+cfn=(856)
+calls=1 0 
+0 26856
+
+fn=(976) std::moneypunct<char, false>::_M_initialize_moneypunct(__locale_struct*, char const*)
+0 113
+
+fn=(1022) std::messages<char>::messages(unsigned long)
+0 13
+cob=(2)
+cfi=(18)
+cfn=(772)
+calls=1 0 
+0 21
+0 2
+cob=(2)
+cfi=(18)
+cfn=(760)
+calls=1 0 
+0 5
+0 5
+
+fn=(1036) std::numpunct<wchar_t>::_M_initialize_numpunct(__locale_struct*)
+0 350
+
+fn=(1072) std::moneypunct<wchar_t, true>::_M_initialize_moneypunct(__locale_struct*, char const*)
+0 109
+
+fn=(1178)
+0 20
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=4 0 
+0 32
+0 48
+cob=(2)
+cfi=(18)
+cfn=(1180)
+calls=4 0 
+0 2174
+0 20
+
+fn=(1200)
+0 20
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=4 0 
+0 32
+0 44
+cob=(2)
+cfi=(18)
+cfn=(1180)
+calls=4 0 
+0 576
+0 16
+
+fn=(1250)
+0 20
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=4 0 
+0 32
+0 44
+cob=(2)
+cfi=(18)
+cfn=(1180)
+calls=4 0 
+0 364
+0 16
+
+fn=(1456)
+0 22
+cob=(2)
+cfi=(18)
+cfn=(1458)
+calls=2 0 
+0 7813
+0 14
+
+fn=(1652)
+0 294
+cfn=(1654)
+calls=14 0 
+0 420
+0 378
+cfn=(1660)
+calls=14 0 
+0 448
+0 336
+cfn=(1594)
+calls=14 0 
+0 2301
+0 238
+
+fn=(2318) 0x00000000000a95d0
+0 28
+cfn=(2320)
+calls=2 0 
+0 6
+0 16
+cfn=(2326) __cxxabiv1::__class_type_info::__do_catch(std::type_info const*, void**, unsigned int) const
+calls=2 0 
+0 38
+0 24
+
+fn=(2684) 0x00000000001705e0
+0 2
+
+fn=(2696) 0x00000000000d6d00
+0 4
+cob=(2)
+cfi=(18)
+cfn=(2690)
+calls=1 0 
+0 4
+
+fn=(504) __cxa_guard_release
+0 8
+
+fn=(508)
+0 9
+cob=(2)
+cfi=(18)
+cfn=(510)
+calls=1 0 
+0 76380
+0 8
+
+fn=(730)
+0 84
+cob=(2)
+cfi=(18)
+cfn=(732)
+calls=1 0 
+0 80853
+0 16
+cob=(2)
+cfi=(18)
+cfn=(732)
+calls=1 0 
+0 39
+0 14
+cob=(2)
+cfi=(18)
+cfn=(732)
+calls=1 0 
+0 39
+0 6
+cob=(2)
+cfi=(18)
+cfn=(1138)
+calls=1 0 
+0 877
+0 15
+cob=(2)
+cfi=(18)
+cfn=(1144)
+calls=1 0 
+0 15069
+0 3
+cob=(2)
+cfi=(18)
+cfn=(1138)
+calls=1 0 
+0 100
+0 16
+cob=(2)
+cfi=(18)
+cfn=(1144)
+calls=1 0 
+0 992
+0 3
+cob=(2)
+cfi=(18)
+cfn=(1138)
+calls=1 0 
+0 100
+0 14
+cob=(2)
+cfi=(18)
+cfn=(1144)
+calls=1 0 
+0 992
+0 3
+cob=(2)
+cfi=(18)
+cfn=(1138)
+calls=1 0 
+0 100
+0 14
+cob=(2)
+cfi=(18)
+cfn=(1144)
+calls=1 0 
+0 992
+0 16
+cob=(2)
+cfi=(18)
+cfn=(732)
+calls=1 0 
+0 39
+0 16
+cob=(2)
+cfi=(18)
+cfn=(732)
+calls=1 0 
+0 39
+0 14
+cob=(2)
+cfi=(18)
+cfn=(732)
+calls=1 0 
+0 39
+0 6
+cob=(2)
+cfi=(18)
+cfn=(1138)
+calls=1 0 
+0 100
+0 15
+cob=(2)
+cfi=(18)
+cfn=(1228)
+calls=1 0 
+0 11014
+0 3
+cob=(2)
+cfi=(18)
+cfn=(1138)
+calls=1 0 
+0 100
+0 16
+cob=(2)
+cfi=(18)
+cfn=(1228)
+calls=1 0 
+0 886
+0 3
+cob=(2)
+cfi=(18)
+cfn=(1138)
+calls=1 0 
+0 100
+0 14
+cob=(2)
+cfi=(18)
+cfn=(1228)
+calls=1 0 
+0 886
+0 3
+cob=(2)
+cfi=(18)
+cfn=(1138)
+calls=1 0 
+0 100
+0 14
+cob=(2)
+cfi=(18)
+cfn=(1228)
+calls=1 0 
+0 886
+0 7
+
+fn=(770) std::ctype<char>::ctype(unsigned short const*, bool, unsigned long)
+0 15
+cob=(2)
+cfi=(18)
+cfn=(772)
+calls=1 0 
+0 3276
+0 101
+
+fn=(824) std::__cxx11::moneypunct<char, false>::_M_initialize_moneypunct(__locale_struct*, char const*)
+0 113
+
+fn=(830) std::__cxx11::moneypunct<char, true>::_M_initialize_moneypunct(__locale_struct*, char const*)
+0 113
+
+fn=(836) std::__timepunct<char>::__timepunct(std::__timepunct_cache<char>*, unsigned long)
+0 15
+cob=(2)
+cfi=(18)
+cfn=(760)
+calls=1 0 
+0 5
+0 4
+cob=(2)
+cfi=(18)
+cfn=(838)
+calls=1 0 
+0 1329
+0 4
+
+fn=(910) std::codecvt<wchar_t, char, __mbstate_t>::codecvt(unsigned long)
+0 13
+cob=(2)
+cfi=(18)
+cfn=(772)
+calls=1 0 
+0 21
+0 5
+
+fn=(946) std::__cxx11::messages<wchar_t>::messages(unsigned long)
+0 13
+cob=(2)
+cfi=(18)
+cfn=(772)
+calls=1 0 
+0 21
+0 2
+cob=(2)
+cfi=(18)
+cfn=(760)
+calls=1 0 
+0 5
+0 5
+
+fn=(990) std::moneypunct<char, true>::_M_initialize_moneypunct(__locale_struct*, char const*)
+0 113
+
+fn=(1154)
+0 112
+cob=(2)
+cfi=(18)
+cfn=(732)
+calls=8 0 
+0 312
+0 24
+cob=(2)
+cfi=(18)
+cfn=(1156)
+calls=8 0 
+0 946
+0 16
+cob=(2)
+cfi=(18)
+cfn=(1162)
+calls=8 0 
+0 879
+0 56
+
+fn=(1232)
+0 28
+cob=(2)
+cfi=(18)
+cfn=(1150)
+calls=4 0 
+0 384
+0 12
+cob=(2)
+cfi=(18)
+cfn=(1234)
+calls=4 0 
+0 11909
+0 52
+
+fn=(1638)
+0 238
+cob=(2)
+cfi=(18)
+cfn=(1588)
+calls=14 0 
+0 322
+0 270
+cfn=(1646)
+calls=13 0 
+0 4176
+0 9
+cfn=(1646)
+calls=1 0 
+0 1855
+0 293
+cob=(2)
+cfi=(18)
+cfn=(1640)
+calls=1 0 
+0 2063
+0 6
+
+fn=(1744)
+0 22
+cob=(2)
+cfi=(18)
+cfn=(1746)
+calls=11 0 
+0 1856
+
+fn=(2270)
+0 1573
+
+fn=(2326)
+0 38
+
+fn=(2698) 0x00000000000d48f0
+0 4
+cob=(2)
+cfi=(18)
+cfn=(2690)
+calls=1 0 
+0 4
+
+fn=(2706)
+0 4
+
+fn=(468)
+0 10
+
+fn=(630)
+0 50
+
+fn=(842) std::__timepunct<char>::_M_initialize_timepunct(__locale_struct*)
+0 11
+cob=(2)
+cfi=(18)
+cfn=(772)
+calls=1 0 
+0 21
+0 95
+
+fn=(860) std::ctype<wchar_t>::_M_initialize_ctype()
+0 10
+cob=(2)
+cfi=(18)
+cfn=(862)
+calls=1 0 
+0 877
+0 770
+cob=(2)
+cfi=(18)
+cfn=(868)
+calls=128 0 
+0 3954
+0 260
+cob=(2)
+cfi=(18)
+cfn=(874)
+calls=1 0 
+0 849
+0 510
+cob=(2)
+cfi=(18)
+cfn=(874)
+calls=255 0 
+0 11875
+0 1067
+cob=(2)
+cfi=(18)
+cfn=(886)
+calls=8 0 
+0 3698
+0 95
+cob=(2)
+cfi=(18)
+cfn=(886)
+calls=4 0 
+0 1896
+0 19
+cob=(2)
+cfi=(18)
+cfn=(862)
+calls=1 0 
+0 24
+0 2
+
+fn=(890)
+0 84
+cob=(2)
+cfi=(18)
+cfn=(892)
+calls=1 0 
+0 671
+0 24
+cob=(2)
+cfi=(18)
+cfn=(892)
+calls=1 0 
+0 423
+0 7
+cob=(2)
+cfi=(18)
+cfn=(892)
+calls=1 0 
+0 547
+0 9
+cob=(2)
+cfi=(18)
+cfn=(892)
+calls=1 0 
+0 214
+0 3
+cob=(2)
+cfi=(18)
+cfn=(892)
+calls=1 0 
+0 272
+0 3
+cob=(2)
+cfi=(18)
+cfn=(892)
+calls=1 0 
+0 988
+0 3
+cob=(2)
+cfi=(18)
+cfn=(892)
+calls=1 0 
+0 613
+0 3
+cob=(2)
+cfi=(18)
+cfn=(892)
+calls=1 0 
+0 206
+0 3
+cob=(2)
+cfi=(18)
+cfn=(892)
+calls=1 0 
+0 361
+0 7
+cob=(2)
+cfi=(18)
+cfn=(892)
+calls=1 0 
+0 156
+
+fn=(1104) std::messages<wchar_t>::messages(unsigned long)
+0 13
+cob=(2)
+cfi=(18)
+cfn=(772)
+calls=1 0 
+0 21
+0 2
+cob=(2)
+cfi=(18)
+cfn=(760)
+calls=1 0 
+0 5
+0 5
+
+fn=(1220)
+0 20
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=4 0 
+0 32
+0 48
+cob=(2)
+cfi=(18)
+cfn=(1180)
+calls=4 0 
+0 364
+0 20
+
+fn=(1300)
+0 11
+cob=(2)
+cfi=(18)
+cfn=(1302)
+calls=1 0 
+0 872
+0 9
+cob=(2)
+cfi=(18)
+cfn=(1306)
+calls=1 0 
+0 874
+0 15
+
+fn=(1518)
+0 14
+cob=(10)
+cfi=(156)
+cfn=(1520)
+calls=2 0 
+0 47716
+0 6
+cob=(10)
+cfi=(156)
+cfn=(2506)
+calls=2 0 
+0 888
+0 10
+
+fn=(1692)
+0 170
+cfn=(1694)
+calls=17 0 
+0 2196
+0 85
+
+fn=(1756)
+0 18
+cob=(2)
+cfi=(18)
+cfn=(1758)
+calls=2 0 
+0 1775
+0 10
+cob=(2)
+cfi=(18)
+cfn=(1770)
+calls=2 0 
+0 2643
+0 8
+cob=(2)
+cfi=(18)
+cfn=(1788)
+calls=2 0 
+0 43455
+
+fn=(2218)
+0 260
+cob=(2)
+cfi=(18)
+cfn=(2376)
+calls=2 0 
+0 850
+0 8
+cob=(2)
+cfi=(18)
+cfn=(2376)
+calls=2 0 
+0 38
+0 6
+cob=(2)
+cfi=(18)
+cfn=(2382)
+calls=2 0 
+0 822
+0 104
+cob=(2)
+cfi=(18)
+cfn=(2220)
+calls=6 0 
+0 1035
+0 54
+cfn=(2226)
+calls=6 0 
+0 1293
+0 24
+cfn=(2246)
+calls=6 0 
+0 50
+0 24
+cob=(2)
+cfi=(18)
+cfn=(2250)
+calls=6 0 
+0 928
+0 84
+cfn=(2246)
+calls=6 0 
+0 102
+0 24
+cfn=(2246)
+calls=6 0 
+0 102
+0 60
+cfn=(2270)
+calls=12 0 
+0 510
+0 60
+cfn=(2246)
+calls=12 0 
+0 204
+0 60
+cfn=(2270)
+calls=12 0 
+0 501
+0 60
+cfn=(2246)
+calls=12 0 
+0 204
+0 60
+cfn=(2270)
+calls=12 0 
+0 500
+0 420
+cfn=(2300)
+calls=2 0 
+0 116
+0 16
+cfn=(2318)
+calls=2 0 
+0 112
+0 30
+
+fn=(2510)
+0 4
+
+fn=(2592)
+0 9
+cob=(2)
+cfi=(18)
+cfn=(1696)
+calls=3 0 
+0 231
+
+fn=(2682) 0x00000000001705f0
+0 2
+
+fn=(2688) 0x00000000000d6cc0
+0 4
+cob=(2)
+cfi=(18)
+cfn=(2690)
+calls=1 0 
+0 909
+
+fn=(2712)
+0 5
+
+fn=(562)
+0 74
+
+fn=(612)
+0 34
+
+fn=(656)
+0 50
+
+fn=(776)
+0 98
+cob=(2)
+cfi=(18)
+cfn=(743)
+calls=14 0 
+0 2387
+0 56
+
+fn=(784) std::locale::facet::_S_create_c_locale(__locale_struct*&, char const*, __locale_struct*)
+0 5
+cob=(2)
+cfi=(18)
+cfn=(786)
+calls=1 0 
+0 992
+0 5
+
+fn=(818) std::__cxx11::numpunct<char>::_M_initialize_numpunct(__locale_struct*)
+0 414
+
+fn=(934) std::__timepunct<wchar_t>::__timepunct(std::__timepunct_cache<wchar_t>*, unsigned long)
+0 15
+cob=(2)
+cfi=(18)
+cfn=(760)
+calls=1 0 
+0 5
+0 4
+cob=(2)
+cfi=(18)
+cfn=(936)
+calls=1 0 
+0 1473
+0 4
+
+fn=(940) std::__timepunct<wchar_t>::_M_initialize_timepunct(__locale_struct*)
+0 10
+cob=(2)
+cfi=(18)
+cfn=(772)
+calls=1 0 
+0 21
+0 94
+
+fn=(1058) std::moneypunct<wchar_t, false>::_M_initialize_moneypunct(__locale_struct*, char const*)
+0 109
+
+fn=(1148)
+0 28
+cob=(2)
+cfi=(18)
+cfn=(1150)
+calls=4 0 
+0 2816
+0 12
+cob=(2)
+cfi=(18)
+cfn=(1168)
+calls=4 0 
+0 13855
+0 52
+
+fn=(1166)
+0 64
+
+fn=(1184)
+0 1536
+cfn=(1208)
+calls=40 0 
+0 1480
+cfn=(1186)
+calls=8 0 
+0 1569
+0 960
+
+fn=(1206)
+0 20
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=4 0 
+0 32
+0 48
+cob=(2)
+cfi=(18)
+cfn=(1180)
+calls=4 0 
+0 364
+0 20
+
+fn=(1226)
+0 20
+cob=(2)
+cfi=(18)
+cfn=(802)
+calls=4 0 
+0 32
+0 44
+cob=(2)
+cfi=(18)
+cfn=(1180)
+calls=4 0 
+0 364
+0 16
+
+fn=(2448)
+0 6
+cob=(2)
+cfi=(18)
+cfn=(2450)
+calls=2 0 
+0 866
+0 34
+cob=(2)
+cfi=(18)
+cfn=(2456)
+calls=2 0 
+0 2130
+
+fn=(2462)
+0 24
+cob=(10)
+cfi=(156)
+cfn=(2502)
+calls=1 0 
+0 16
+cob=(10)
+cfi=(156)
+cfn=(2470)
+calls=1 0 
+0 105
+0 6
+cob=(2)
+cfi=(18)
+cfn=(2478)
+calls=2 0 
+0 1003
+
+fn=(2486)
+0 16
+cob=(2)
+cfi=(18)
+cfn=(2488)
+calls=2 0 
+0 1044
+0 10
+
+fn=(2708) 0x00000000000a8270
+0 4
+cob=(2)
+cfi=(18)
+cfn=(2702)
+calls=1 0 
+0 4
+
+ob=(3)
+fl=(75)
+fn=(244)
+53 2
+-12 6
+-2 2
++2 2
+-2 4
++14 2
+
+fl=(191)
+fn=(1424)
+34 3
++4 1
+-4 3
++4 6
++2 2
++6 1
++17 2
+-21 1
++21 2
+-17 1
++5 1
++12 2
+-12 1
++12 1
+-12 1
++7 1
++5 1
+-21 1
++21 1
++14 6
+
+fl=(206) /build/glibc-B3wQXB/glibc-2.31/time/../sysdeps/unix/sysv/linux/clock_nanosleep.c
+fn=(1528) clock_nanosleep@@GLIBC_2.17
+62 126
++3 70
++2 56
++11 56
++2 28
++37 70
++2 126
+-53 14
++12 14
+cfi=(207) /build/glibc-B3wQXB/glibc-2.31/nptl/../sysdeps/unix/sysv/linux/x86_64/cancellation.S
+cfn=(1530) __libc_enable_asynccancel
+calls=14 -31 
+* 168
+* 140
+cfi=(207)
+cfn=(1582) __libc_disable_asynccancel
+calls=14 -2 
+* 182
+* 28
+
+fl=(136)
+fn=(420)
+488 8
++14 6
+758 2
++2 1
++1 1
++2 1
+-3 1
++5 1
+-5 1
++4 3
++4 2
++3 2
++2 1
++1 1
++2 1
+-3 1
++5 1
+-5 1
++4 3
++15 1
++2 6
+-2 1
++3 8
+500 1
++4 1
+-4 1
++4 1
+cfn=(422) handle_intel.constprop.0
+calls=1 259 
+* 446
++2 1
+-2 1
++2 1
+cfn=(422)
+calls=1 259 
+* 487
++5 1
+-5 1
++5 1
+cfn=(422)
+calls=1 259 
+* 512
+* 1
++8 2
+-9 1
++20 1
++5 2
++4 2
++8 6
++3 4
++6 2
+-6 9
++6 6
++3 26
++14 2
++4 1
++3 1
++1 1
+-4 1
++3 1
+-3 1
++3 1
++6 4
+-39 6
+691 4
++1 4
++4 2
++59 2
+564 2
++4 1
++1 1
+-1 2
++1 1
++23 2
++8 2
++2 1
+-2 6
++2 4
+-2 1
++4 1
++23 2
+-25 2
++2 6
++2 6
++3 2
++1 8
++2 4
++3 2
++5 1
++2 2
++1 1
++1 1
+-2 2
++1 1
++1 1
++27 2
++1 2
++2 2
+-1 2
+-23 2
++3 1
++1 2
++3 1
++2 4
++1 1
++5 2
+
+fn=(424) intel_check_word.isra.0
+132 12
+-4 36
++10 24
+-10 6
++10 18
++2 60
++2 15
++2 30
++8 30
++51 24
++22 12
+fi=(137) /build/glibc-B3wQXB/glibc-2.31/string/../bits/stdlib-bsearch.h
+28 12
+-1 12
++4 24
++1 12
+fe=(136)
++87 24
+fi=(137)
+-88 18
++1 9
+fe=(136)
++87 18
++3 81
+fi=(137)
+-93 192
++2 120
++1 60
+fe=(136)
++87 120
++15 3
+255 36
+fi=(137)
+37 15
+-8 36
+fe=(136)
+164 9
++3 9
+-6 13
++3 4
++9 4
++23 5
+-32 15
++3 15
++4 14
++2 28
++2 14
++2 10
++4 3
++2 6
++2 3
++2 3
+-1 3
+-1 3
++2 6
+-2 3
++3 9
+-2 9
++2 6
+-10 6
++1 2
+-15 1
++7 2
++2 4
+
+fn=(422)
+259 21
++2 3
+-2 9
++5 6
++8 6
++3 6
+-2 3
++2 3
+-5 6
++11 15
++5 6
++2 3
++1 3
+-1 3
++5 18
+cfn=(424)
+calls=3 132 
+* 960
++2 6
++3 21
+cfn=(424)
+calls=3 132 
+* 308
++2 6
++19 33
+
+fl=(87)
+fn=(270)
+43 1
+-6 5
++6 1
+
+fl=(84)
+fn=(264)
+49 1
+-9 3
+-2 1
++2 1
+-2 2
++11 1
+
+fl=(207)
+fn=(1582)
+76 31
++1 31
++1 31
++2 31
++1 31
++1 31
++1 31
++2 31
++2 31
++1 31
++1 31
++1 31
++1 31
+
+fn=(1530)
+47 31
++1 31
++1 31
++1 31
++1 31
++1 31
++2 31
++2 31
++2 31
++1 31
++1 31
++2 31
+
+fl=(236) /build/glibc-B3wQXB/glibc-2.31/stdlib/exit.c
+fn=(2578) __run_exit_handlers
+40 11
++5 3
++11 3
+fi=(142) /build/glibc-B3wQXB/glibc-2.31/stdlib/../sysdeps/unix/sysv/linux/x86/lowlevellock.h
+-9 1
+fe=(236)
++9 3
+fi=(142)
+-9 1
+fe=(236)
++9 2
++3 2
++2 5
++16 16
++35 12
+fi=(142)
+-65 12
+fe=(236)
++65 24
++2 24
+-44 39
++2 12
++1 12
+-1 12
++4 36
++1 96
++29 4
++2 4
+-5 4
++5 4
+-2 8
++2 4
+cob=(1)
+cfi=(237)
+cfn=(2594)
+calls=1 -78 
+* 5329
+cob=(7)
+cfi=(140)
+cfn=(2580)
+calls=3 0 
+* 2470
++1 4
++3 36
+-36 48
++44 2
++1 2
++5 3
+-61 1
++1 3
++63 2
++1 10
+cfi=(202) /build/glibc-B3wQXB/glibc-2.31/libio/genops.c
+cfn=(2756) _IO_cleanup
+calls=1 863 
+* 433
+* 3
++2 2
+cfi=(240) /build/glibc-B3wQXB/glibc-2.31/posix/../sysdeps/unix/sysv/linux/_exit.c
+cfn=(2772) _Exit
+calls=1 27 
+* 6
+-76 6
++70 4
+-80 1
+cfi=(229)
+cfn=(2526)
+calls=1 +99 
+* 12
+* 1
++20 4
+
+fn=(2576) exit
+138 3
++1 3
+-1 1
++1 1
+cfn=(2578)
+calls=1 -99 
+* 8736
+
+fl=(89)
+fn=(274)
+49 2
+-9 6
+-2 2
++2 2
+-2 4
++11 2
+
+fl=(141)
+fn=(480) __new_exitfn
+82 12
++6 24
+-6 48
++11 48
+-10 24
++12 24
++1 55
+-1 24
+-2 1
++10 1
+-10 3
++13 22
++25 11
++1 22
+-1 22
++7 11
++5 11
+-4 11
++4 44
+-5 1
++5 1
+-4 1
++4 4
+-18 1
+-1 1
++1 1
+
+fn=(476)
+69 72
+-28 36
++2 12
+fi=(142)
++4 12
+fe=(141)
+-4 24
+fi=(142)
++4 24
+fe=(141)
+-3 24
+cfn=(480)
+calls=12 +38 
+* 428
++2 24
++10 12
+-3 12
++5 12
+-5 24
++3 12
+-1 12
++1 12
++3 48
++12 60
+
+fl=(72)
+fn=(238)
+29 2
+fi=(73) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/ifunc-memcmp.h
++3 2
++1 6
+-1 4
++2 6
++1 4
+fe=(72)
+-6 2
+
+fl=(164)
+fn=(878)
+33 512
++5 256
+-5 1792
++5 1536
++5 512
++4 384
+fi=(165) /build/glibc-B3wQXB/glibc-2.31/wcsmbs/./wcsmbsload.h
++23 384
+fe=(164)
+-22 128
++2 128
+-2 128
++2 128
++5 512
++3 256
+cfi=(166) /build/glibc-B3wQXB/glibc-2.31/elf/dl-profstub.c
+cfn=(882) _dl_mcount_wrapper_check
+calls=128 -21 
+* 768
+* 384
+cfi=(167) /build/glibc-B3wQXB/glibc-2.31/iconv/gconv_simple.c
+cfn=(884) __gconv_btwoc_ascii
+calls=128 -8 
+* 768
++41 2304
+fi=(165)
+-27 128
++1 128
+-1 256
+fe=(164)
+
+fl=(170)
+fn=(904)
+59 51
++7 51
++1 51
++3 1
++1 1
++1 1
++1 1
++1 1
++2 1
++1 1
++2 1
++2 1
++1 1
++1 1
++1 1
++3 1
++1 1
++2 1
++1 1
++2 1
++1 1
++2 1
++1 1
++2 1
++1 1
++1 1
++2 1
++1 1
++2 1
++1 1
++1 1
++1 1
++2 1
++1 1
++1 1
++2 1
++1 1
++1 1
++2 1
++1 1
++1 1
++2 1
++1 1
++1 1
++1 1
++1 1
++55 49
++1 49
++1 49
++1 49
++1 49
++1 49
++1 49
++1 49
++1 49
++1 49
++1 39
++1 39
++1 39
++4 10
++38 50
++1 50
++1 50
++1 50
++1 50
++1 50
++1 50
++2 1
++1 1
++2 1
++1 1
++1 1
++1 1
++1 1
++1 1
++2 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
+
+fl=(188)
+fn=(1408)
+48 5
++3 10
+-3 20
++6 10
++5 30
++2 15
+-7 10
+
+fl=(208)
+fn=(1538)
+28 4
++2 6
+-2 8
++2 4
+cfi=(207)
+cfn=(1530)
+calls=2 +17 
+* 24
+* 24
+cfi=(207)
+cfn=(1582)
+calls=2 +46 
+* 26
+* 2
++4 4
+
+fl=(66)
+fn=(224)
+29 1
+fi=(246) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/ifunc-strcpy.h
++7 3
+-2 1
++2 1
+-2 2
+fe=(66)
+-5 1
+
+fl=(62)
+fn=(216)
+29 2
+fi=(63) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/ifunc-memmove.h
++16 6
+-1 4
++5 4
+-1 4
++12 4
++2 10
+fe=(62)
+
+fl=(168)
+fn=(896)
+27 70
++7 10
+-7 30
++3 10
+cob=(2)
+cfi=(18)
+cfn=(898)
+calls=10 -30 
+* 200
++3 10
+-3 10
++3 10
++1 10
++7 48
++1 96
+-8 48
++2 96
+cob=(2)
+cfi=(18)
+cfn=(898)
+calls=48 -36 
+* 920
+* 20
+cob=(2)
+cfi=(18)
+cfn=(898)
+calls=10 -36 
+* 180
+* 58
++2 312
+cob=(2)
+cfi=(18)
+cfn=(902)
+calls=49 -38 
+* 1205
+* 98
++8 10
++1 10
++1 80
+
+fl=(70)
+fn=(232)
+30 1
+fi=(247) /build/glibc-B3wQXB/glibc-2.31/wcsmbs/../sysdeps/x86_64/multiarch/ifunc-avx2.h
++2 3
+-2 6
+fe=(70)
+
+fl=(123) /build/glibc-B3wQXB/glibc-2.31/resource/../sysdeps/unix/sysv/linux/getrlimit64.c
+fn=(378) getrlimit
+37 2
++1 7
++1 1
+
+fl=(231) /build/glibc-B3wQXB/glibc-2.31/sunrpc/rpc_thread.c
+fn=(2534) __rpc_thread_destroy
+21 8
++1 4
++2 4
++15 8
+
+fl=(162)
+fn=(866)
+30 2
++1 6
++2 4
++3 4
++1 2
++28 6
++1 6
++2 6
++4 6
++1 2
+
+fl=(98)
+fn=(292)
+29 1
+fi=(99) /build/glibc-B3wQXB/glibc-2.31/wcsmbs/../sysdeps/x86_64/multiarch/ifunc-memcmp.h
++3 1
++1 3
+-1 2
++2 3
++1 2
+fe=(98)
+-6 1
+
+fl=(202)
+fn=(1606) _IO_doallocbuf
+343 1
++1 2
+-1 3
++3 4
++1 1
+fi=(219) /build/glibc-B3wQXB/glibc-2.31/libio/libioP.h
+941 3
++2 2
++1 2
+fe=(202)
+347 2
+cfi=(217) /build/glibc-B3wQXB/glibc-2.31/libio/filedoalloc.c
+cfn=(1608) _IO_file_doallocate
+calls=1 78 
+* 1564
+* 2
++3 4
+
+fn=(1632) _IO_default_xsputn
+371 1
++3 2
+-3 7
+fi=(219)
+941 1
+fe=(202)
+371 1
+fi=(219)
+941 1
+fe=(202)
+371 1
+fi=(219)
+941 1
+fe=(202)
+371 2
++28 8
+fi=(219)
+943 4
++1 4
+fe=(202)
+399 8
+cfi=(216) /build/glibc-B3wQXB/glibc-2.31/libio/fileops.c
+cfn=(1604) _IO_file_overflow@@GLIBC_2.2.5
+calls=2 732 
+* 68
+* 4
++2 2
+-22 14
++25 1
+-11 1
++11 7
+
+fn=(2756)
+863 2
++3 1
+-3 9
++3 1
+cfn=(2758) _IO_flush_all_lockp
+calls=1 686 
+* 154
+-80 1
++80 1
+-80 9
+cob=(5)
+cfi=(239)
+cfn=(2760)
+calls=1 25 
+* 17
++1 8
++3 1
+-3 2
++3 2
+fi=(219)
+941 2
+fe=(202)
+807 1
+fi=(219)
+941 1
+fe=(202)
+807 2
++31 3
+-48 9
++9 9
++2 6
++6 11
++8 5
++9 1
+fi=(219)
+943 2
++1 2
+fe=(202)
+824 4
+cfi=(216)
+cfn=(2768) _IO_file_setbuf@@GLIBC_2.2.5
+calls=1 382 
+* 84
++2 3
++4 5
++1 10
++11 7
++1 8
+cob=(5)
+cfi=(239)
+cfn=(2764)
+calls=1 62 
+* 10
++35 12
+-59 1
+-2 1
++3 1
+-3 1
++2 3
++23 3
+-35 6
+-20 4
++20 5
++24 3
+
+fn=(1680) __overflow
+199 42
++2 42
++2 14
+fi=(219)
+941 42
++2 28
++1 28
+fe=(202)
+203 14
++1 28
+-1 14
+cfi=(216)
+cfn=(1604)
+calls=14 732 
+* 2632
+
+fn=(2770) _IO_default_setbuf
+452 2
+fi=(219)
+941 1
+fe=(202)
+452 2
+fi=(219)
+941 1
+fe=(202)
+452 1
+fi=(219)
+941 1
+fe=(202)
+452 4
++1 1
+fi=(219)
+943 2
++1 2
+fe=(202)
+453 2
+cfi=(216)
+cfn=(1702) _IO_file_sync@@GLIBC_2.2.5
+calls=1 793 
+* 18
+* 2
++2 2
++7 1
+-7 2
++11 1
++1 1
+-1 3
++2 6
+-11 1
++1 2
+-1 1
+330 4
++2 2
++5 1
+-5 1
++5 1
+-5 1
++5 1
+
+fn=(1628) _IO_setb
+329 6
++1 2
+-1 2
++1 2
++5 1
+-3 1
++3 4
+-3 2
++2 1
++4 4
+
+fn=(2758)
+686 12
++5 11
+cob=(5)
+cfi=(239)
+cfn=(2760)
+calls=1 25 
+* 17
++1 8
++3 1
+-8 1
++5 2
++3 2
+fi=(219)
+941 3
+fe=(202)
+699 2
++10 6
++2 3
+-16 9
++2 3
++1 6
++3 23
++14 7
++1 9
+cob=(5)
+cfi=(239)
+cfn=(2764)
+calls=1 62 
+* 10
++4 12
+-5 3
+-23 4
+
+fn=(1498) _IO_enable_locks
+518 1
++3 3
+1067 1
+523 1
++1 3
++1 1
+1081 1
+524 2
++1 2
+1081 2
+524 4
++2 1
+
+fl=(90)
+fn=(276)
+29 5
+fi=(248) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/ifunc-avx2.h
++3 15
+-2 25
+fe=(90)
+-1 5
+
+fl=(192)
+fn=(1428)
+45 4
++7 1
+-7 4
++7 6
++2 2
++15 1
++1 2
++13 1
+-3 3
+-11 1
++1 1
++1 1
+-2 1
++4 1
+-2 1
++9 1
+-7 1
++7 3
++3 1
+-3 1
++3 3
++6 1
+-6 1
++6 1
++2 1
++1 2
+-1 1
++1 4
++1 2
++7 3
++15 1
++17 7
+-32 3
+
+fl=(233) /build/glibc-B3wQXB/glibc-2.31/resolv/resolv_context.c
+fn=(2538) __resolv_context_freeres
+242 8
++2 2
+-2 4
++2 2
++1 2
++1 4
++6 12
+
+fl=(76)
+fn=(246)
+29 1
+fi=(77) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/ifunc-memset.h
++13 5
++4 2
+-1 2
++12 4
++2 5
+fe=(76)
+
+fl=(135)
+fn=(418)
+83 1
++1 4
++1 3
++1 3
++2 1
+
+fl=(166)
+fn=(882)
+37 128
++1 128
+-1 128
++1 256
++2 128
+
+fl=(173)
+fn=(1282)
+28 3
++2 3
++2 3
+cfi=(174) /build/glibc-B3wQXB/glibc-2.31/setjmp/../sysdeps/x86_64/setjmp.S
+cfn=(1284) __sigsetjmp
+calls=3 -2 
+* 93
+
+fl=(80)
+fn=(254)
+29 1
+fi=(249) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/ifunc-sse4_2.h
++1 5
+fe=(80)
+-1 1
+
+fl=(78)
+fn=(250)
+31 2
+fi=(247)
++1 6
+-2 10
+fe=(78)
++1 2
+
+fl=(157)
+fn=(712)
+137 11
++4 1
+-4 3
++4 3
++96 2
++1 3
+cfi=(141)
+cfn=(476)
+calls=1 69 
+* 72
++22 4
++3 2
++1 5
+cob=(10)
+cfi=(156)
+cfn=(714)
+calls=1 0 
+* 114986
++4 4
++15 2
++12 2
+cfi=(173)
+cfn=(1282)
+calls=1 28 
+* 34
+* 1
++1 2
++5 2
++1 2
++3 2
++3 6
+cob=(10)
+cfi=(156)
+cfn=(1288)
+calls=1 0 
+* 976525842
++34 2
+cfi=(236)
+cfn=(2576)
+calls=1 138 
+* 8744
+
+fl=(216)
+fn=(1702)
+793 105
++5 84
++2 21
++1 42
++11 42
++4 84
+
+fn=(1684) _IO_file_write@@GLIBC_2.2.5
+1174 98
++2 84
++5 14
+cfi=(221) /build/glibc-B3wQXB/glibc-2.31/io/../sysdeps/unix/sysv/linux/write.c
+cfn=(1686) write
+calls=14 25 
+* 672
++1 28
++5 14
++1 14
+-12 28
++2 14
++2 28
++1 28
++10 42
++3 126
+
+fn=(1630) _IO_do_write@@GLIBC_2.2.5
+424 15
++2 45
++1 1
+-3 224
++10 28
++7 56
+fi=(219)
+944 28
+fe=(216)
+449 56
+cfn=(1684)
+calls=14 1174 
+* 1190
+* 14
++1 70
++2 14
++4 14
+-4 42
++1 28
++3 28
+-2 14
+-28 56
++1 112
++28 28
+
+fn=(2768)
+382 3
++1 1
+cfi=(202)
+cfn=(2770)
+calls=1 +69 
+* 70
+* 2
++5 1
++2 2
+-2 3
++3 2
+
+fn=(1604)
+732 85
++1 68
++7 99
++35 32
++3 32
++3 48
++1 48
++1 64
++4 16
++1 64
+-45 2
++12 2
++9 4
++5 2
++2 1
+-2 1
++2 1
+-2 2
++2 1
++1 1
+-3 4
++3 4
++1 1
++2 2
++13 1
+-12 1
++1 1
++11 2
+-12 1
+cfn=(1630)
+calls=1 424 
+* 5
++9 28
+-1 14
++1 14
+-1 14
+cfn=(1630)
+calls=14 424 
+* 2058
+* 28
+-39 2
+cfi=(202)
+cfn=(1606)
+calls=1 343 
+* 1590
++1 6
+
+fn=(1610) _IO_file_stat
+1147 2
++1 3
+cfi=(218) /build/glibc-B3wQXB/glibc-2.31/io/../sysdeps/unix/sysv/linux/wordsize-64/fxstat.c
+cfn=(1612) _fxstat
+calls=1 33 
+* 11
+
+fn=(1602) _IO_file_xsputn@@GLIBC_2.2.5
+1198 168
++7 42
+-7 168
++6 252
++7 168
++17 3
++6 41
++2 41
++2 123
+-2 41
+cob=(2)
+cfi=(18)
+cfn=(1666)
+calls=41 0 
+* 826
++1 41
++1 41
+-2 41
++4 164
++28 378
+-55 41
++4 41
+-4 41
++1 82
++18 1
++12 1
+fi=(219)
+941 3
++2 2
++1 2
+fe=(216)
+1244 3
+cfn=(1604)
+calls=1 732 
+* 1649
+* 2
++6 2
++1 7
++2 2
++11 3
++1 4
+cfi=(202)
+cfn=(1632)
+calls=1 371 
+* 138
+* 3
+-46 438
+-2 456
+
+fl=(67)
+fn=(226)
+28 1
+fi=(248)
++4 3
+-2 5
+fe=(67)
+-2 1
+
+fl=(232) /build/glibc-B3wQXB/glibc-2.31/resolv/res-close.c
+fn=(2536) __res_thread_freeres
+131 8
++1 2
+cfi=(233)
+cfn=(2538)
+calls=2 242 
+* 34
++2 10
++8 8
+
+fl=(169)
+fn=(900)
+42 101
++13 101
++1 101
++1 101
++3 101
++1 101
++1 101
++3 57
++1 57
++1 57
++8 57
++19 44
++1 44
++1 44
++1 44
++2 44
++1 44
++1 44
++1 38
++6 38
++1 38
++1 38
++4 38
++1 38
++16 6
++10 6
++1 6
++1 6
++1 6
+335 63
++1 63
++1 63
++4 63
++1 63
+
+fl=(201)
+fn=(1492)
+167 2
++1 6
++5 2
++1 2
++1 2
++1 2
++8 2
++1 2
++3 2
++1 2
++10 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++2 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
++1 2
+
+fl=(215)
+fn=(1600)
+31 210
++1 42
+-1 42
++1 42
+-1 84
++4 126
++2 672
++1 127
++1 1
+fi=(219)
+941 3
++2 2
++1 2
+fe=(215)
+39 41
+fi=(219)
+941 123
++2 82
++1 82
+fe=(215)
+39 168
+cfi=(216)
+cfn=(1602)
+calls=42 1198 
+* 5459
+* 84
+fi=(219)
+884 126
++1 294
+fe=(215)
+45 84
++1 42
++3 378
+-11 82
+-1 168
+fi=(219)
+885 168
+fe=(215)
+
+fl=(81)
+fn=(256)
+31 1
+fi=(250) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/ifunc-strcasecmp.h
++1 4
+fe=(81)
+-1 1
+
+fl=(94)
+fn=(284)
+29 1
+fi=(247)
++3 3
+-2 5
+fe=(94)
+-1 1
+
+fl=(88)
+fn=(272)
+29 1
+fi=(249)
++1 5
+fe=(88)
+-1 1
+
+fl=(167)
+fn=(884)
+50 128
++2 512
++3 128
+
+fl=(96)
+fn=(288)
+31 1
+fi=(246)
++5 3
+-2 1
++2 1
+-2 2
+fe=(96)
+-3 1
+
+fl=(179) /build/glibc-B3wQXB/glibc-2.31/stdlib/../stdlib/strtol_l.c
+fn=(1318) ____strtol_l_internal
+226 3
++54 1
+-54 3
++19 1
+-19 4
++26 2
++31 4
++9 6
++2 2
++5 2
+-1 1
++6 2
++4 2
++10 2
++10 4
+-82 2
+434 5
++16 1
++10 3
+-10 1
++10 1
++12 2
+-5 4
++5 4
++1 12
+-41 8
++2 16
++2 12
++28 12
++3 8
++11 2
++5 3
++1 1
++5 2
+325 2
+492 3
+-2 2
++17 5
++18 8
+
+fl=(65)
+fn=(222)
+31 1
+fi=(250)
++1 4
+fe=(65)
+-1 1
+
+fl=(131)
+fn=(408)
+52 4
++3 3
++14 1
++8 1
+-10 1
++1 1
++1 1
++8 1
+cfi=(132) /build/glibc-B3wQXB/glibc-2.31/misc/init-misc.c
+cfn=(410) __init_misc
+calls=1 -47 
+* 70
++8 2
+-5 1
+cfi=(134)
+cfn=(416)
+calls=1 -51 
+* 17
+-18 1
+-7 1
++7 4
+
+fl=(145) /build/glibc-B3wQXB/glibc-2.31/malloc/arena.c
+fn=(1620) arena_get2.part.0
+873 14
++10 8
++2 6
++23 6
++12 14
+-33 4
++23 14
+693 6
+cfn=(1622) new_heap
+calls=2 454 
+* 183
+* 2
++2 4
++9 6
+fi=(143)
+1795 4
++3 8
+-3 4
++3 1008
+-3 504
++7 6
++2 2
++3 2
+fe=(145)
+712 2
+-1 2
+-5 2
++2 6
++5 4
++1 4
++2 2
+-1 2
++1 6
++2 2
++1 4
++1 2
++1 2
++2 6
++3 4
++5 2
++2 6
++2 6
+-61 4
++63 6
++12 14
+-12 8
+-4 8
+-10 8
++12 8
+
+fn=(2544) __malloc_arena_thread_freeres
+947 16
+fi=(143)
+2947 4
++2 4
++5 4
+-1 2
++1 2
+3124 2
+2954 2
++6 384
++3 6
+3092 9
++1 6
++11 3
+-2 3
++2 6
++18 6
++2 12
++1 2
+cfn=(1752) _int_free
+calls=1 4155 
+* 136
+* 4
+cfn=(1752)
+calls=2 4155 
+* 150
+2960 9
+-2 384
++10 4
+cfn=(1750)
+calls=2 3087 
+* 305
+fe=(145)
+953 4
++1 2
++2 4
++2 6
++3 6
++1 6
++5 6
++2 16
+fi=(143)
+2978 9
+fe=(145)
+964 2
++1 2
+-1 2
++1 2
+-7 8
++9 8
+
+fn=(520) ptmalloc_init.part.0
+289 5
++13 1
+-8 1
++8 1
++6 4
+fi=(143)
+1795 3
++3 4
+-3 2
++3 504
+-3 252
++11 1
+fe=(145)
+313 2
+fi=(143)
+1807 1
++2 1
+fe=(145)
+313 3
+cob=(2)
+cfi=(18)
+cfn=(538)
+calls=1 0 
+* 972
++1 4
+cob=(2)
+cfi=(18)
+cfn=(538)
+calls=1 0 
+* 22
++1 4
+cob=(2)
+cfi=(18)
+cfn=(538)
+calls=1 0 
+* 21
++1 4
+cob=(2)
+cfi=(18)
+cfn=(538)
+calls=1 0 
+* 22
++1 4
+cob=(2)
+cfi=(18)
+cfn=(538)
+calls=1 0 
+* 22
++1 4
+cob=(2)
+cfi=(18)
+cfn=(538)
+calls=1 0 
+* 21
++1 4
+cob=(2)
+cfi=(18)
+cfn=(538)
+calls=1 0 
+* 22
++1 4
+cob=(2)
+cfi=(18)
+cfn=(538)
+calls=1 0 
+* 22
++2 4
+cob=(2)
+cfi=(18)
+cfn=(538)
+calls=1 0 
+* 22
++1 4
+cob=(2)
+cfi=(18)
+cfn=(538)
+calls=1 0 
+* 22
++1 4
+cob=(2)
+cfi=(18)
+cfn=(538)
+calls=1 0 
+* 22
++3 4
+cob=(2)
+cfi=(18)
+cfn=(538)
+calls=1 0 
+* 22
++69 2
++1 2
++3 1
++1 6
+-98 5
+cfi=(146) /build/glibc-B3wQXB/glibc-2.31/elf/dl-addr.c
+cfn=(522) _dl_addr
+calls=1 126 
+* 72700
+* 2
++1 4
+
+fn=(1618) get_free_list
+761 2
+-3 6
++3 2
+-3 2
++28 10
+
+fn=(1622)
+454 2
++6 2
+-6 8
++1 4
++5 4
++2 4
++13 2
+-7 6
++7 4
++13 14
+cfi=(188)
+cfn=(1408)
+calls=2 48 
+* 40
++1 4
++2 2
++1 2
++2 8
++3 1
++1 4
+cfi=(180)
+cfn=(1624) munmap
+calls=1 78 
+* 6
+* 4
+cfi=(180)
+cfn=(1624)
+calls=1 78 
+* 6
++17 8
+cfi=(180)
+cfn=(1480)
+calls=2 78 
+* 12
+* 4
++6 6
++2 2
++2 14
+-30 3
+cfi=(180)
+cfn=(1624)
+calls=1 78 
+* 6
+* 1
+
+fl=(176)
+fn=(1296)
+225 6
++1 6
++6 6
++1 6
++44 6
++1 6
++2 3
++1 3
++1 1
++1 1
++21 3
++1 3
++1 3
++1 3
++1 3
++4 2
++1 2
++1 2
++1 2
++1 2
++3 1
++1 1
++1 1
++1 1
++1 1
+
+fn=(1384)
+212 42
++1 42
++1 42
++1 42
++17 42
++1 42
++44 42
++1 42
++2 42
++1 42
++1 41
++1 41
++1 27
++1 27
++1 7
++1 7
++1 7
++2 7
++22 1
++1 1
++1 1
++1 1
++1 1
++3 14
++1 14
++1 14
++1 14
++1 14
++3 20
++1 20
++1 20
++1 20
++1 20
+
+fl=(218)
+fn=(1612)
+33 4
++1 2
++1 4
++4 1
+
+fl=(133)
+fn=(414)
+42 1
++1 1
++1 1
++2 1
++1 1
++3 1
++1 1
++1 1
++33 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++3 1
++1 1
++9 1
++1 1
++3 1
++1 2
++4 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++32 1
++1 1
++2 1
++1 1
++1 1
++1 1
++6 1
++1 1
++1 1
++1 1
+
+fl=(180)
+fn=(1480)
+78 20
++1 4
+
+fn=(1330)
+78 5
++1 1
+
+fn=(2556)
+78 10
++1 2
+
+fn=(1334)
+78 5
++1 1
+
+fn=(1340)
+78 18
++1 3
+
+fn=(1624)
+78 15
++1 3
+
+fl=(194)
+fn=(1440)
+26 3
++1 15
+fi=(195) /build/glibc-B3wQXB/glibc-2.31/signal/../sysdeps/unix/sysv/linux/internal-signals.h
++19 3
+fe=(194)
+-18 6
++6 9
++1 3
++1 3
+
+fl=(230)
+fn=(2532)
+31 4
++1 2
+cfi=(231)
+cfn=(2534)
+calls=2 -11 
+* 24
++1 2
+cfi=(232)
+cfn=(2536)
+calls=2 +98 
+* 62
++1 2
+cfi=(234) /build/glibc-B3wQXB/glibc-2.31/string/strerror_l.c
+cfn=(2540) __strerror_thread_freeres
+calls=2 +27 
+* 32
++5 2
+-1 2
+cfi=(145)
+cfn=(2544)
+calls=2 947 
+* 1548
+
+fl=(238)
+fn=(2604)
+30 63
++3 7
+fi=(142)
++14 7
+fe=(238)
+-14 14
++3 21
++4 42
++1 112
+-1 144
++1 128
++2 8
++36 8
+-3 8
+-31 8
++34 16
++3 24
++1 24
+cob=(7)
+cfi=(140)
+cfn=(2708)
+calls=1 -83 
+* 8
+cob=(7)
+cfi=(140)
+cfn=(2700)
+calls=1 -83 
+* 871
+cob=(7)
+cfi=(140)
+cfn=(2698)
+calls=1 -83 
+* 8
+cob=(7)
+cfi=(140)
+cfn=(2696)
+calls=1 -83 
+* 8
+cob=(7)
+cfi=(140)
+cfn=(2688)
+calls=1 -83 
+* 913
+cob=(7)
+cfi=(140)
+cfn=(2686)
+calls=1 -83 
+* 2
+cob=(7)
+cfi=(140)
+cfn=(2684)
+calls=1 -83 
+* 2
+cob=(7)
+cfi=(140)
+cfn=(2682)
+calls=1 -83 
+* 2
++1 24
++4 16
+-48 25
+-4 21
++58 28
++4 42
+-4 21
++12 14
++1 14
+cfi=(125) /build/glibc-B3wQXB/glibc-2.31/nptl/register-atfork.c
+cfn=(2606) __unregister_atfork
+calls=7 -28 
+* 231
++2 21
++1 56
+-26 32
+-2 32
++27 28
+-76 28
+
+fl=(175) /build/glibc-B3wQXB/glibc-2.31/setjmp/sigjmp.c
+fn=(1286) __sigjmp_save
+28 9
++2 6
+-1 3
++5 9
+
+fl=(125)
+fn=(2606)
+79 21
++1 21
++2 7
+-14 14
+fi=(127) /build/glibc-B3wQXB/glibc-2.31/nptl/../malloc/dynarray-skeleton.c
+250 7
+fe=(125)
+68 28
+fi=(127)
+239 7
+fe=(125)
+68 14
+fi=(127)
+250 7
+fe=(125)
+71 14
++35 21
++1 14
+-27 28
++26 28
+
+fn=(386) __register_atfork
+39 6
++1 3
+fi=(126) /build/glibc-B3wQXB/glibc-2.31/nptl/../sysdeps/unix/sysv/linux/x86/lowlevellock.h
++7 2
+fe=(125)
+-5 2
+fi=(127)
+195 1
+fe=(125)
+45 1
+fi=(127)
+197 2
+fe=(125)
+45 1
+fi=(127)
+195 1
+319 1
++1 1
+-1 1
+-1 1
++2 1
+fe=(125)
+49 2
++2 1
++2 1
++1 1
+-3 2
++7 4
++2 2
++1 1
+-1 1
++1 2
+
+fl=(144) /build/glibc-B3wQXB/glibc-2.31/malloc/hooks.c
+fn=(516) malloc_hook_ini
+29 2
+fi=(145)
+291 1
+fe=(144)
+29 3
++1 2
+fi=(145)
+291 3
+cfn=(520)
+calls=1 -2 
+* 74763
+* 1
+fi=(143)
+3032 2
+1208 2
++2 4
+3044 4
++12 3
++2 3
+cfn=(548) _int_malloc
+calls=1 1208 
+* 148
+* 1
++1 7
+fe=(144)
+33 5
+fi=(143)
+1210 4
+2978 4
+cfn=(544) tcache_init.part.0
+calls=1 +3 
+* 476
++69 2
+fe=(144)
+
+fl=(183) /build/glibc-B3wQXB/glibc-2.31/io/../sysdeps/unix/syscall-template.S
+fn=(1368) statfs
+78 5
++1 1
+
+fl=(69)
+fn=(230)
+31 2
+fi=(247)
++1 6
+-2 10
+fe=(69)
++1 2
+
+fl=(178)
+fn=(1316)
+105 1
++1 4
+cfi=(179)
+cfn=(1318)
+calls=1 226 
+* 158
+
+fl=(85)
+fn=(266)
+31 2
+fi=(86) /build/glibc-B3wQXB/glibc-2.31/wcsmbs/../sysdeps/x86_64/multiarch/ifunc-wmemset.h
++1 4
+-2 2
++2 6
+-2 4
++5 2
+-1 2
++1 2
+-1 6
+fe=(85)
+-3 4
+
+fl=(222)
+fn=(1700)
+32 20
++1 40
+-1 80
++7 260
++1 20
+fi=(219)
+941 60
++2 40
++1 40
+fe=(222)
+40 40
+cfi=(216)
+cfn=(1702)
+calls=20 793 
+* 360
+* 80
+fi=(219)
+884 40
++1 180
+fe=(222)
+44 100
+-5 80
+fi=(219)
+885 60
+fe=(222)
+
+fl=(124) /build/glibc-B3wQXB/glibc-2.31/nptl/libc_pthread_init.c
+fn=(384) __libc_pthread_init
+43 2
++5 1
+-5 1
++5 1
+-3 1
++3 3
+cfi=(125)
+cfn=(386)
+calls=1 -9 
+* 41
++19 3
++3 3
++1 1
+-4 3
++3 123
++1 41
+-4 123
++12 2
+-6 1
++6 1
+
+fl=(82)
+fn=(258)
+29 1
+fi=(246)
++7 3
+-2 1
++2 1
+-2 2
+fe=(82)
+-5 1
+
+fl=(197)
+fn=(1450)
+26 2
++1 5
++1 1
+
+fl=(221)
+fn=(1686)
+25 15
++1 45
+-1 60
++1 15
+cfi=(207)
+cfn=(1530)
+calls=15 +21 
+* 180
+* 165
+cfi=(207)
+cfn=(1582)
+calls=15 +50 
+* 195
+* 15
++1 30
+
+fl=(97)
+fn=(290)
+33 1
+fi=(246)
++3 3
+-2 1
++2 1
+-2 2
+fe=(97)
+-1 1
+
+fl=(160) /build/glibc-B3wQXB/glibc-2.31/locale/newlocale.c
+fn=(790) newlocale
+44 14
++12 2
++8 2
++3 3
++6 2
+278 12
+76 1
+-2 4
+-17 2
++17 2
+
+fl=(205)
+fn=(1526)
+26 56
++1 42
+cfi=(206)
+cfn=(1528)
+calls=14 +35 
+* 1078
++1 28
++6 28
+
+fl=(204)
+fn=(1506)
+50 2
++2 2
++1 2
++1 2
++1 2
++1 2
++3 2
++1 2
++4 2
++3 2
++1 2
++1 2
++1 2
++1 2
++5 2
++2 4
++1 4
++1 4
++2 2
++8 2
++3 2
++1 2
++1 2
+cob=(5)
+cfi=(198)
+cfn=(1508)
+calls=2 379 
+* 55240
+
+fl=(74)
+fn=(242)
+54 1
+-13 3
+-2 1
++2 1
+-2 2
++15 1
+
+fl=(95)
+fn=(286)
+29 1
+fi=(249)
++1 5
+fe=(95)
+-1 1
+
+fl=(93)
+fn=(282)
+29 1
+fi=(248)
++3 3
+-2 5
+fe=(93)
+-1 1
+
+fl=(132)
+fn=(410)
+30 1
++1 2
+-1 4
++1 3
++2 3
+cob=(2)
+cfi=(18)
+cfn=(412)
+calls=1 -33 
+* 45
++4 5
++1 3
++2 4
+
+fl=(172)
+fn=(1194)
+79 8
++23 8
++1 8
++2 8
++1 8
++1 8
++1 8
++1 8
++2 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++1 8
++18 8
++1 8
++1 8
++2 8
++1 8
+
+fl=(143)
+fn=(514)
+3023 15
++8 15
+-8 60
++8 15
++1 30
+1208 28
++2 56
+3044 56
++3 24
++9 42
++2 24
+cfn=(548)
+calls=8 1208 
+* 1123
+* 8
++1 56
++23 70
+1210 56
+2978 8
+cfn=(544)
+calls=2 +3 
+* 2453
++69 4
++1 10
++1 6
+-1 12
++1 36
+-16 1
++49 3
+-49 1
+cfi=(144)
+cfn=(516)
+calls=1 29 
+* 75440
++31 42
++2 18
+cfn=(548)
+calls=6 1208 
+* 840
+* 6
++3 12
++8 18
++2 66
+-15 24
++13 24
+
+fn=(1750)
+3087 34
++5 34
++1 34
++6 34
++5 15
+-2 15
++2 30
++18 45
++2 54
++1 3
++1 3
+-1 3
+cfn=(1752)
+calls=3 4155 
+* 310
+* 12
++1 12
+-1 12
+cfn=(1752)
+calls=12 4155 
+* 732
++1 4
+2978 8
+
+fn=(1752)
+4155 198
++10 54
++6 90
++1 36
++4 72
++8 90
+-1 26
++1 26
++3 13
++6 26
++13 65
++14 10
++11 8
++2 6
+1875 6
+4254 2
++1 2
++4 6
++2 6
++25 6
+4428 198
+4295 6
++3 3
++3 12
++7 3
+-4 3
++4 6
++3 6
++5 9
++3 6
++1 6
++1 6
+1875 9
+4327 6
++9 6
++5 2
++4 1
++9 1
+-1 1
++2 2
++2 4
++2 2
++5 1
++1 1
++2 3
++1 1
++30 6
++20 9
++1 9
+2924 26
++4 13
+-2 26
++1 13
++1 13
+4209 13
+4419 12
+4256 4
++21 2
++2 8
++1 4
+-5 4
+4399 6
++3 6
++9 6
++2 4
+fi=(145)
+599 2
+fe=(143)
+4414 2
+fi=(145)
+599 2
++6 2
+fe=(143)
+4414 2
+fi=(145)
+599 2
++6 4
+fe=(143)
+4379 2
++1 6
++1 4
+-38 4
+fi=(145)
+641 2
++1 4
++5 12
++4 8
++1 4
+fe=(143)
+4302 30
+
+fn=(548)
+1208 40
+3513 20
+1210 20
+3513 160
+1210 40
+3638 18
++2 18
+-2 18
++2 36
+1210 40
+3553 40
+1637 40
+3577 40
++58 20
++62 70
++1 6
+3582 20
++2 20
++5 54
+4147 246
+3637 54
++3 198
++77 18
++1 18
+-1 36
+-1 36
++2 36
+-1 2
++1 2
+-1 4
+-1 4
++2 4
+-2 51
++6 34
++73 51
+-67 51
+-6 6
++73 9
+-67 9
+3917 40
++2 6
++3 2
+-3 2
++3 4
++68 40
++1 20
++1 20
+-1 20
++1 20
++1 40
++1 60
++5 40
+3697 4
+4003 60
++3 76
+-3 57
++3 72
+-3 36
++3 45
++97 20
++1 40
++2 40
++3 61
++17 3
+-12 19
+-3 19
++1 38
++2 19
+-1 19
++1 19
++2 19
++3 19
+-5 95
++2 19
+1868 57
+4141 4
+cfn=(550) sysmalloc
+calls=1 2255 
+* 236
+* 1
++1 2
+1868 3
+
+fn=(1488)
+3366 4
++10 2
+-10 8
++10 16
++8 4
++1 4
++9 6
++2 6
++10 1
++1 3
++21 3
+cfn=(548)
+calls=1 1208 
+* 136
+* 3
+cfn=(548)
+calls=1 1208 
+* 136
+* 2
++2 10
++3 6
++14 4
++6 8
++52 14
+-44 2
++3 4
++11 2
++2 4
++2 4
+-49 10
++20 2
++14 10
+-29 2
++7 2
++1 3
+-44 7
++7 1
++8 1
+-7 2
++7 2
++66 6
+cob=(2)
+cfi=(18)
+cfn=(1490)
+calls=2 0 
+* 74
+* 4
+-81 4
++44 4
+
+fn=(544)
+2981 3
+-9 3
++9 12
+fi=(150) /build/glibc-B3wQXB/glibc-2.31/malloc/../sysdeps/unix/sysv/linux/x86/lowlevellock.h
+47 2
+fe=(143)
+2982 3
+cfn=(548)
+calls=1 1208 
+* 362
+* 1
++1 2
++8 10
++7 6
++2 3
++1 6
+-1 3
++1 258
++3 6
+fi=(145)
+879 2
+cfn=(1618)
+calls=2 761 
+* 22
+* 2
++1 10
+cfn=(1620)
+calls=2 -7 
+* 1925
+fe=(143)
+2982 8
+cfn=(548)
+calls=2 1208 
+* 260
+* 2
++1 4
++7 6
++1 8
+
+fn=(550)
+2255 8
++20 2
++11 2
++1 5
+fi=(145)
+536 3
+fe=(143)
+2302 4
++66 1
++1 3
++1 1
++9 4
++6 3
++3 3
+2705 2
++1 1
++5 2
++3 2
++2 2
++1 1
+-1 1
++2 3
++1 1
++1 1
++2 1
+-3 2
++1 1
++8 9
+2449 9
++11 1
++8 3
++2 5
+cfi=(151) /build/glibc-B3wQXB/glibc-2.31/malloc/morecore.c
+cfn=(552) __default_morecore
+calls=1 46 
+* 62
+* 1
++1 1
++3 4
++3 2
++1 2
++46 6
++2 1
++6 2
+-7 2
+2661 1
+-1 1
++1 3
++1 1
++11 2
+2535 4
++40 3
++22 1
++1 1
+-1 1
++1 5
++2 2
++1 2
+cfi=(151)
+cfn=(552)
+calls=1 46 
+* 27
++12 2
++8 2
++1 9
+
+fl=(209)
+fn=(1552)
+31 235104
++7 431024
++35 156736
+
+fl=(226)
+fn=(1820)
+34 126
++6 14
+-6 14
++6 14
+-6 42
++6 14
+cob=(5)
+cfi=(147)
+cfn=(524)
+calls=14 +24 
+* 490
++9 14
+-4 14
++3 14
++1 42
++14 125
++2 69
++1 23
++5 23
+-5 23
++1 46
++1 46
++1 46
++1 46
++2 46
++1 46
++1 4
+cob=(1)
+cfi=(34)
+cfn=(1860)
+calls=2 845 
+* 28
+* 2
++1 10
+cob=(6)
+cfi=(139)
+cfn=(1822)
+calls=2 -75 
+* 808
+* 105
+cob=(6)
+cfi=(139)
+cfn=(1822)
+calls=21 -75 
+* 8506
++1 60
++6 28
+cob=(5)
+cfi=(149)
+cfn=(534)
+calls=14 356 
+* 434
++3 168
+-39 28
+
+fl=(187)
+fn=(1404)
+29 1
++1 4
++2 1
+
+fl=(229)
+fn=(2526)
+145 12
++1 12
++18 12
+
+fl=(64)
+fn=(220)
+29 1
+fi=(246)
++7 3
+-2 1
++2 1
+-2 2
+fe=(64)
+-5 1
+
+fl=(100)
+fn=(296)
+31 1
+fi=(248)
++1 3
+-2 5
+fe=(100)
++1 1
+
+fl=(163)
+fn=(872)
+31 1024
++9 384
++5 384
++37 1024
+
+fl=(217)
+fn=(1608)
+78 9
++6 4
+fi=(219)
+941 3
++2 2
++1 2
+fe=(217)
+84 3
+cfi=(216)
+cfn=(1610)
+calls=1 1147 
+* 16
+* 2
++2 4
++11 4
++4 2
+cob=(2)
+cfi=(18)
+cfn=(1614)
+calls=1 0 
+* 1460
+* 1
++1 2
++2 4
+cfi=(202)
+cfn=(1628)
+calls=1 329 
+* 25
++1 1
++1 8
+-15 1
+fi=(251) /build/glibc-B3wQXB/glibc-2.31/libio/../include/sys/sysmacros.h
+-44 6
+fe=(217)
++44 1
+-2 2
++5 2
+
+fl=(146)
+fn=(522)
+126 7
++2 1
+-2 4
++5 1
+-5 1
++5 2
+cob=(5)
+cfi=(147)
+cfn=(524)
+calls=1 -67 
+* 35
++2 2
+cob=(2)
+cfi=(18)
+cfn=(526)
+calls=1 0 
+* 1089
++2 2
+30 4
++4 2
++5 1
++6 1
+-7 1
++2 2
++2 1
+-2 1
++2 2
++3 2
++4 5
+-5 4
++5 4043
++2 1010
++1 2020
+-1 1
++1 2
++2 2757
++10 9308
++1 14980
++5 7074
+-10 7074
++1 14148
++2 7043
++37 2
++1 1
++1 3
++3 2
++36 2
+cob=(5)
+cfi=(149)
+cfn=(534)
+calls=1 356 
+* 31
++3 9
+-79 2016
++52 1
++21 1
+-21 2
+
+fl=(220)
+fn=(1678)
+25 84
++3 28
++2 182
++1 56
+fi=(219)
+884 28
++1 126
+fe=(220)
+34 70
+-3 42
+cfi=(202)
+cfn=(1680)
+calls=14 199 
+* 2884
+* 28
+-1 56
+fi=(219)
+885 42
+fe=(220)
+
+fl=(224)
+fn=(1720)
+25 2
++1 1
+-1 1
++1 2
+cfi=(221)
+cfn=(1686)
+calls=1 -1 
+* 48
++1 2
++1 1
+-1 2
++1 1
+
+fl=(134)
+fn=(416)
+29 3
++2 21
++2 12
++2 12
++1 3
+
+fl=(91)
+fn=(278)
+29 1
+fi=(248)
++3 3
+-2 5
+fe=(91)
+-1 1
+
+fl=(200)
+fn=(1470)
+27 4
++1 16
++2 4
+
+fl=(152) /build/glibc-B3wQXB/glibc-2.31/misc/sbrk.c
+fn=(554) sbrk
+32 6
++8 2
+-8 4
++8 9
++4 4
++4 6
++12 5
+-19 2
+cfi=(153) /build/glibc-B3wQXB/glibc-2.31/misc/../sysdeps/unix/sysv/linux/x86_64/brk.c
+cfn=(556) brk
+calls=1 -13 
+* 11
+* 4
++15 2
+cfi=(153)
+cfn=(556)
+calls=1 -28 
+* 11
+* 2
++4 5
+
+fl=(101)
+fn=(298)
+31 1
+fi=(250)
++1 4
+fe=(101)
+-1 1
+
+fl=(83)
+fn=(260)
+29 3
+fi=(63)
++16 9
+-1 6
++5 6
+-1 6
++12 6
++2 15
+fe=(83)
+
+fl=(184) /build/glibc-B3wQXB/glibc-2.31/string/../sysdeps/x86_64/multiarch/strchr-avx2.S
+fn=(1378) __strchr_avx2
+44 1
++1 1
++2 1
++1 1
++1 1
++2 1
++1 1
++1 1
++21 1
++1 1
++1 1
++1 1
++1 1
++1 1
++1 1
++2 1
++1 1
++1 1
++2 1
++1 1
++4 1
++1 1
++1 1
++1 1
++2 1
++1 1
+
+fl=(71)
+fn=(234)
+33 2
+fi=(63)
++12 6
+-1 4
++5 4
+-1 4
++12 4
++2 10
+fe=(71)
+
+fl=(151)
+fn=(552)
+46 4
++1 2
+cfi=(152)
+cfn=(554)
+calls=2 -15 
+* 73
++2 6
++3 4
+
+fl=(174)
+fn=(1284)
+30 3
++2 3
++9 3
++1 6
++1 3
++4 3
++1 3
++1 3
++1 3
++1 3
++2 6
++2 3
++1 3
++1 3
++2 6
++2 3
++5 3
++1 3
++17 3
+cfi=(175)
+cfn=(1286)
+calls=3 -56 
+* 27
+
+fl=(153)
+fn=(556)
+28 2
++3 12
++2 4
++6 2
++1 2
+
+fl=(79)
+fn=(252)
+31 2
+fi=(248)
++1 6
+-2 10
+fe=(79)
++1 2
+
+fl=(92)
+fn=(280)
+31 1
+fi=(250)
++1 4
+fe=(92)
+-1 1
+
+fl=(193)
+fn=(1436)
+25 2
++1 2
++6 24
++3 1
+
+fl=(234)
+fn=(2540)
+61 2
++1 6
+cob=(2)
+cfi=(18)
+cfn=(2542)
+calls=2 -62 
+* 24
+
+fl=(240)
+fn=(2772)
+27 3
++4 1
++2 2
+
+fl=(68)
+fn=(228)
+31 1
+fi=(248)
++1 3
+-2 5
+fe=(68)
++1 1
+
+totals: 979291411
